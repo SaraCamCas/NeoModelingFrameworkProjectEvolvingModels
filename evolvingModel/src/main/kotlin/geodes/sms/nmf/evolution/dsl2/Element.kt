@@ -1,6 +1,7 @@
 package geodes.sms.nmf.evolution.dsl2
 
 abstract class Element {
+    abstract val operation : Operation
 }
 
 /* This is how the rest of the structure looks like:
