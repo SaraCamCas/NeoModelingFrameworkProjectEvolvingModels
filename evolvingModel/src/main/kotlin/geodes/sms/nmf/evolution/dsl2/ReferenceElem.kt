@@ -1,10 +1,12 @@
 package geodes.sms.nmf.evolution.dsl2
 
 data class ReferenceElem(
-    val name: String,
-    val cls: String,
-    val containment: Boolean = false
-) : Element()
+    override val op: Operation,
+    override val name: String,
+    val cls: String
+) : Element() {
+    override val key get() = "attr:$cls.$name"
+}
 
 /*
 

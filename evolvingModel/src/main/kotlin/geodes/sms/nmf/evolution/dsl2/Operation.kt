@@ -1,7 +1,6 @@
 package geodes.sms.nmf.evolution.dsl2
 
-abstract class Operation {
-}
+sealed class Operation
 
 /* This is how the rest of the structure looks like:
 

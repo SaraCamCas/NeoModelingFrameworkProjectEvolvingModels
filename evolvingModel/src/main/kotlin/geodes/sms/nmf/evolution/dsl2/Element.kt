@@ -1,7 +1,9 @@
 package geodes.sms.nmf.evolution.dsl2
 
-abstract class Element {
-    abstract val operation : Operation
+sealed class Element {
+    abstract val op: Operation
+    abstract val name: String
+    abstract val key: String // id de l'élément
 }
 
 /* This is how the rest of the structure looks like:
