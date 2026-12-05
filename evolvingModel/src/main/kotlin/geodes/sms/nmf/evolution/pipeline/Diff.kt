@@ -10,7 +10,7 @@ import geodes.sms.nmf.evolution.dsl2.UpdateOp
 
 /**
  * Représente une étape de la migration
- * lables = noms des classes avec instances touchées
+ * labels = noms des classes avec instances touchées
  * element = si null, changement non géré (rejeté)
  * note = pourquoi le changement est rejeté
 **/
@@ -34,33 +34,31 @@ fun diff(before: MetamodelSnapshot, after: MetamodelSnapshot): List<Step> {
        val old = before.classes[c.id] ?: continue
        if (old.name != c.name) steps += Step(ClassElem(RenameOp(c.name), old.name))
        if (old.superTypes != c.superTypes) steps += Step(null,
-           note = "superclass of ${c.name} : unmanaged ")
+           note = "superclasses of ${c.name} changed: not supported")
     }
     for (c in before.classes.values) {
         if (c.id !in after.classes) steps += Step(ClassElem(DeleteOp, c.name))
     }
 
     // Attributs
-    for (a in after.attributes.values) {
+    for (a in before.attributes.values) {
         // Suppression
         if (a.id in after.attributes) continue
-        if (a.owner !in after.classes) steps += Step(
-            AttributeElem(DeleteOp, a.name, nowName(a.owner)),
-            labels(before, a.owner)
-        )
+        if (a.owner !in after.classes) continue // supprimé avec sa classe : couvert par la suppression de la classe
+        steps += Step(AttributeElem(DeleteOp, a.name, nowName(a.owner)), labels(before, a.owner))
     }
     for (a in after.attributes.values) {
         val old = before.attributes[a.id] ?: continue
         // Modification
         if (old.owner != a.owner) {
-            steps += Step(null, note = "attribut ${old.name} move to another class : unmanaged")
+            steps += Step(null, note = "attribute ${old.name} moved to another class: not supported")
             continue
         }
         val cls = nowName(a.owner)
         val labels = labels(before, a.owner)
         if (old.name != a.name) steps += Step(AttributeElem(RenameOp(a.name), old.name, cls), labels)
         if (old.type != a.type) steps += Step(AttributeElem(UpdateOp("eType", old.type, a.type), a.name, cls), labels)
-        if (old.lowerBound != a.lowerBound) steps += Step(null, note = "bound of $cls.${a.name} modified : unmanaged")
+        if (old.lowerBound != a.lowerBound) steps += Step(null, note = "bounds of $cls.${a.name} changed: not supported")
     }
     for (a in after.attributes.values) {
         // Création
@@ -70,12 +68,12 @@ fun diff(before: MetamodelSnapshot, after: MetamodelSnapshot): List<Step> {
     // Référence : unmanaged en l'état
     for (r in after.references.values) {
         val old = before.references[r.id]
-        if (old == null) steps += Step(null, note = "reference ${nowName(r.owner)}.${r.name} create : unmanaged")
-        else if (old != r) steps += Step(null, note = "reference ${nowName(r.owner)}.${old.name} modified : unmanaged")
+        if (old == null) steps += Step(null, note = "reference ${nowName(r.owner)}.${r.name} created: not supported")
+        else if (old != r) steps += Step(null, note = "reference ${nowName(r.owner)}.${old.name} modified: not supported")
     }
     for (r in before.references.values) {
         if (r.id !in after.references && r.owner in after.classes)
-            steps += Step(null, note = "reference ${nowName(r.owner)}.${r.name} remove : unmanaged")
+            steps += Step(null, note = "reference ${nowName(r.owner)}.${r.name} removed: not supported")
     }
     return steps
 }

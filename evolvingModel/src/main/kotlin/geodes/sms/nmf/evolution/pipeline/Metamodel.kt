@@ -24,20 +24,26 @@ private fun readSnapshot(db: IGraphManager, packageId: Long?): MetamodelSnapshot
     val packages = if (packageId != null) listOf(db.loadNode(packageId, "EPackage"))
     else db.loadNodes("EPackage", Int.MAX_VALUE) { it }
     for (pkg in packages) {
-        for (cls in pkg.loadOutConnectedNodes("eClassifiers", "EClass", Int.MAX_VALUE)) {
+        // On ne garde que les identifiants : recharger un nœud (super-classe, cible d'une référence) détache
+        // le contrôleur chargé avant. Chaque classe est donc rechargée juste avant d'être lue.
+        val classIds = pkg.loadOutConnectedNodes("eClassifiers", "EClass", Int.MAX_VALUE).map { it._id }
+        for (classId in classIds) {
+            val cls = db.loadNode(classId, "EClass")
             val clsName = cls.getProperty("name", AsString) ?: continue
-            val supers = cls.loadOutConnectedNodes("eSuperTypes", "EClass", Int.MAX_VALUE).map { it._id }.toSet()
-            classes[cls._id] = ClassSnap(cls._id, clsName, supers)
 
             for (attr in cls.loadOutConnectedNodes("eAttributes", "EAttribute", Int.MAX_VALUE)) {
                 val name = attr.getProperty("name", AsString) ?: continue
-                attributes[attr._id] = AttributeSnap(attr._id, name, cls._id,
+                attributes[attr._id] = AttributeSnap(attr._id, name, classId,
                     attr.getProperty("eType", AsString), attr.getProperty("lowerBound", AsInt) ?: 0)
             }
-            for (ref in cls.loadOutConnectedNodes("eReferences", "EReference", Int.MAX_VALUE)) {
+            val classReferences = cls.loadOutConnectedNodes("eReferences", "EReference", Int.MAX_VALUE)
+            val supers = cls.loadOutConnectedNodes("eSuperTypes", "EClass", Int.MAX_VALUE).map { it._id }.toSet()
+            classes[classId] = ClassSnap(classId, clsName, supers)
+
+            for (ref in classReferences) { // après cette boucle, cls peut avoir été détaché : ne plus l'utiliser
                 val name = ref.getProperty("name", AsString) ?: continue
                 val target = ref.loadOutConnectedNodes("eReferenceType", "EClass", 1).firstOrNull()?._id
-                references[ref._id] = ReferenceSnap(ref._id, name, cls._id, target,
+                references[ref._id] = ReferenceSnap(ref._id, name, classId, target,
                     ref.getProperty("containment", AsBoolean) ?: false,
                     ref.getProperty("lowerBound", AsInt) ?: 0, ref.getProperty("upperBound", AsInt) ?: 1)
             }

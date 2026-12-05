@@ -5,13 +5,5 @@ data class ReferenceElem(
     override val name: String,
     val cls: String
 ) : Element() {
-    override val key get() = "attr:$cls.$name"
+    override val key get() = "ref:$cls.$name"
 }
-
-/*
-
-Examples of containment:
-val contents = ReferenceElem("contents", "Bookshelf", containment = true)
-
-
-*/
