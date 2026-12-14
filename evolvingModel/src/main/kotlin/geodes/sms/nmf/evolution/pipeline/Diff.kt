@@ -37,7 +37,9 @@ fun diff(before: MetamodelSnapshot, after: MetamodelSnapshot): List<Step> {
            note = "superclasses of ${c.name} changed: not supported")
     }
     for (c in before.classes.values) {
-        if (c.id !in after.classes) steps += Step(ClassElem(DeleteOp, c.name))
+        if (c.id in after.classes) continue
+        val attributes = before.attributes.values.filter { it.owner == c.id }.joinToString { it.name } // builds a text listing the attribute of deleted class
+        steps += Step(ClassElem(DeleteOp, c.name), labels(before, c.id), attributes) // erases instances in the database and prints the attributes erased
     }
 
     // Attributs

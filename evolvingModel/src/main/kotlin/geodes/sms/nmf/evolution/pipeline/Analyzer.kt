@@ -16,7 +16,16 @@ fun assess(step: Step, db: IGraphManager): Assessment {
         is ClassElem -> when (val op = e.op) {
             is CreateOp -> Assessment(Verdict.SAFE, "new class: nothing to migrate")
             is RenameOp -> Assessment(Verdict.SAFE, "label ${e.name} becomes ${op.to}")
-            else -> Assessment(Verdict.REJECTED, "class deletion: not supported yet")
+            is DeleteOp -> {
+                val subClasses = step.labels - e.name // the subclasses (this takes out the class name)
+                val attributes = step.note
+                val nodes = instances(db, listOf(e.name)) // also showing instances
+                if (subClasses.isEmpty() && attributes.isEmpty() && nodes.isEmpty())
+                    Assessment(Verdict.SAFE, "${e.name} has no subclass or attribute")
+                else Assessment(Verdict.NEEDS_DECISION, "Deleting ${e.name} erases its instances, subclasses: $subClasses, and attributes: $attributes",
+                    listOf(Choice.APPLY, Choice.REJECT))
+            }
+            else -> Assessment(Verdict.REJECTED, "class update: not supported yet")
         }
         is ReferenceElem -> Assessment(Verdict.REJECTED, "references: not supported yet")
         is AttributeElem -> {

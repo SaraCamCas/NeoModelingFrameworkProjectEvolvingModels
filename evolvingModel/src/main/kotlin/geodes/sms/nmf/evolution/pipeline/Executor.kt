@@ -42,6 +42,9 @@ private fun apply(step: Step, defaultValue: String?, db: IGraphManager) {
         is ClassElem -> when (val op = e.op) {
             is RenameOp -> db.renameLabel(e.name, op.to)
             is CreateOp -> {} // aucune instance
+            is DeleteOp ->  for (node in instances(db, listOf(e.name))){
+                node.remove() // nodes from their class name
+            }
             else -> error("Step cannot be executed: $e")
         }
         is AttributeElem -> for (node in instances(db, step.labels)) {
