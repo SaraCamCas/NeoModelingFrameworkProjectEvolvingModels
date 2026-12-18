@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mindMaps:MindMap xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:mindMaps="http://www.xtext.org/example/mydsl/MindMaps"
+    title="Voyage">
+  <centralTopic name="Voyage">
+    <mainTopics name="Destinations">
+      <subTopics name="Québec"/>
+    </mainTopics>
+    <mainTopics name="Budget"/>
+  </centralTopic>
+</mindMaps:MindMap>

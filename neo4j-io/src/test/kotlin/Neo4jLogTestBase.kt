@@ -66,6 +66,17 @@ internal abstract class Neo4jLogTestBase {
             if (alias != null) aliases[alias] = it
         }
 
+    /**
+     * Construit le métamodèle Library du rapport (voir LibraryMetamodel.kt) et l'enregistre : c'est le lot 1 du journal.
+     * Les noms courts (@year, @bookshelf...) et le nettoyage de fin de test sont mis en place automatiquement.
+     */
+    protected fun buildReportLibrary(): LibraryMetamodel {
+        val metamodel = buildLibraryMetamodel(graphManager)
+        roots.add(metamodel.pkg)
+        aliases.putAll(metamodel.named)
+        return metamodel
+    }
+
     /** Donne un nom court à un nœud pour écrire les événements attendus (@nom). Renvoie le nœud pour chaîner. */
     protected fun alias(name: String, node: INodeController): INodeController = node.also { aliases[name] = it }
 
