@@ -5,7 +5,7 @@ import geodes.sms.nmf.evolution.pipeline.Choice
 import geodes.sms.nmf.evolution.pipeline.Decider
 import geodes.sms.nmf.evolution.pipeline.Decision
 import geodes.sms.nmf.evolution.pipeline.Metamodel
-import geodes.sms.nmf.evolution.pipeline.migrate
+import geodes.sms.nmf.evolution.pipeline.ModelMigration
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 
@@ -40,7 +40,8 @@ internal class MindMapPipelineExample {
         val after = Metamodel(newDb, packageId).snapshot()
 
         // 5. migrate: diff + assess + apply (the decider answers "default value 1")
-        val report = migrate(db, before, after, Decider { _, _ -> Decision(Choice.APPLY_WITH_DEFAULT, "1") })
+        val report = ModelMigration(db, Decider { _, _ -> Decision(Choice.APPLY_WITH_DEFAULT, "1") })
+            .migrate(before, after)
         report.forEach(::println)
 
         // check

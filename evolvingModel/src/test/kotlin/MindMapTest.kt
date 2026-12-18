@@ -1,9 +1,6 @@
 import geodes.sms.neo4j.io.controllers.IGraphManager
 
 import geodes.sms.neo4j.io.type.AsString
-import geodes.sms.nmf.evolution.dsl.AddAttribute
-import geodes.sms.nmf.evolution.dsl.RenameClass
-import geodes.sms.nmf.evolution.migration.migrate
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 
