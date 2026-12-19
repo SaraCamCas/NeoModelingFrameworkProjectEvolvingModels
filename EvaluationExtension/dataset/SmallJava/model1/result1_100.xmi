@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:smallJava="http://www.example.org/smalljava/SmallJava">
+  <smallJava:SJParameter type="/2" name="olLhsyjYbYOYY2TnNMnaVmrIFVIWQoEZCpl6FIy4NM8yHVPc7CGTM331rlNxRsMIjHRN"/>
+  <smallJava:SJThis/>
+  <smallJava:SJClass name="pFUr0udykZ06tVjtsOmz9DxFPBU4Ispu47hDAwaoHinY0cLBNOTKf4wx38" superclass="/2">
+    <members type="/2" name="7S03mIJixlVmVhKtAEpmnhv3Rpn4r7Iklf5rPS6emYV7IjHnMoHXNKBHE2lTKvFBsxSB"/>
+    <members access="public" type="/2" name="IzPgPjrNQ4MCv3q0rtAR3KsCBZcxjN5LOOJHebKU6xnHUUWK3MZco6l5zWIbm0GAsNX83B"/>
+    <members xsi:type="smallJava:SJMethod" type="/2" name="aobqZR0JFiJl65bb8qB5tC6s5xJyOUx1iIZHuRPDhxmJjg2xrGMcBiE8J3ER7dnOIorbyu">
+      <params type="/2" name="LGAgDByVu7yq9851uYrQugETaTlh7ERHWWvUBXAzuyq7OHyQbMrvITAqPY8HUoYPpdP7"/>
+      <params type="/2" name="t60Fw77Vtwrvhb3AXFL89m4XVR21Bla80XPls3EDrx8BPc4URDYMX17ngE9YvQEAz"/>
+      <params type="/2" name="enwECK6VbcJVkP59WEHvu5WvfUScHyJ0DnwTBpF1Hx1A7Wou6WKyCqbpjLTMakL9"/>
+      <params type="/2" name="g3ExbPJWsBMg4BUft88TSUxun6knXgTgS8z8w3fVTfYdID7oxeEDuyR2LfhCBfJKMT2wqs"/>
+      <params type="/2" name="54S8zHlfLt2BxqImfL422I8Ig1z0Mo4lO0n7wlBPhD2Kas0I7U6V4xcCB1HqbxnV7XIOM"/>
+      <params type="/2" name="9ns0rjgGp3e5oVari3bzNG0aIaJf9bhbECS9dp3nTXRJ0EJtdcIdNWqEB2vhbPhlsg"/>
+      <params type="/2" name="teuPi42hotz0OyUWKTxTUG8xwGyY8WijfJHlAs4eWDSCeuHUgkmCyVeyjO"/>
+      <params type="/2" name="reMcYkmqFjDqxOFMpAY7tWBEz2EWc0ktChZO6FXvnx1uQqWgNAW7tc2E6vRo3W4"/>
+      <body>
+        <statements xsi:type="smallJava:SJReturn">
+          <expression xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.6/@params.0"/>
+        </statements>
+        <statements xsi:type="smallJava:SJAssignment">
+          <left xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.2/@params.4"/>
+          <right xsi:type="smallJava:SJThis"/>
+        </statements>
+        <statements xsi:type="smallJava:SJStringConstant" value="DMJZXNT4kjRpPkZlvZKyVaZ7KhTM8QaAyJooD7d4HVvtIOgbO5vwG7j5WibAg"/>
+        <statements xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.6/@params.2"/>
+        <statements xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.2/@params.6"/>
+        <statements xsi:type="smallJava:SJBoolConstant" value="e5NMYb0jGg8DQkaGyAVT2yurvZKuiHu525GkCgswKnGP0Bg1LDiJQKREIKUD"/>
+        <statements xsi:type="smallJava:SJStringConstant" value="bgML4EfyYtKX0RVRWudmSRekDNEOA6MR1YdqTdZvsrzF9CXuD3ZZtudoKnQgvCYddE5v0"/>
+      </body>
+    </members>
+    <members xsi:type="smallJava:SJField" type="/2" name="Y7KM8OvLhWMNFEvMrLvJTQ8Uzh27rrISvO3TURLiHFHe1SKIAO4eB3nAc6Qy"/>
+    <members type="/2" name="CBiJulc95vApadLa1Vb9Gcy400dw1TM4mRG43wtdXe8JEnlCUvbbhosdD9c29dW62V4"/>
+    <members xsi:type="smallJava:SJField" access="protected" type="/2" name="dztJMH5rVAxxmKXg0jdolN1y5pIit0vrKOHAnhpa8CEv1ZwTVc1JjzPgOhPBJ68y2LX2"/>
+    <members xsi:type="smallJava:SJMethod" access="protected" type="/2" name="stCOiM4YGdaF7nYegxOUAFCxziqV2r5Qu87I5iFSQnXJKi1HUEJsnJUfHcv">
+      <params type="/2" name="lfHXPJ0yo7Xf4EMDG0GYwbN5TvfXYbN9DEg36GmRKhyKgY7PFAxHB0W5tdu5pdd2jdZ"/>
+      <params type="/2" name="Gch1gLiDvBhAjbwQgCF0Qe8eZJHSgYlkgkQx1ymJvv2MZshlU7HbIjo6hpxZwE4ZX"/>
+      <params type="/2" name="FzVMLY8q0NI8HbqxmJ8RfzVmYzNndkTWvcETjDTycXKvVfTky1SUDqapBRs5LW"/>
+      <params type="/2" name="riUjDEdehXK6IBpHa8lWW5aDi4fwqTOWrEMVHeGO04XEfM9EdTgpTiuqt8SrtpL"/>
+      <params type="/2" name="CdNfQyw9YziNjzIPPcELp9vXqgaczv6Ib2VnVXF2GhNqgbADgzcKpxPqSOwUfJIXwxJC2"/>
+      <params type="/2" name="VaSoOmox33U7IdKVxYIMVHxJgIBP8LismMoAED7m1wZnAz0V9xIVG0F5LAwQkpxiKgZ"/>
+      <params type="/2" name="NaHh4V8ZqoToaWXc4g071U4EsSBYYM8bNKxSYobefwGpPvvNMUdddnVtcEyGXCgt"/>
+      <params type="/2" name="bB2VkcSoC9fiB9zkmkojFEaI8dY9zoAgL6JmwvnJvdQK0cOjcP600t36dWzR5q0msQp"/>
+      <body>
+        <statements/>
+        <statements xsi:type="smallJava:SJIfStatement">
+          <expression xsi:type="smallJava:SJStringConstant" value="qidAYJYqAEYXCujULMaNYFlWsiwPUtW1BemRsplNG9rMNRKwlKG9dQPdG9SGQSQmqAduZ"/>
+          <thenBlock>
+            <statements xsi:type="smallJava:SJMemberSelection" member="/2/@members.6" methodinvocation="true">
+              <receiver xsi:type="smallJava:SJStringConstant" value="dDQVEXP4xa2NDB5qPN3uMI5yhTPMj9h0BkiQrqvUlTbMJMmbzrfmIfp67ilTRdB"/>
+              <args xsi:type="smallJava:SJThis"/>
+              <args xsi:type="smallJava:SJNull"/>
+              <args xsi:type="smallJava:SJNew" type="/2"/>
+              <args xsi:type="smallJava:SJAssignment">
+                <left xsi:type="smallJava:SJNull"/>
+                <right xsi:type="smallJava:SJStringConstant" value="J11JlUNbgtiidT9v32a3UVxQqHdoxgse10onwRzc9UlD9oGJo0m4FmQEvhRJ"/>
+              </args>
+              <args xsi:type="smallJava:SJNew" type="/2"/>
+              <args xsi:type="smallJava:SJAssignment">
+                <left xsi:type="smallJava:SJAssignment">
+                  <left xsi:type="smallJava:SJAssignment"/>
+                  <right xsi:type="smallJava:SJIntConstant" value="607165356"/>
+                </left>
+                <right xsi:type="smallJava:SJMemberSelection" member="/2/@members.5">
+                  <receiver xsi:type="smallJava:SJMemberSelection" member="/2/@members.4"/>
+                  <args xsi:type="smallJava:SJSuper"/>
+                  <args xsi:type="smallJava:SJAssignment"/>
+                  <args xsi:type="smallJava:SJThis"/>
+                  <args xsi:type="smallJava:SJBoolConstant" value="uFxMm2VHDoPqrH1XbmMTqUKj3hOL8skJ5f0gvucVonacdipzdI3lAhsZuDN92aYv"/>
+                  <args xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.6/@params.2"/>
+                  <args xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.2/@params.1"/>
+                  <args xsi:type="smallJava:SJMemberSelection" member="/2/@members.5" methodinvocation="true"/>
+                </right>
+              </args>
+              <args xsi:type="smallJava:SJIntConstant" value="1621976853"/>
+              <args xsi:type="smallJava:SJBoolConstant" value="PagzG5AIWl7INropg1RD9EWrEj7njIvVlsj36BxrYmKnOfJB3itLH0YqqT2lA"/>
+              <args xsi:type="smallJava:SJSuper"/>
+            </statements>
+            <statements xsi:type="smallJava:SJAssignment">
+              <left xsi:type="smallJava:SJNew" type="/2"/>
+              <right xsi:type="smallJava:SJSuper"/>
+            </statements>
+            <statements xsi:type="smallJava:SJIntConstant" value="-1351696376"/>
+            <statements xsi:type="smallJava:SJNull"/>
+            <statements xsi:type="smallJava:SJStringConstant" value="5Zyy7a3oXcfJXSAKq5JWjfI3AFXAPyrai2Ivb3SMTJeIzAUWw1Zu5wPUKS5kyZ"/>
+            <statements xsi:type="smallJava:SJBoolConstant" value="4HJQomftyw9lFSwbdD3JdR7AI2mb5xUKSE0pIlmYUdhdJf22ASoXfucqrVtz8ZVrD"/>
+            <statements xsi:type="smallJava:SJExpression"/>
+          </thenBlock>
+          <elseBlock>
+            <statements xsi:type="smallJava:SJIntConstant" value="1097816651"/>
+            <statements xsi:type="smallJava:SJIntConstant" value="-353974728"/>
+            <statements xsi:type="smallJava:SJSuper"/>
+            <statements xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.2/@params.0"/>
+            <statements xsi:type="smallJava:SJExpression"/>
+            <statements xsi:type="smallJava:SJVariableDeclaration" type="/2" name="u712DULdvChwNDmvwmMQuR0N7xKmr8wxCOw6WCgUprWKSzy4cdEFUuCzHL3ahQT">
+              <expression xsi:type="smallJava:SJStringConstant" value="5hBXwQbo4jc6X2xCZ0NnAV3jR8r7Dqy6nArVrXJOwSdg2mijejje6nN9BQvE6Enomoso7c"/>
+            </statements>
+            <statements xsi:type="smallJava:SJReturn">
+              <expression xsi:type="smallJava:SJNull"/>
+            </statements>
+            <statements xsi:type="smallJava:SJIfStatement">
+              <expression xsi:type="smallJava:SJSuper"/>
+              <thenBlock>
+                <statements xsi:type="smallJava:SJSuper"/>
+                <statements xsi:type="smallJava:SJIfStatement">
+                  <expression xsi:type="smallJava:SJSuper"/>
+                  <thenBlock/>
+                  <elseBlock/>
+                </statements>
+                <statements xsi:type="smallJava:SJNew" type="/2"/>
+                <statements xsi:type="smallJava:SJNull"/>
+                <statements xsi:type="smallJava:SJExpression"/>
+                <statements xsi:type="smallJava:SJBoolConstant" value="2zDrDt6DM4tZ6UtUyRNzjmJGnZoEebmszQrHrv6m7jihJ7L9gXTxqaA3lwpL"/>
+                <statements xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.2/@params.0"/>
+                <statements xsi:type="smallJava:SJIfStatement">
+                  <expression xsi:type="smallJava:SJThis"/>
+                  <thenBlock/>
+                  <elseBlock/>
+                </statements>
+              </thenBlock>
+              <elseBlock>
+                <statements xsi:type="smallJava:SJNull"/>
+                <statements/>
+                <statements xsi:type="smallJava:SJIntConstant" value="-1728935262"/>
+                <statements xsi:type="smallJava:SJIntConstant" value="1591860921"/>
+                <statements xsi:type="smallJava:SJSymbolRef" symbol="/2/@members.2/@params.6"/>
+                <statements xsi:type="smallJava:SJNew" type="/2"/>
+                <statements xsi:type="smallJava:SJNew" type="/2"/>
+              </elseBlock>
+            </statements>
+          </elseBlock>
+        </statements>
+        <statements xsi:type="smallJava:SJNew" type="/2"/>
+        <statements xsi:type="smallJava:SJMemberSelection" member="/2/@members.3" methodinvocation="true"/>
+        <statements xsi:type="smallJava:SJIfStatement"/>
+        <statements xsi:type="smallJava:SJStringConstant" value="qriLvyhhD1uoEEGxhj6uRsiuX9FuVvd0XxLHYqHSuvhZdUJPATw2YJS7JkEaEnszton"/>
+        <statements xsi:type="smallJava:SJExpression"/>
+      </body>
+    </members>
+    <members xsi:type="smallJava:SJMethod" access="public" type="/2" name="HcdXrsPr30gE36ezCFf5Ahv5XetgUjVcVlV7DnEm6lEFlcMLI1daZt4GMSpUDr"/>
+  </smallJava:SJClass>
+</xmi:XMI>
