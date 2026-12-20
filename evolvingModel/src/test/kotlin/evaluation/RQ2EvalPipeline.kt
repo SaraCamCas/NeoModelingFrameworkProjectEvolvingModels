@@ -197,7 +197,8 @@ class RQ2EvalPipeline {
             // measure after
             val after = measure()
 
-            // one CSV line per change; time and counts are for all the changes together
+            // one CSV line per change
+            // time and counts are for all the changes together
             for (row in rows) {
                 val line = "$name,$instance,$row,$time,${before.objects},${after.objects}," +
                         "${before.values},${after.values},${before.violations},${after.violations}"
