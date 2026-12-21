@@ -1,0 +1,1106 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:turtle="http://www.eclipselabs.org/grammars/Turtle">
+  <turtle:Statement/>
+  <turtle:BlankNodeContent>
+    <predicateObjectList>
+      <predicate xsi:type="turtle:QName" name="PvJ1Q6WeUh6rmXTvYNFQxIvfSW8yYdVWzyVgSkJXZQ1v344d9CsepMDjGvLZFVlBrM9p"/>
+      <objectList>
+        <object xsi:type="turtle:BlankNodeContent">
+          <predicateObjectList>
+            <predicate xsi:type="turtle:AVerb" name="2Ha8lGR8sdE31jVI7WQjK5WDOc9IOApRRa4dYI72wU1O7o17KJINVkDg2trQTKYLBo"/>
+            <objectList>
+              <object xsi:type="turtle:Blank"/>
+              <object xsi:type="turtle:QName" name="AwLPJHDzORZmDF1xhepmVri1mK4Bd6tvDrkrmHkLFSiN04qxQhI5r85DAum1TDiMh"/>
+              <object xsi:type="turtle:Void" nodeID="LGnAhHtzo26dYfE9TluRiuX54Og9hJ7shVM3TfgZ4rdYhxHHzNfMslj4StqD8"/>
+              <object xsi:type="turtle:Void" nodeID="8BvIZiwperbdI1fVRMmwihvgWnn8GLPOrg1fEvlAxntHouZM3YZTxek6LJSEjhWxUqJEp"/>
+              <object xsi:type="turtle:Resource"/>
+              <object xsi:type="turtle:StringValue" value="ukqskFz1VyQ3ILgOqZ5JMNnLu8jvMa2iwZ3TE8NR2RQ4inFznuaYYPmUmG">
+                <tag/>
+              </object>
+              <object/>
+            </objectList>
+            <objectList>
+              <object xsi:type="turtle:URIRef" uri="3KoC96AMgIPmPNte7oG2AIRx6WN8ywQCH6veloJj8X2pKjE2VBzJ7ND6vPNXquRb"/>
+              <object xsi:type="turtle:NodeID" nodeID="bMEi0OaR8GRJesbTaOjPfa6yKtGA2JBzb6BNkz6BJ3b7ftck5ViMbRyGBOW1bf6"/>
+              <object xsi:type="turtle:Collection">
+                <items>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:StringValue" value="Qf5VJgufFssldDyfGIz9aI6Qgf81yL6BNtLV5jMqhWQqtjV9Oae1m3wLjiWtZ">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:Literal">
+                    <tag/>
+                  </object>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:Resource"/>
+                  <object xsi:type="turtle:IntegerValue" value="436869899">
+                    <tag xsi:type="turtle:LangTag" lang="XRjjEabGqMrUZUTocDoxiCiZFhanIH8mKfZbuOC7Mwm9R7tO3JOQ0LXKBwDjjJOOHlzS"/>
+                  </object>
+                  <object xsi:type="turtle:Resource"/>
+                </items>
+                <items>
+                  <object/>
+                  <object xsi:type="turtle:NodeID" nodeID="5qkDg9OjbKjgO0OUmkkeMdAnNvEKwY4T9m3Bv2bVuhqbosrQN7rXvBSx30lN5SJBvOQ"/>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:NodeID" nodeID="Zy8j5wGKtmoGYZxDyGm1pbOg2Aa9FQOERb6o39mgywtSNOudZ2Crywsr8YmAlA"/>
+                  <object xsi:type="turtle:QName" name="pWOXB6hScXiDmxKRyUnZs3zgPme1T3hs6TAUE1qNGDqV6WYYKhkGn0jcqBnP"/>
+                  <object xsi:type="turtle:Literal">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:BlankNodeContent">
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                  </object>
+                </items>
+                <items>
+                  <object xsi:type="turtle:QName" name="4zURRhj5IXuGDtxQLfOMKdjyfqnujsdWNFiF72RW73AGwu4206YRf88yrDr7lPa"/>
+                  <object xsi:type="turtle:QName" name="mSc0C1obvXvu2ZhYzFgtuDVAeX8hTXoMuzF4Lw9jXmJsjGRXLH8ohuGn9Oee8"/>
+                  <object xsi:type="turtle:URIRef" uri="XJwlrKOVnXDYKXTuIiOdAcgIxZajN7SOXQYySqWgdsiYRO7l23J0q4S6UyK"/>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:NodeID" nodeID="IzErkhEdnPOSXF53zlrPtPHrMNWsM5Q2HKOV7myO26WPGWig3gCgjwOGkkH4kjQjG"/>
+                  <object xsi:type="turtle:Literal">
+                    <tag xsi:type="turtle:LangTag" lang="AKw7jrS4Mvxf590osnR9cVvbNJtoTSic3KFAu5eUra22dAIi9MGytKlvinwTJ0PVuW3Kid"/>
+                  </object>
+                  <object xsi:type="turtle:Void" nodeID="QefJwbmx2toX3BfenDWFn3XQj3h0L8rn2w1Vwh5pkUEKkR5JI3VhFpzCrHPno63TPIGT"/>
+                  <object xsi:type="turtle:Resource"/>
+                  <object xsi:type="turtle:URIRef" uri="Lux4vz7ppdEZoLvLA74DrjRUj5bp5PJkFprRBd5tQ4sKglh9K2gNGsQm5W93cTVlA"/>
+                </items>
+                <items>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:Void" nodeID="f1TkoImCT0HgUZhfPCl4uL7RBdSMgiYGcYckBcuFStUI0hYoaxa6kYk6WF3D8"/>
+                  <object xsi:type="turtle:StringValue" value="0c3XyUYYirXBYJFDiJK6wIhnI7nMX1vrTqc7zEZ47VjhEnixptUnPfR9Gw4n4hyzA">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:Literal">
+                    <tag xsi:type="turtle:LangTag" lang="CbkxGLJ7c0bp7IzCiWGmQwJUNjRMqMlbAe58jnqCabvEUFXDexMo9DWEYQ4q0tutuFs"/>
+                  </object>
+                  <object xsi:type="turtle:StringValue" value="QRay47DdBICkOrPUnU7LOGo97CD71DnBVKhchh8AO5zLLtiRYWQ3tVFXfaSz">
+                    <tag xsi:type="turtle:LangTag" lang="zsOvIusUurfqdJH4CUhgN6mc6yHNFiFgo1pnsLxqgAUTKT45WLTBbLrsEm"/>
+                  </object>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:Resource"/>
+                </items>
+                <items>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:Void" nodeID="UUBTsYubP7a81VujVO1BSdxxVYWSu4iceQkTaKwxH1gz5ezEYjWhNx4xvp"/>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:IntegerValue" value="-75633042">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:NodeID" nodeID="GdqEgQfSbjY0fBJLmrdakyiPKA0jEOjsQa0D4JzfvvhT8JJijh1uwcJ3642ktd5NZC4Mq"/>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                </items>
+                <items>
+                  <object/>
+                  <object/>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:BlankNodeContent">
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                  </object>
+                  <object xsi:type="turtle:Literal">
+                    <tag/>
+                  </object>
+                  <object xsi:type="turtle:NodeID" nodeID="ThuI920AJycQy6HVHUFvXzUtPJeBdfP7jQb2fYVZMQIXFsSBzt8Xgldc8NB"/>
+                  <object xsi:type="turtle:IntegerValue" value="-1452204143">
+                    <tag/>
+                  </object>
+                  <object/>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                </items>
+                <items>
+                  <object xsi:type="turtle:NodeID" nodeID="qbsiC0Sbhe8odbVftjPJhrIrn3u4HzoHoxR8oasNaHhMWf3BXNUaTvxX1xKL"/>
+                  <object/>
+                  <object xsi:type="turtle:QName" name="4cYfnka70x6nlBwEIW9cjuGWqon4qWgJYp0bIl2lvWNQxZvVK5Lx4anDmDiOgisCHoFD6K"/>
+                  <object xsi:type="turtle:Void" nodeID="xcNk1dfCpq0q87vi2Rq8OQJeI8ziNDoqL7VMl7yzs6nTQrh6t4w3cQhx6a5AZsrs"/>
+                  <object xsi:type="turtle:QName" name="JgIJ2BWINI2FABGgpgtAFDJWfIZSChpWtcLqufZMEFWam3302AunUTPBLzulRT83OiyUS"/>
+                  <object xsi:type="turtle:StringValue" value="XXFZfOV78XZUiW4QiIAEu7wl8cEWl5f6wQ3IedGUKFxrAJVoG5y3WhnmBNOhCknPs08XbE">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                </items>
+                <items>
+                  <object xsi:type="turtle:URIRef" uri="lTFVmA3l22v25kRBQ4f0Fc0KxGF5rbCWtu86aUyRovMGd5j98UKBXRjEJW410toRh9krf0"/>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:StringValue" value="LnW8qQZz54qvcERgEiGfcPQV25zjRrWuHgZf4IM1EojZBtxkc0EWmzavUpX5Uuq">
+                    <tag/>
+                  </object>
+                  <object xsi:type="turtle:BlankNodeContent">
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                  </object>
+                  <object xsi:type="turtle:BlankNodeContent">
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                  </object>
+                  <object xsi:type="turtle:Literal">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:Resource"/>
+                  <object xsi:type="turtle:Blank"/>
+                </items>
+              </object>
+              <object xsi:type="turtle:BlankNodeContent">
+                <predicateObjectList>
+                  <predicate/>
+                  <objectList>
+                    <object xsi:type="turtle:Void" nodeID="MqYJSQzQyyJUEP8FMfRQIYavUmqsbWa6YvNvkeT1SoT8tK7tfRHGCBmV7BUR6w3P"/>
+                    <object/>
+                    <object/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:IntegerValue" value="917523138"/>
+                    <object xsi:type="turtle:QName" name="NpCtJaWkR2PJnrvBgqHzZipbUpU1gjjVo9RJAYmj8GoL1sHTxm1Vcedwc1LveLb"/>
+                    <object xsi:type="turtle:URIRef" uri="Q72mHOqLRvehxTSciinlcKO7Inc4cWTpHm88NYRB0lD2yBxW8wuuHSr4JLbhzl96n"/>
+                    <object xsi:type="turtle:StringValue" value="F3HqZt2SuIGqEo8bKbaImRmmOvXbNiZIU8zuSBUeTXgvZq9iq2KPJb12Li0plpiIaf"/>
+                  </objectList>
+                  <objectList>
+                    <object/>
+                    <object xsi:type="turtle:StringValue" value="axhsMKNnjBEhunzGqhUrk62EdmbsOZPflLYQ6qXsnlEqwg6jwXGg4l9pyh85c"/>
+                    <object/>
+                    <object xsi:type="turtle:URIRef" uri="ZsfmSys26o8uZJOvIPwsRZNrqzv5QhxM4VeaZJVbVojHvhR0PueBABiaYrt0HnP72MZ"/>
+                    <object/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:URIRef" uri="JmclEh2cnGkxDoZXdkqWeRzSBhiCLb72hjhrdRGzjZYEaMfJyWW1ZbvZ9qaRykD3x"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:URIRef" uri="5mGmctIgBvKwDQxayodwLke2rFJsv0L3pdIIpDIMa1ksVXIW9nikWnzjojIvjVvQxvc"/>
+                    <object xsi:type="turtle:StringValue" value="4QCE3PrR4jCu2ViwDGFJ8B2a7yNTyw8iGq4a1hbftj6bWW85X3SvTSYG83umBSq"/>
+                    <object xsi:type="turtle:NodeID" nodeID="ExF9UNUu9V5TPWb03uE0tJnoVV4uO2SHOh5YVRrjP38Ty9f3ox1Hl90v6BAetFUwLtr"/>
+                    <object/>
+                    <object/>
+                    <object xsi:type="turtle:StringValue" value="LMDpKH3e8zOsuBAmbbZOkrijVKvLurJ3iKs8bvvOBqZFFM9NSLGjZO9bJG2SyTlXruR71"/>
+                    <object xsi:type="turtle:IntegerValue" value="-856893518"/>
+                    <object xsi:type="turtle:StringValue" value="F8OC1mVXmAz63kTp2KJwDB5In4uWEalsOT2Xym6kfwgdFeMfwc8Xc8ELsr"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="H8LxJxrpB1TpDvpIk2jkOgcqhjeYOPS90Kp63CoZ9w0xzqu0REdQiHT9dmQ3JxVbAOUW"/>
+                    <object xsi:type="turtle:Void" nodeID="G5lZtn6DiyAxNxDHl1FyairsWNYeU5Ol7tmKRqhsQazutjmLi2Q8ZCCj1xzr1ApLbdd6f9"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1709509267"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:StringValue" value="gH2Qlv97OTdhuPkGWVLKCYKmLFIIyqiVglrd7p2wWqray09ci1cWVUwdXdfLLf"/>
+                    <object/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object/>
+                    <object xsi:type="turtle:IntegerValue" value="-864490023"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:NodeID" nodeID="XEooHLQKruGTAsMf728YXQnbDn1LxCLX3T8XXiOIIHwn0AchhOLYq2v8n07RgqRb4f"/>
+                    <object xsi:type="turtle:StringValue" value="O4pkXM9o8Pe2rjvA9oyVcFwfXYMjgboKYZrhWMZVp8RZlSA1BY7usjFDPST50cMRM"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:StringValue" value="au6f5lgJaNdFUyR4LqoBNOHlB8v08h3By3lTxUPeVnf9BA1tiyp3WmEyXApbUHDo"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:QName" name="rjVaxvVNUEQa9hTSixgpP4YSfRNRyxOfamZp8UQZWbvp5NBWzlKMLDdVK39Yc"/>
+                    <object/>
+                    <object xsi:type="turtle:QName" name="bvWxIDXsNOaWkTrJmc7Px15iFld0YeiAMZ2ujBa2YfF6qQf24wcs8JgzRh"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:IntegerValue" value="-2135357919"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Resource"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:QName" name="ZLJ0z7bhbKiHp6D3dTTT3CAYY6BkkTL3dNJBeCLo9RQy6r548k5XtQiUoqQT"/>
+                    <object xsi:type="turtle:URIRef" uri="jjSMdQsEP1Pimp9m2UDM14KXFmJJDnWUKs2UzeyqiMgxwcq33ybFpGSXz8EEAvS"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Void" nodeID="CsfX8wB2rrctem91waB2sh7JBH6yf44s5pHWsIaa0dnM0OTRSDzNsqc1yZ6Km9zZmFeVum"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:URIRef" uri="lw8X9l3gaI8I0goJbOVl7xFlLOAo8V54Tq02w1DnCfs7nhwi68AaeBEEdeZC0"/>
+                    <object/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:IntegerValue" value="1143429621"/>
+                    <object xsi:type="turtle:StringValue" value="Mqo7WrO9kUdpRwkY7QmqRP421btjIj7h1UIghBrwGQEChOxlwAHQpuvfnB7CvPhE"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:NodeID" nodeID="S2LVA72tvCy6VfWcBNhUcPf4nxbO0wZFrf7mTANV483t8Fg1v8HkknXpyUCXRslh39"/>
+                    <object xsi:type="turtle:Void" nodeID="SN7Z2M92lvMjECCrsgxyDdYETV9B5A29PB6ikzEvCPeVaxGP3P36rc6eG4JUjef"/>
+                  </objectList>
+                </predicateObjectList>
+                <predicateObjectList>
+                  <predicate xsi:type="turtle:URIRef" uri="9uzV4gXJeHp3rMtciNUZ8VgNQSjFagKlrdz37icKju7VuZFxKOGYhKozTKORvCDiwLs073"/>
+                  <objectList>
+                    <object xsi:type="turtle:URIRef" uri="bCwlSaoJD2lKCtVCSSNk09vPYoZ0FV2EnMPnMBDCmenV5Zzm2pkjKUK4GapPxmfkKTFhlG"/>
+                    <object xsi:type="turtle:URIRef" uri="qUbEgTax2cVdkkb4WNhox5eZJxssvjB4L8xJIbiQ3KvdBjnpexaAc9aRqMNigZFU"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:StringValue" value="fiOQpQ3cScxloCV8906fjYyOiRjUeQuJxMadGkpH3CZiYT4B3efiLJRrxBJjH"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object/>
+                    <object xsi:type="turtle:QName" name="JFaVaeUMgJMwytJkPA35xY5wOnQ5QLXpZKyEDWNAG4ghbWY7sCjiIykkWbXFQCOyJ1ztMG"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:URIRef" uri="cZua9r78uNU4Xae5aiCgQDsfngdMjPKdAC0vB6qPItr49q7dlK90gKCBl4zSmib"/>
+                    <object xsi:type="turtle:QName" name="5ALdrQq375KzdUIcaTJZJdr2HHqUIxAMfa8vcPZByU1wIIkj8X60m8wzCQIqkDFPgm"/>
+                    <object xsi:type="turtle:IntegerValue" value="1354658052"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:QName" name="2dgPhqtNhNW3CcBuToiqt6pBQ4Pdurrz4zEarRLajnEgEuFEtJZz51bgXBQc3I1F5p"/>
+                    <object xsi:type="turtle:NodeID" nodeID="yNVOqIXzODZtzQsz3FdH88iESB64DVbsFjMcYrp83HpnMO9j40YGBloDJCL04SvsReBUsH"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Void" nodeID="kckcDtojx8bxfZw1kLSGhZu8msMxFeRajwzskiBlbGhYgXVusFhsY1Iuq7BrNVUN26lCg"/>
+                    <object xsi:type="turtle:QName" name="6c9w7VYGpmHCI5rr6VU61CA7A5BVRFWPV7XzteqnoetQt7wYZOrjasb0MpTb"/>
+                    <object xsi:type="turtle:StringValue" value="Y7EmtCPRIkHqmVJUlJTzlN7yKy0YDrSeT27rQ4baTJm35sBeE7NLEYOapu2nNfFqQ9"/>
+                    <object xsi:type="turtle:NodeID" nodeID="NYhdbeiDc1bKzTcqvVVvW1LUu0QgRKO1LvzhZNqHx29imZL0pqdcGyTJ2twtn8I0Fv"/>
+                    <object xsi:type="turtle:URIRef" uri="ofny3ocApUnKFCsxEfCxGQFUffermJTQhmIb40xKMOuixRH7d3fThQQphZCnIXiDW8n9"/>
+                    <object xsi:type="turtle:URIRef" uri="U8je8UZalf8cqH3ak5GexBZ7SzVUt6JtEsdn9849kzXe2JQ9QqD37hjnZliO1E4onxD"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:QName" name="eCwDrqu3cXRlZPOtdychODc9i3aKIZGE7K9vj8iwclNoIpEmyIwVBXFT1Va0"/>
+                    <object xsi:type="turtle:URIRef" uri="obv3q8NxLCExd93qAzXi2lYnaZEQydAf5kaeLgcBMk5XsqzpiJvhXONpkxOvqMOWtKlZT"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:URIRef" uri="AKD58Gm9UrX7kG0CbeBJSr9owyNdHRSTdRzxgim2snh1d0qeKaftujVqCkRIBMaLiY6E0Q"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:NodeID" nodeID="BtbjGLfkkQO7eJfMCkKmsTVantJeHJQjawLaY5bJtwNhpe5AcDYjgMpGpfiW6re3lA"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:StringValue" value="GCCPN2ujDHtvHhPBsegnuTRByOVMTfPXBjvvZ4HFz88Wi8ZF5FDVQ0NvVLrbf"/>
+                    <object xsi:type="turtle:URIRef" uri="nkkKPcT6DFotbMFXDSMYxdZoDmWIFCHCzpQCXsWDoG9ZbhULIu5kWEeDlTqWwnu"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:IntegerValue" value="743532275"/>
+                    <object xsi:type="turtle:URIRef" uri="0KZrYLRkcBqCBITNA5lCUEkjpkLFIw5ds3syB8edEjGxyO917JDaMc1hKj6I7Eqc46"/>
+                    <object xsi:type="turtle:URIRef" uri="UiQInaahZ95JaoPwcOz8yGhrmWSnaYRHhE3FbStb3NacAOsYSCHzaLgYFTznpeg"/>
+                    <object xsi:type="turtle:URIRef" uri="o8dhnidKr2Swi5y0erUaUvxxIIHw2SbaeAp4ZXx3HoYSK7MthXgKx3WNSc408hFe8"/>
+                    <object xsi:type="turtle:NodeID" nodeID="1DTZJ66frV9anXKklW3SgU8hINASItB6Fblhz3W6JPFzkjmvxsVEP1PTtEcCri4ENa"/>
+                    <object xsi:type="turtle:NodeID" nodeID="sepx8OgCDdOb3hLua3vjzWZO4yogq2xAZo48nE9v8s3O78KBmKSLuTiRzl1oRaRzTvwdU"/>
+                    <object/>
+                    <object xsi:type="turtle:Void" nodeID="7DAMaaiclO7oXq4yrOLGAAEz38aXPKw337LoPIlVPantg3HTgqne9nyHBYVMvArSB"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1943400008"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Void" nodeID="oxWErm17pUWzSoo4576OYFiQfqy7vtHrZBAIGVkBBsXNWOS31z8Tfe7SIj70RqSG"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="KxDl9Ur4hPHeBxPJAdfGuzsYLpstDyhv8PsMYJZcWZA0RFcwvduh380hziQ6"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1469867765"/>
+                    <object xsi:type="turtle:QName" name="4lCO8mm9Wxy1qpRuTyvqo0Nf0jbrjlSdNyYYBunTjNbWxZafQblRWXnLiZUYRA"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:StringValue" value="38fuG2hlvD84nyVDoxbz7Q8D7eze6anAkFmDgxTFagJSZhKMeKhPZIGXzoEcK8"/>
+                    <object xsi:type="turtle:StringValue" value="yTHOLtKUe2m24uJwR1TnYWIIr02BCSQV3VvexlRzsApFbyQe1wsRl1s6szv"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Void" nodeID="lT77Hn6UBmrghh0X8YHoFM4rvZ3LoVeMgmlwi52BoJdh0IlsuRZIQwKBu1M1c1FZ1hL"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:URIRef" uri="eqx0TwJJGgWIDRWKqMR9k93uuy1MBUH9EDw0KursL8l8hOzMqn5MvIDAZC"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Void" nodeID="u8ry3E2DyhHoqRf8LSkE7WA5kZmNK1u6A6jmutQrhHKKpPnkanbwmOSKopf8gWUxNTuxi"/>
+                    <object/>
+                    <object/>
+                    <object xsi:type="turtle:NodeID" nodeID="PIaC7XSBNrwX4CdDPTzDnG2NS6zgiGCqwFlqrhrPWgvHJK5YzlLXaW3suZBXdj4HvtA"/>
+                    <object xsi:type="turtle:Resource"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="dZCrNiIT8acrCSARtqFYmx0Uyp1TAD2zTDAWLT6b3l98gGzmKT7t1LeigWw8l3PSI"/>
+                    <object/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:IntegerValue" value="831975064"/>
+                    <object xsi:type="turtle:URIRef" uri="xmXYhZsOjeRxn88xbz1DUDkfs2HG00zGwT1MyuxhJvLSB4rogwpcNIgXnckLgys"/>
+                    <object xsi:type="turtle:Void" nodeID="ChIn6ON00Ac8O0XGEIHrmOQ4JL779VgTMsuKdBRr1yWQYkoLYhpKSf3sWdNc"/>
+                  </objectList>
+                </predicateObjectList>
+                <predicateObjectList>
+                  <predicate xsi:type="turtle:URIRef" uri="O6bMDPKxsN9uz08CfDql2xzqCyZRctGqH9JnIL0qRtlzr3XH7Baj3Wch2rhKqOHPb5j"/>
+                  <objectList>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1620811961"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:NodeID" nodeID="GOt3FNwhkWeCv4WgKMuGQUF5F56Ph79pQP2eYHKPlbvxOA388ja2OxnmGao77BM"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:StringValue" value="rAJhti7uNerUQ5hkxerdswvQeDxxC3IeKWYk8Ieu99ueiEbJC7aSlHN5N9DKR54niY1REC"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:IntegerValue" value="-2125102292"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:URIRef" uri="g0lsTa1yr990q2mXWci1yJvFhuKVd48tt23RORE9GRJw8MVPMAJhkkVuN4vAeLe"/>
+                    <object xsi:type="turtle:NodeID" nodeID="16EmIvbrCYXpYKQU8j2ZsStD0W7yejqBghGhWK0mxeXnU2Ex9Grn9XT2TgUrPIxue5jB"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:IntegerValue" value="256691767"/>
+                    <object xsi:type="turtle:URIRef" uri="SAJgm17mtrlPoye5nOyMluy9TTcRXlEls3z40tCd1stmj2YyQh3zOm9LY9gtNViOIjVX"/>
+                    <object xsi:type="turtle:IntegerValue" value="2095893085"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Collection"/>
+                    <object/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:URIRef" uri="N3oQHkbkWVzLGwhR462Yc14pvU4dgz6qLoAdJDCTF4kabBLZUc1a70iJHOWxUVwk7AQOa"/>
+                    <object xsi:type="turtle:StringValue" value="eDAg1VYzqh7dQIAMwjx4TFS6IbAOqq5Vi7hKCnKtYokY8FLURKIXRaqHit11"/>
+                    <object xsi:type="turtle:StringValue" value="RCkv9PcKQjlni9qySFkUMO4sbTMUygL6poswh79Cu3dS2tyjzl5g9RhCH0W"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="PNyhDv16Q9eZFXTIlE7rLurIcZm2cjYHR8eAAdhVGn0XMvnV8eNicRhDf8UHb"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:NodeID" nodeID="IHnmQa1rLu5JCSOsEPpQn3PgIXHCRJBQgFnh7TBUwMcAcng6BoZ1Q0oAQwZT"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:IntegerValue" value="1013367853"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="6rH9kRrtuRJtBMOnCA71CvjP1vYNaAkYUp8JifQxGNpQXmdR29jWCqD0fZntF"/>
+                    <object xsi:type="turtle:IntegerValue" value="946946739"/>
+                    <object xsi:type="turtle:IntegerValue" value="256814118"/>
+                    <object xsi:type="turtle:IntegerValue" value="1974355321"/>
+                    <object xsi:type="turtle:Void" nodeID="sYrlAAlX2s5lKF17iGwhIZaTjcivo9qooY3LQ2KM5CZGAodPEr3RGx6WksXgxO"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Void" nodeID="E6vY8if9YoPaPRRaCOlonvbgohUUu6NIUlZ4UvQ9AHvpXtupyyzcvLG3Z0cUPojXQET"/>
+                    <object xsi:type="turtle:URIRef" uri="6bKv4NEEkpraGcFewot0RroR1CBI5qmYWoXOijaSlmm0z0jMzqzQmerRoeWVwnCE3pMx"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:NodeID" nodeID="yF2DkQfckFsJqFfSQ9tO0HPUuOs6yZLsiyzAIHz64Q1VHDd8n8eCAMYKpVbe"/>
+                    <object xsi:type="turtle:NodeID" nodeID="KHdm71ZSGFQScPcmjjt9cuDuAuvmx8v2USl9aHggb2HCD2F9zblf511yQRTkrp2"/>
+                    <object xsi:type="turtle:QName" name="EoSClBx037KvfF1VwJT3Prjx3baNqp3iBdMa4rvpV5JOp3gdguLLSISRBHc9bIwJw"/>
+                    <object xsi:type="turtle:URIRef" uri="ACmooB7BNGAJEnlbOvuW8h3Yyap00ebcpSidEBeVUmQ3saO1KzfFpu4BIJIcUjgb"/>
+                    <object xsi:type="turtle:QName" name="Wh18n3IaL5gbqDLLU1iiCXE4Y6HCkmLM6tIlGrxVpFk5Bu4sdfH9qN1k9BQhfG7"/>
+                    <object xsi:type="turtle:URIRef" uri="nIZUSmIt9o9Rx7lprURbAZmunfiwOzQiFNUQT1FSv36UEXdYI3vT68H0IsLlX"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Void" nodeID="em95j1Pi5sYRWma23DL1J7cw2NDpAFfWPhMn5LWqZ86wDqMYwFLM0YluRNm"/>
+                    <object xsi:type="turtle:Void" nodeID="FD0Ru0KLNE6uER7PF7QkobtUWag5Us9S6vgTvFIdQcBsnQHLpGqwx2sjzF8vHdcD"/>
+                    <object xsi:type="turtle:Void" nodeID="OTfbtG3mudWxeNcLW8rBtAqUNNtcL8Zf7F2f8iHE36ZmQTvtcMWIkLWWvndgiLiE96X"/>
+                    <object xsi:type="turtle:Void" nodeID="Dt3RoRJzdhikfpDCRvo8uhChQEQkIZxtu8jVYwZbPAdpG7b0zRwBZ5OO5MSW7pqRU"/>
+                    <object xsi:type="turtle:Void" nodeID="v3eN9b2zRd6e6IKZBk3Jm9cDfEFne8pjM74wwgzh0fUxlpYwN5523vwpqJONFaziAzQy4"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Collection"/>
+                  </objectList>
+                </predicateObjectList>
+                <predicateObjectList>
+                  <predicate xsi:type="turtle:URIRef" uri="lVEK8BlMdp1DKhk0nWC0HonQApIF05IMUgY9WR8YpUNF81sfXez2PfG2gNLkw4"/>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="kdDBSf19n7pkfjJ0T13CaUK5tJQxe3mwug9eOoOF79uSFuHcgaNCiO3ulYay2y"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Void" nodeID="ZK8g6quXmaQZoHRri5V6crSHegLVITVqjTN1skPBgTh41igobTrzeD8YaMe2Cs4uQ"/>
+                    <object/>
+                    <object xsi:type="turtle:IntegerValue" value="846793959"/>
+                    <object xsi:type="turtle:Blank"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="SEW5uWJtz1XcrHbgkvSR98mc2fpl3CqjZeY1uvhrEZhqhdahrNeCYGwflaXrvbliD66"/>
+                    <object xsi:type="turtle:QName" name="vGjuzeiPq6uYOi7TTDDRAhNFkYdn560X4TStzMCMCXpJXAkNcdgqyLIYYnhq1fxEgO"/>
+                    <object xsi:type="turtle:IntegerValue" value="599287161"/>
+                    <object/>
+                    <object xsi:type="turtle:URIRef" uri="t7Vy2Mme5Y2Iky5dfveEA2m2xmQ89I88YZ3bUEn7i3P0wLvWJon4pFUTXClu1I"/>
+                    <object xsi:type="turtle:QName" name="r7FcwiHuueuCP3DwM4a5vkRFJftCD5TcW5piFxl3IKQpjEsAw8BFjPGzK6"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:StringValue" value="JHhYaQRagPPrZIHCUzLCBTUssxSBzT50Go0lt27XBDAGKgcM5nODftQtCmckq0efX"/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:StringValue" value="yews1mgp3uTWYmR3IPDFUeDUxDki2SW2jB7ZgTbWm3NIlHKvWL3TvyNiqp"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object/>
+                    <object xsi:type="turtle:QName" name="0QnQ3BOLPWyxHLQEnT4dDirRgPkGnRKhB6VNndeKDtJALHIzAHKunk8BgTEJITw99V1PW7"/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:QName" name="Aotv4Hx3IL304LIfqWMsPmc5F1SGCK9Pp1PV6TUnhuRVgjknZnailgccaafA4XdSAJV0"/>
+                    <object xsi:type="turtle:IntegerValue" value="235056697"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:NodeID" nodeID="7bUDPohgWqYAnDl5hktsoETyqDzX9y1B36cjVQ0oON3mHmcPqbPj4PyqTHyHBqTmCGL"/>
+                    <object xsi:type="turtle:IntegerValue" value="239834897"/>
+                    <object xsi:type="turtle:NodeID" nodeID="Uj8jEVP0YrM0HkW1A5IbMCYDLFnNXZOZB176RKXRUngPqRBOoxi3dIgD74hPhvUrqbfADZ"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Void" nodeID="oWlCt6t1lHbPeQLPztYM1BePwLAaZfHYn3Qseqz7JnU3E6TSh9ncUYPxAKkPfU"/>
+                    <object xsi:type="turtle:Void" nodeID="AFGzN7scnTMPxO82ZFheraaxkaYbYYDFsH0RZDITAROvoQZN7BbUCT21tpoWbUqy5kgszs"/>
+                    <object xsi:type="turtle:IntegerValue" value="1240459024"/>
+                    <object xsi:type="turtle:URIRef" uri="XVWhtySsymG1ti245hGzoDkhX5y2NLTrnSMtI9nz35vj2WiBVKEd8U3cqC0N9XmLMUu"/>
+                    <object xsi:type="turtle:IntegerValue" value="-726846680"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:StringValue" value="ssvGs1KMaBovBlTZsk4P1sG0idtX8bqrZNPu7aZPtAQvN44z1yp8lSPye272Q"/>
+                    <object xsi:type="turtle:Resource"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Void" nodeID="wf1BmVEWtQuMfGFVvXYQ7dhWkvWpIgyn9Pn0EeZqELycLDMSGPHWGvfG4DP0ZDDwk"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1552267771"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:IntegerValue" value="-2057816646"/>
+                    <object xsi:type="turtle:IntegerValue" value="1700736556"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="2d1mciT0RwIsjIkwpSCJK7wGUe8QYv1FuteyMo9VJwv3fsEiZZB5I0k8C9BcqDAHY5p"/>
+                    <object xsi:type="turtle:IntegerValue" value="2069576566"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object/>
+                    <object xsi:type="turtle:Collection"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:URIRef" uri="btlbj6B4ila8JozVvTUl5yjX81nwCC4VGFsSQ9xpu8hRNG8N3ZorQnWild3kv5qAgYBMV4"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:QName" name="CBk0rebTcV02vhHgxyDjMVhyv5vCSilQHCTFwQnF5o2y6QNKqxGZUSJoNHm9uDUb9yBEBK"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:IntegerValue" value="18009209"/>
+                    <object xsi:type="turtle:URIRef" uri="TsefVnyR1r0d1FdtXKNseoQ9MZzQCvjd5f90ZnCC0leeNK28uulE1kPoorh0xk5nHARUw0"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:StringValue" value="WrOrvbkdSNyJoxYbYFpTRB75Hrng7gegBMXepDHXnnjP8ieCVXbkxC1jsy"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:StringValue" value="vKZUKISpAQN22thGpmUqL1fAwfg6XjfbZnQJsnIEQEZdLIUW8TrEcWMxXCiraaUygh"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:NodeID" nodeID="O2sG9KhPxNzzWUPQlpqZCa1Yu1vVw1QziCblXM5HFjxZTMWSM9NLdbn51cgiBsuB2"/>
+                    <object xsi:type="turtle:Void" nodeID="31EqYVxWTPZNgkoILFqGkzCfEY1bQsFikVz3s6W7XspexEEHU8kL3mCCgoUOgwQqPu"/>
+                    <object xsi:type="turtle:NodeID" nodeID="hggLQ1UtIjWWMkKwNf4H7oDlRWHTGoZJb0mwq3Ylyj10AIU0XN64NH0g8XDIklzU"/>
+                  </objectList>
+                </predicateObjectList>
+                <predicateObjectList>
+                  <predicate xsi:type="turtle:AVerb" name="pYrLTD88heprx2sFIvwuy1J3xFjsfzmPOMtuNRH7Q4tS2OJgblwEnSRmqKM"/>
+                  <objectList>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Void" nodeID="Na9U3NpDKnpq1VX6EjxlNgbclp05Vld6nYcsgcpcrhGEEadzvsSN0rNGGMUgr11a0MkJNT"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:IntegerValue" value="770949025"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:URIRef" uri="eSoltwyBegpz60hlGHkZmLWDvDnbDK9VMFOktw33xKNGPt3FbpGvHmtExmATGMePO5"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="VynX9mqOQVtlYdWwmqJn6qqOOzHnAphGj08atBaSgUBLiFFeMDeF8cXdyd1PDB"/>
+                    <object xsi:type="turtle:NodeID" nodeID="Hh7OaX643DIk92NQYyYsUsZcTm6MhWPkcdkkZE1qvmm3DjsOZEEVJNoqFle"/>
+                    <object xsi:type="turtle:QName" name="9EEJ2qvlnsAf21jfAr65wcDHRRhqR0sQUAoCHKgEZcAMSmkCdscUgSeG3YWIau"/>
+                    <object xsi:type="turtle:QName" name="QgYqOGhu0oXH32PcyrZEeMyG3XmI9QUdIyYDstdEDcoiNlMsludn8jvnc3md5W1LBMUh1"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Blank"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:QName" name="7e3DEInWPUk8yhb621gx2sKWiyYDw2Ea4R20Zrb2aKOwujTLmTA9qfqjHKlHetY"/>
+                    <object xsi:type="turtle:URIRef" uri="3kqMk82TP1DuZeAWN4HvUlfBD0d8eZonEoscmzT0g0txFepx9MExZ1XRozS0N4zSUu5"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:IntegerValue" value="-304023570"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:NodeID" nodeID="GisrPsMcgSYAYGrdqv8gtovVCYdjcyuIjmsUfDa8VQg5CZ0V92b1GIGq9rPbn"/>
+                    <object xsi:type="turtle:Void" nodeID="HudhFHpg9qdjfwyuFnWsONs6CnofFFOoXSCLuaLogsE2FDdinqGTaGuCLYXyeP8C"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object/>
+                    <object xsi:type="turtle:URIRef" uri="OcdesN3ypWld31Ma10sVYK6YdMA1KOBHCTWZajkHmhCFJmraabdLuOfMyYLZculW"/>
+                    <object xsi:type="turtle:IntegerValue" value="1193357841"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:QName" name="C0fOWeoZPeOExiNsXjIaG1jcrYBU5cZwq2FX3sDqq0q5EKePcOBUnLGdfpGhNmp0t"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:IntegerValue" value="841887333"/>
+                    <object xsi:type="turtle:NodeID" nodeID="l1QY8JOJdpObG2VRH1ic9eoAgM8rk6SoLwOve28kl4G7at2DfwUn2AfqpfH"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Void" nodeID="cYebqkggZTZd7FJk5TmzIDg446nSDLt5KwPag4ZqVmwk42Oat6So3PMYv6Vk"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Void" nodeID="vcPhGXkeu8iJgE3PUAbJYsdRZmxP6nudT8DQOmqHZtYCM7FF8aGtcT623ifIHa3Ui"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="5lcgy4N1iwdt1Aj6iVjKABeWSSJ0CdHGpExaGHD478ncPqhMo0frenXrygNog3JfZ"/>
+                    <object xsi:type="turtle:QName" name="Hi0Yf4kXEj1nhUQBkWNCsddyVoLYPNTPzqjkESAouju9rTS7vJFj5a07XxcDmW5Gj"/>
+                    <object xsi:type="turtle:NodeID" nodeID="f3erb02LoETfCVCWCQZn8WCmSqnvFEITNV1YB3LdiPSZ8JTKlKIO5aLN5pSG3pv0w"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:QName" name="zwg8uqOsh87oihPAeOoeIQ1ZlEtCdPocwfY8Swe72ZNfLbE4uCqaBkM73UuAb"/>
+                    <object xsi:type="turtle:QName" name="Uh4arR5J0G4GHRacCoUYm2hAp0YzxvHk4CFNnYdRYSkcLl7tYWsRBGkk4dmOci5tPTC"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Void" nodeID="TtlpUAMgIC7qaRLXiZdjOLhy4ZPBUTOlNvG3mNisQhSuv65OyeMEaZGaUcmZBR1fs"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:StringValue" value="GEIhfk8zD71LLghzTJN5wuHBnlBvoHcOTJHksecoBWfTeBnvHyQga80xBqhKHb"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                  </objectList>
+                </predicateObjectList>
+                <predicateObjectList>
+                  <predicate/>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="Yk0RZFCDY2lIOA9C3WHBKT1GEccmzEMX9S4LNDNjiHRmWkPaZRhnmOelNua8joM77x4q"/>
+                    <object xsi:type="turtle:NodeID" nodeID="iz92WtnLnDgTzT6qHmQYEM8yR5vI83BLIqX9iVSjhoXVj0iQL9PViPrqpVF4zf"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:QName" name="u9uEUE9pCTeQWFaadnGlzoNU6qiYGQ2QXm3gcMRdHNSHhLEeVSGGOc6DAqkOxlVJe"/>
+                    <object xsi:type="turtle:QName" name="a7ppckPF2x6nC8J90jZp9jnLjZmQY32iiDvruxvpO0BoCf9vEdFbN3fJHUODZnmNn"/>
+                    <object xsi:type="turtle:Void" nodeID="x3nZqcbKF0OrqnJT4EBPp0jQTl1RMtSqc64bYkKh1vh1E06Erng4hlC7ncMyUZR5iXW"/>
+                    <object xsi:type="turtle:Void" nodeID="APZo6kAU7dkXwvolyJPXTiVF9cvlIVMvkzNSbtFToQNMbFaPnVJmlieXMyXwzeiC2M0o"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="xBKYxzenZKSHMbL2fJqUK9yqhLGI4XLDPux1JOKH6AtFbYer3bn3yNM0iNs0bHVHajnIl2"/>
+                    <object xsi:type="turtle:IntegerValue" value="-480783832"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:QName" name="EW9hk7CnHtnZdZxivbFYjoD4i1QFZgHJSGzLxWaEll8LsxxaVlgRncBW6sKDzNiFim"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Void" nodeID="76TOObGARRqw4Q5JvMnI5UmwFFHXJ1W9f3L7cCVDGIrx15N6jh2DhgPIL9L"/>
+                    <object/>
+                    <object xsi:type="turtle:URIRef" uri="U1ACidRyI0DfquTjJFBcOLOMueHwMzHNbAhX5lPi7qWb4JzqNNdqSerfinBzpstbK56mX"/>
+                    <object xsi:type="turtle:IntegerValue" value="-597792548"/>
+                    <object xsi:type="turtle:Void" nodeID="IRpb9FmVoGZlW9ym6wh0LdW6nEDqta3jFd30mjkyzV6C4B2PG8od0c2Cg0cRDb"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:QName" name="VlkyZ5vW0DPtsLEkavsYBOQetRttXrMFaEGqARjMMcTgq3SMacHXGsTfrjHxgn7"/>
+                    <object xsi:type="turtle:Blank"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:URIRef" uri="RNdiaxCEgbBpF6SSMpE9fQ5oNAy5uVPCFBJGJmbcVZtnrvG8nlcYF6qxZ2td"/>
+                    <object xsi:type="turtle:Void" nodeID="d3AQdirX2u3FzmMmRSIhr2FjKgEVUUEXjY01Vw196xaSpQzsVqgFTN9YxamKS4"/>
+                    <object xsi:type="turtle:URIRef" uri="rwUFNVHtQsI2EnxsQPo5rs7weaNTILW4NpzNLt5hZxxrZpL7aNLHM1nEChQd6SVfMK"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="tmlORAg7Ev8t3W01iFqTqJZqUTasjidZny3HB2A7HMgRuKA6Kl70jw7PW31gQWA7Jz8Oa"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:StringValue" value="HRpQBDuj3MDf1Jqo5vRJZBBIjclI7m8cICPyp4CJdq6XFsTtLatAEtPc3Y6"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Collection"/>
+                    <object/>
+                    <object xsi:type="turtle:QName" name="LAet3msJSUi7IWkFegSYiztdB06iQ2lXBdIN71mhcJft54IKOfNRlOYtJT"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:URIRef" uri="h0J83qNhdtnFgaTMFA9jzx9nrYxgve3pRZPxyknjUCRN3NBwE5LPvKqP5KiQNF"/>
+                    <object xsi:type="turtle:IntegerValue" value="444169322"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:URIRef" uri="WxqF9vsiR8gXeW1Qo37lHbX8EYTHRbF3NLjLTAYHoq0wMv0F6KN0xEhTn2xmyi2FYo6dW"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object/>
+                    <object xsi:type="turtle:IntegerValue" value="1549589246"/>
+                    <object xsi:type="turtle:Void" nodeID="NxMOLbbgeod0zemRvLoEB2UcGHao0HceXDoFGLEsBZaurQZkcGrwOF7mtVNqOsfU"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Void" nodeID="tekadaI9PSmH7wR3BzusLZKNwjvPJhmtOON0NLsV1AeMO4qut8EnIXQBMlOj"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Void" nodeID="0FUkzpfDFh4jLVGAG09BCyBg24UqdywJk3lQqsZvLWhKqmp6SRwat8mnZQWUi0T5EDBISq"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1858552904"/>
+                    <object xsi:type="turtle:StringValue" value="pYrpKOMb7tmE79L6jo4F32Tyj0GiqmLplTAjE8CeISejE3ibi8SbPXejXPaURe3WbY"/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:StringValue" value="zRQAZ4HFyrc3VNOpIspKYQUdNzAe1z2ISiG2gUlYz9g5MoDE7g40BlI5rOo0uB1n"/>
+                    <object xsi:type="turtle:NodeID" nodeID="lDtkZH0zwH0x0kW024MrtnyMmx3h9g3IgaRHkQ94lcu1YpCt9oRx7Vu8WCB7dn8hlBv"/>
+                    <object xsi:type="turtle:StringValue" value="Qa5cTNM4Mb8PnOOWSk86jokbTzZsczRAOGE8dlJAAphS4fOvZf4JSVSZZ9rH5u04bJUd"/>
+                    <object xsi:type="turtle:IntegerValue" value="45567595"/>
+                    <object xsi:type="turtle:URIRef" uri="gBJ1wsUgs6Tept79MeBX2ompsdsYhws9ArVjHeTmyQCrL9UuKt9vjv5qCqy"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Collection"/>
+                  </objectList>
+                </predicateObjectList>
+                <predicateObjectList>
+                  <predicate xsi:type="turtle:URIRef" uri="pewllf5ethWPASnfp6cpKNmRmxSUf5OcGh1EB7b2YrJx3kDg3RLVqG1Nh8FMiqx6"/>
+                  <objectList>
+                    <object xsi:type="turtle:Void" nodeID="t6DIdy8r1hFtiL6xaSIxxlnxeTmIMnRpIbaY5XfC1RYW8W1LE9H1efhdhZx"/>
+                    <object xsi:type="turtle:URIRef" uri="HnoKH9gFTOMsokYssPsOSJtVoVzJP9w4yMAcG2twUOUeessgjxmiflgh7ovV"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Void" nodeID="sCQDhHKgn3v1TYgufdua1aWTIiQowceLqWZsg27DtUbYcxJSlKC5YF4PuaI7RQnDvqr0"/>
+                    <object xsi:type="turtle:QName" name="nqUoY9eA3yXhfCcgRRrMcnD1aMpU79ZFBHAZuvhBlCizL9tYWafA8fdB7889hYik"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Collection"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="YNV4mF9OR6yCPNUN4O7wNzdMtYYjiYgIKEUSsE0USiwbTZsjjGKXL5TluVWSQx"/>
+                    <object xsi:type="turtle:NodeID" nodeID="LTJ5LVxsnoo9u0zmTpdQKflqH8L06ZukJQdifAWcBOnfICbohqAWL1jjAo8oK"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1639876760"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Resource"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:IntegerValue" value="-793047586"/>
+                    <object xsi:type="turtle:URIRef" uri="AezvzY8S4obyAkfI8gHSYhM9BSFsJSf7cvGDkv3hIgm2PIdUNe9uPW2XuH2C1Shg"/>
+                    <object xsi:type="turtle:IntegerValue" value="-854975318"/>
+                    <object xsi:type="turtle:Void" nodeID="NSvjZuGnRykNHOsGTFf5BOToW9LB4NabwQEcOWTdM4DFAEiYyXHgDmgSfczY"/>
+                    <object/>
+                    <object xsi:type="turtle:NodeID" nodeID="MDCP5cyVDjkeviFo7K448NZMWoKiTrm9OTPCTXC92jQKj6aRpETyNDOUU3GH"/>
+                    <object xsi:type="turtle:NodeID" nodeID="FsQz3scdSbz01zJrLD5OvQy9en8x7sOmWJsoR2RvEjCssnXUwQqzC4xFCkSUzSASa"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:NodeID" nodeID="ITbq98TQ8UiafJ5rqdZt90QFr2CULXTSQlBI6pJVOlTCQriMBlCC6wPpGNhOm5g"/>
+                    <object/>
+                    <object xsi:type="turtle:NodeID" nodeID="SjmwshRdWFoGArwRsdpSgpvk7Y1QX1OwZk8d1O23nt6ifCGknlezHsqp91PI9DLYl"/>
+                    <object xsi:type="turtle:URIRef" uri="shkInZN1TaAYwzHaw2TKYudbsur9d8iw75baFUN99CnPbG1Pja93BdfDMmx9"/>
+                    <object xsi:type="turtle:URIRef" uri="Fp0BlXoO6xW22Ac2MDXPtpCk5AMOLcIvRDFZRCiTOGKGi6jxIDPRPiBoNu8ZC1CDN0"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Resource"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:StringValue" value="0uvRfVMgGa6fI18pQJTGLo0UUlkOEmBcV7ymsxhOl2ICkWICc2MtjQzUwz"/>
+                    <object xsi:type="turtle:Void" nodeID="1jOlO7P7oEhdq1xnu0gZAU86ma97G6egqlvvICT9iIjp55nNk022RG5ffk58Vs"/>
+                    <object/>
+                    <object xsi:type="turtle:NodeID" nodeID="1FDpkf4Bh3TkKGN5TJIw7khUM3cTHcwYp2tyrytM0kpVbsYZkCY2CnU1p3w0sx"/>
+                    <object xsi:type="turtle:Void" nodeID="jmlwuDwd9cuSDw9bgnadcOe0nIvkPb4zauUe1n8sq2UkWowNjDKJAV3kBnPU9A"/>
+                    <object xsi:type="turtle:NodeID" nodeID="ajIlNzgjFpVt1IaiuxmpI4MXu9WqoH8bZ9JcTfdUuyMMC3pNekhFmsuSyk5s"/>
+                    <object xsi:type="turtle:NodeID" nodeID="fL27OwtsTXVjldj4h5dTEb1aKq9gshIaBBKM9DFC6gf9FFRJcUFKY4FQwvQ5KmMtdnnvp"/>
+                    <object xsi:type="turtle:Collection"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:IntegerValue" value="1125251365"/>
+                    <object xsi:type="turtle:StringValue" value="R2GrVzf04vXLpHM5vR3Hk08V6t9z6lNndaAzvNzPtLtROFQG7mUxeY37hfVCXx6"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object/>
+                    <object/>
+                    <object xsi:type="turtle:StringValue" value="LqdvKpWwU3ZXHqo2KaMhcYfoKzvjL4fijXtxzorLOVcKJ29kgf5BIsbnbXQqj28vI"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:IntegerValue" value="-98912309"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:QName" name="E2O8i9K9MRRZsx3Bm7gRq2ifLLveKl09rWF0p3hXmWl5zMIDrvo4ul9tWjUVpQNui81gmK"/>
+                    <object xsi:type="turtle:Void" nodeID="Py600xTN1DALrgzAngObG4HL28tXvXdntBh6McbosfcMMdNHlr7J03HrWGOMgD2T"/>
+                    <object xsi:type="turtle:StringValue" value="aiA1JIlwOcvTNjjEwwrIJWnFkXPN7Yyn5tvamse8Y33jq64v9qaS5gbHVRK"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:IntegerValue" value="729888501"/>
+                    <object xsi:type="turtle:Void" nodeID="vkAJ2B6ALPhuBOTCDF13YNc0Kj7C8iXqWDCwS3DuivB90Z8H1jwgM6RrgdbPmJX"/>
+                    <object xsi:type="turtle:URIRef" uri="IM8ta8fmNGenA7tcygcuL1CBSDQdtYvUpqvwC7dMEX5ooqji3Zwi2zyhBw8WKhdS46"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:IntegerValue" value="1429027548"/>
+                    <object xsi:type="turtle:StringValue" value="gulmq4jndD6O3QHU4ryzk7zaObszwCjTGdWnTZXSYtAuPogXiUROalaghlZtNbkeg9r"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Void" nodeID="Z39gLwQaKOeOSCyQ0a5d749qBXUXEkoCZeUHYsEQADl1jojKt4LApk0wUep"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:NodeID" nodeID="XeYrXxMiN2KGIYjXM98hjRYRxyfY2mqfKGrPCT3Ea7ijdGAFLJ4FoIca7O5yh9w7Yp1"/>
+                    <object xsi:type="turtle:NodeID" nodeID="0usDVYe6BYopJs1mCeheBeOOcVkai45VwfjXE15OtARYUNYiabMwjMRmToYnn"/>
+                    <object xsi:type="turtle:NodeID" nodeID="oaM6PADaHShUlkEq8VkLlP5d8zwltHn6E9Sn9KWoo9GkzFiHIdVwZnvgH4XJqALu"/>
+                    <object/>
+                    <object xsi:type="turtle:Void" nodeID="DifzB0bofEEU0K5dNhe5aiXfJAdzxY6s93e9TRgpo3ClHJWbX8AJi3pt7kmkXanlGESNO"/>
+                  </objectList>
+                </predicateObjectList>
+                <predicateObjectList>
+                  <predicate xsi:type="turtle:QName" name="0yiHlwDdD7UNV8bYmr2VywCHlpVrYM93gdAt4XBuPMnyvoVdogWGhMQN6kbPS"/>
+                  <objectList>
+                    <object/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:URIRef" uri="ktsX1ax0dBxsn2bHECFSNKWhyvdGGu8pWvY00tBwLXWn98sL1yGnudDVTPDr4Bq"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:IntegerValue" value="1934583475"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:URIRef" uri="5XAyQmUjdKnfiEoS2K1DPXJ7beSELP0VhNSxEtvfc7sx2AHZuMj9eUNswek4"/>
+                    <object xsi:type="turtle:URIRef" uri="fSl7wA0YmZgsNOF8VieKPoPsZCi2mgVNc3SS9HGsGHO4mZ63cbfFTVldujeu20aht"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Void" nodeID="vRNRVCt1ySFpNqM6oRo95gxoSiyN0wN1MkMyBPMqaebOueUzXDa4bDKC3Jt2pvTvo213NZ"/>
+                    <object xsi:type="turtle:Void" nodeID="nu2Uofg6kcrmBgm7HKlTANPZJX9VR65tvKanpqSyVKls68hUQHAn4ujJ7l4ha4bdooiS72"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:StringValue" value="A7QYSjglL7bbjzGwkiol7tRcK5doCR0ONrepyKAwwcFyUhWgh6JeUitPh1WlEOKDL"/>
+                    <object xsi:type="turtle:IntegerValue" value="-1919027882"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:QName" name="WUFKU7KEz0BSJJU73VEO7oPTDdX8WA17KVTDwWhsc8x80XQlMOpV49j95y3KLIdqAhR5d"/>
+                    <object/>
+                    <object xsi:type="turtle:Void" nodeID="h3dcXakVuzzgiWzxLRAIez9ZXISiQNEaE2ovvrgJp160VpVNwOEGy1oFKLGTgL0niPJn7"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="K002Ece1tT58ht2ouvXlLRCzTLa9UlcLdJredAN0q7EMl9lozvzWbrjxST4A9Qk"/>
+                    <object xsi:type="turtle:StringValue" value="pNj6bGMdPi81GQXWdsGxeO5f3TZhmO1S27iOITK5hGRSwEHwmEaubvgJk2s9B"/>
+                    <object xsi:type="turtle:URIRef" uri="PJEFep12WOrayHxpbhgFpEGGctnSDxqlIvmDRNH4Vjy2UfQMO5N5ZnBXuYHRjQDMd"/>
+                    <object/>
+                    <object/>
+                    <object/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:StringValue" value="t58nz9c3EL1wQh44ubz96kQIfGxTM9yMyTKinSRkvmiN0LvExImomyxYxzUz"/>
+                    <object xsi:type="turtle:Void" nodeID="o437I9jWKswafeSaScrDISxUseuHVOtoVZKIwc9jRdKKdEeYbZCnzBddjQBmFtvKDWM"/>
+                    <object/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:StringValue" value="lraz8WyeeeqG6j2eh9vadEZQJABnZViku5RvUhfXih0Rtz93CZX9LuKyiu"/>
+                    <object xsi:type="turtle:IntegerValue" value="1154284610"/>
+                    <object xsi:type="turtle:Void" nodeID="lgKRWbQYV7eDKHVcp9fJ9WAzJf44urHjvAtosHSATGW7op4l99t7JYmcV8H6qjDU"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:NodeID" nodeID="fBHA2k9BHx8DbvU7c4BLbc14QfJgTcEWGDN2MDjuODOlKVXOODZRmS1FJo7KhgJyvLtMf"/>
+                    <object xsi:type="turtle:QName" name="0s9EB7GnNFNLlMh7gpQN9Xr0CyPs86pmxyVZ98RCno3hlu2MYhSNcZPuHVhjik"/>
+                    <object xsi:type="turtle:URIRef" uri="ALSEu7gmKG7CUGY2ZtI453F6gMRzxVHYZWjNR19vnO09AXQWgJ8krvfSf93uUaqI6Tfx"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Literal"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:StringValue" value="6YcafaqFMlKESojWPRFSJZ9L5IlIfPlXIiCex6lvAwRoP9Sk0eYSDPlc6qOZ40nIMi2"/>
+                    <object xsi:type="turtle:URIRef" uri="2lJqlwarGcvziLV03p07tSqPSwF1Lf68FCDASufFRCVR6uOu5VA1RYRGAsbtni35pv"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:Blank"/>
+                    <object xsi:type="turtle:Void" nodeID="MFTu1ikQKXGkDsDf2w4FDIMFhhxA32Cbk6KU7OO9DBhSAr90N8NaMWVDP6oGCAfG"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:Collection"/>
+                    <object xsi:type="turtle:QName" name="QqSHDl5k3dZ4tDaV7sWwD8Wh1hxZEKLw4IsfDRac3n40geKY3T4dZvfdK1Msg"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:BlankNodeContent"/>
+                    <object xsi:type="turtle:IntegerValue" value="1883445674"/>
+                    <object xsi:type="turtle:Literal"/>
+                  </objectList>
+                  <objectList>
+                    <object xsi:type="turtle:QName" name="WtRSxq0f4IOKaJDHKtLR3kSFqGtFfcWpDKIATB5g79PS0vhXxhZmriPRLdP4A2mCUmfb"/>
+                    <object xsi:type="turtle:Resource"/>
+                    <object xsi:type="turtle:Void" nodeID="UoFQh8DioWuXF542e1xxh3PeTAibHZFfqfmRbBmeGvkFjZZvOZJGnKOezULbQXj"/>
+                    <object/>
+                    <object xsi:type="turtle:NodeID" nodeID="mpUorj2L8UhhaKxKSGg1pHswf8ytPI6zjwUNe0H3q8F277wM8eXY8c3OqhncijTkTy"/>
+                    <object xsi:type="turtle:StringValue" value="Xob4bqKuxpVZJjfXWVV36QvLe8eAjvYg1E5bmx08630luATxbss0n25fuUQQNelG"/>
+                    <object xsi:type="turtle:NodeID" nodeID="ac2Ik7MDVVk55Yr6R5Mes1hLXITbYYxNahYlUwOmyix46pfOuPxZV0k2cEcS3v5F"/>
+                  </objectList>
+                </predicateObjectList>
+              </object>
+              <object xsi:type="turtle:Void" nodeID="RvB6EKdJFhhPPDqGrOQ2mL33c5z2Ak7fBn7dhk0NkYdtfLZi3ZvRmpI2ikmZYZ850biKg"/>
+              <object xsi:type="turtle:Collection">
+                <items>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:IntegerValue" value="-1264287493">
+                    <tag/>
+                  </object>
+                  <object xsi:type="turtle:IntegerValue" value="785354218">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:QName" name="L4ps58UB0ZkBcWXiSgAeCBGFVoTKAD4pbSWF5xeARBlsBLS8G40uagfh1tT0bxOeoO7"/>
+                  <object xsi:type="turtle:QName" name="s8tgON07TJ7pNGR5Hu8XpEeB38EHUn9xYzDIYy07tLLlVaXRERGwBSkFmE"/>
+                  <object xsi:type="turtle:Literal">
+                    <tag xsi:type="turtle:LangTag" lang="nUJzLA8Sets7Tyw2aC4iIayjTMkcuuYAkFgTGG624YZTJotgM0KCvVdYezHRfJU"/>
+                  </object>
+                  <object xsi:type="turtle:IntegerValue" value="-58550010">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                  <object xsi:type="turtle:IntegerValue" value="-1458624236">
+                    <tag xsi:type="turtle:TypeTag"/>
+                  </object>
+                </items>
+                <items>
+                  <object xsi:type="turtle:NodeID" nodeID="94eQVzW0OYa0BQ0nzw629Xx5bJRN84pPxaQnJEQA0gHyHuDE0J3GFxY3RjSfaropioyhF"/>
+                  <object xsi:type="turtle:Void" nodeID="dqsQkVXquuWHXP2ntWvDX6V3JJsL7oCpyqINsNSNDxZdPRfAL8Ql9mTSWjgRJSWJb2f"/>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:Void" nodeID="isjjUnh5xXLbz6ARYEGRVE15tioKQrFiFdMtTKcShZICsetxnTzRN0i30UDWtGbonei"/>
+                  <object xsi:type="turtle:NodeID" nodeID="dpuyqqdC2kxW51IUDb3bO6RoQ0p8m9n4nltwNIiVv8gmQsWYd7bFkUwahpa14e"/>
+                  <object xsi:type="turtle:NodeID" nodeID="lSAUXAABwmYtrtZqCQ4pOo7usmGM9YrKbSwXJULRXSg7IAAjSDh8poAqPy3kgM3zX"/>
+                  <object xsi:type="turtle:BlankNodeContent">
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                  </object>
+                </items>
+                <items>
+                  <object xsi:type="turtle:NodeID" nodeID="IeT3JiW8Fbyy6XqzwUJnlGGuto73avREnWMachVu7HznlzpmiGf3giQGMXYcPXy9988rx2"/>
+                  <object xsi:type="turtle:NodeID" nodeID="Y54OEY0ggFFz6GusJVGP0SifbhJbOJAs1odxHlTsRyWm8zh3SCxFDoYuIcLr3"/>
+                  <object xsi:type="turtle:Literal">
+                    <tag/>
+                  </object>
+                  <object xsi:type="turtle:StringValue" value="8bmGF1kItUUSI20vqw8aOE2VYkQelYpdvkBwRBaivKXaRQQpl40DG4YiwjNK1Z">
+                    <tag/>
+                  </object>
+                  <object xsi:type="turtle:NodeID" nodeID="oDdu8CbTJCyGjRotkxvTgD23MCYGTcoHSe90qSXsuFOkBSgDpzmBd72w8qWPTDUph4"/>
+                  <object xsi:type="turtle:Blank"/>
+                  <object xsi:type="turtle:BlankNodeContent">
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                    <predicateObjectList/>
+                  </object>
+                  <object xsi:type="turtle:IntegerValue" value="1120839021">
+                    <tag xsi:type="turtle:LangTag" lang="Li1siQtIm9A40e3XtNGcvIRd57oyE7y7VBJOkqxEnTbKW6qjpBUAvNmnK5e122anQp2cU"/>
+                  </object>
+                  <object xsi:type="turtle:Blank"/>
+                </items>
+                <items>
+                  <object xsi:type="turtle:Blank"/>
+                  <object/>
+                  <object xsi:type="turtle:Collection">
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                    <items/>
+                  </object>
+                  <object xsi:type="turtle:QName" name="v8wEGz9QQv35kGUG81Z47eqEamTa83RTrfjUs8p2WIyhfoj51j2FsT6vTqppM8Tj5qRN"/>
+                  <object xsi:type="turtle:Resource"/>
+                  <object xsi:type="turtle:StringValue" value="8tDsamjrFdOknkUlYIPd05spyHqlG6tJ4A0xmBr6kA293QCRRfdHqfvvnfDqVs4pWpi4e"/>
+                  <object xsi:type="turtle:Literal"/>
+                  <object xsi:type="turtle:Literal"/>
+                </items>
+                <items/>
+                <items/>
+                <items/>
+                <items/>
+                <items/>
+              </object>
+              <object xsi:type="turtle:Collection"/>
+              <object xsi:type="turtle:Resource"/>
+            </objectList>
+            <objectList/>
+            <objectList/>
+            <objectList/>
+            <objectList/>
+            <objectList/>
+            <objectList/>
+          </predicateObjectList>
+          <predicateObjectList/>
+          <predicateObjectList/>
+          <predicateObjectList/>
+          <predicateObjectList/>
+          <predicateObjectList/>
+          <predicateObjectList/>
+          <predicateObjectList/>
+        </object>
+        <object xsi:type="turtle:NodeID" nodeID="tEbyZ4GLb3ypS3ZahmkKFekJOoxmBTTFoJnfNuN7PJpb7nsrIgBAZnAsqz8H2KId5"/>
+        <object xsi:type="turtle:NodeID" nodeID="8aG7wZDJ7Q01qB83ZZ1UeOGVOmtID1p1E9kMGOFIWOkBNjPrjM9F5l5LzOeyFM"/>
+        <object xsi:type="turtle:Void" nodeID="UnGEkX1HlfqVkvP0SzgKSQp1jm3v4CxoIQ3XSLlCCSnVYIbkx26qlec6kZ2x5rNI"/>
+        <object xsi:type="turtle:QName" name="7VBCOnr1uIG4hQUP1Pi0tTYcgjOYxZLHqH4oVIVLiyZKe6Rq9s90vFsj8Ix5VwHuOVa4"/>
+        <object/>
+        <object xsi:type="turtle:Blank"/>
+        <object xsi:type="turtle:Collection"/>
+      </objectList>
+      <objectList/>
+      <objectList/>
+      <objectList/>
+      <objectList/>
+      <objectList/>
+      <objectList/>
+      <objectList/>
+      <objectList/>
+    </predicateObjectList>
+    <predicateObjectList/>
+    <predicateObjectList/>
+    <predicateObjectList/>
+    <predicateObjectList/>
+    <predicateObjectList/>
+    <predicateObjectList/>
+  </turtle:BlankNodeContent>
+</xmi:XMI>

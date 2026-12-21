@@ -1,0 +1,11 @@
+metamodel,instance,change,verdict,time,objects_before,objects_after,values_before,values_after,violations_before,violations_after
+Macro,model0/result0_100,rename class,SAFE,4160,108,108,152,152,0,0
+Macro,model0\result0_100,rename class,SAFE,2707,108,108,152,152,0,0
+Macro,model0\result0_1000,rename class,SAFE,4028,1082,1082,1959,1959,0,0
+Macro,model0\result0_10000,rename class,SAFE,4131,10277,10277,20242,20242,0,0
+Macro,model1\result1_100,rename class,SAFE,1548,114,114,238,238,0,0
+Macro,model1\result1_1000,rename class,SAFE,2256,1063,1063,2149,2149,0,0
+Macro,model1\result1_10000,rename class,SAFE,2582,10004,10004,19517,19517,0,0
+Macro,model2\result2_100,rename class,SAFE,2071,155,155,238,238,4,0
+Macro,model2\result2_1000,rename class,SAFE,2085,930,930,1706,1706,0,0
+Macro,model2\result2_10000,rename class,SAFE,1947,9551,9551,18923,18923,0,0

@@ -7,4 +7,46 @@ dependencies {
     //implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk8'
     implementation 'org.eclipse.emf:org.eclipse.emf.ecore.xmi:2.16.0'
     implementation 'org.eclipse.emf:org.eclipse.emf.ecore:2.23.0'
+    implementation project(':neo4j-io')
+    implementation 'org.neo4j.driver:neo4j-java-driver:4.2.0' // ModelGraph : requêtes Cypher directes (même version que neo4j-io)
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.7.0'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.7.0'
+    implementation project(':config')
+    testImplementation "org.jetbrains.kotlin:kotlin-test:1.5.21"
+    testImplementation project(':modelLoader')
+}
+
+test {
+    useJUnitPlatform()
+    minHeapSize = "256m"
+    maxHeapSize = "2g"
+}
+
+// interactive MindMap demo: .\gradlew.bat :evolvingModel:demoMindMap --console=plain -q
+task demoMindMap(type: JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('DemoMindMapKt')
+    standardInput = System.in
+}
+
+// interactive MindMap demo, selection of the 8 most interesting cases: .\gradlew.bat :evolvingModel:demoMindMapSelection --console=plain -q
+task demoMindMapSelection(type: JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('DemoMindMapKt')
+    args 'selection'
+    standardInput = System.in
+}
+
+// reference test bench (menu): .\gradlew.bat :evolvingModel:refLab --console=plain -q
+task refLab(type: JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('RefLabKt')
+    standardInput = System.in
+}
+
+// interactive demo (library example): .\gradlew.bat :evolvingModel:demo --console=plain -q
+task demo(type: JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('DemoKt')
+    standardInput = System.in
 }

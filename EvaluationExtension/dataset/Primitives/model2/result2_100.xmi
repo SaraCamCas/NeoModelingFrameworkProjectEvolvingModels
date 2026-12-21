@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="ASCII"?>
+<ch.postfinance.zvis.model.primitives:AbstractType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ch.postfinance.zvis.model.primitives="http:///ch/postfinance/zvis/model/primitives.ecore" name="5b1UsPYNPgm6irYFxagzk69JYnsvqFZ7B5EyRizss1JZgjuRIOVSh9QcaWJtIo65ly" parents="/" children="/">
+  <operations name="lWrHJ7R1NMyY5UvxtQOuv9KeeSZNqXrsqp1qFs8tovwdTOQ308HPFDPClDCJelJ48wqn">
+    <returnType xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="mBk6WRdp0nq1ZVgRFjXrjYJrN8u91ElzmYNgVucge8zD9YVHdcF48MTv7d0WMMz48U"/>
+    <parameters name="lszx0o10e3plyIm1oVZ8zpVIbwgNfUnchFajKrCf3J74s8PKF2lDpoSVn6B6PchzGKsWCq">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="dcJI4KSdiBwASogZzir7gZDvinaX8kN1mJSEmfBbCCst8738rR7UEHOpqEZ8"/>
+    </parameters>
+    <parameters name="isTxSf4c28OIWQFMcpEcqms6BTQpinfqHeASoqzngPvufJrzUJ1XkToOWit">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="PQuUiSwhmP7XsoO6mJzvVBlyp5avMi9IQSYHdR28mv0VbCJkmNv0GkjfGiPq" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="Nn9dkz31pCmhKIXYPR7Jd7MWvDUw54gSC7TSaL7Xuap1GFAE0j3JDfqLoLFZ6uE" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="PZm9DyCalcsuzQgNWVdRCXPywbYc3CiJI9HchHQBVJpmQ9DyCDs8A5KFuGxqnb">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="TUMuNgK1bzXvvOjEpI58SnsTrbGHqRjZjutzXueSpzLCgLNUloj9sB1c0p39wFrdvpCHvg" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="g0FCCwg8r49BfwLhcXU3Bdq9VNYRCNSK3x3R6XYs3ut0dt2OP843G1Zjx0eddApeyPHjv"/>
+    </parameters>
+    <parameters name="iVuAtMgUvZF50rXe61nH0h5oOiqCTy4OzJ1ue1IjMdjvY2Ww9Iys9j15WCy" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="J15NRZWBks8qbNIcnPz96fEdYRahIVIrUkhB8ouNo0ljGke08MgWwikJVwr"/>
+    </parameters>
+    <parameters name="yfaa9BCHC4f0surYHWe16eRSrrQc2DCCqEjo28QgGBu7WovvZoc35qG8f4qhJkB" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="3YX8DWBaENQ7xut6Buez9bObilyb3sVa3mOQDRWJZl9kvvvsLyc1ePL48v"/>
+    </parameters>
+    <parameters name="t9hZTJdTE8qajyppQyIpCusLFXYqG7APwuiliOZZnod8hn8TtPNw0l3WLxt2kKBVHB4s" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="Y3hPnZRqjrnKYvfQqaHk1aZcmdbiqPn8bOMyrG3sIHVJ214PzULWdpCXueh6eD"/>
+    </parameters>
+  </operations>
+  <operations name="OPHKmbF1q851PVUWBvju56k0VDWYijMAzB1aHQEzWhfIyVgJH8dsgREqgmdLW">
+    <returnType xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    <parameters name="J32Yeq834LIxLHTkuQNjQCJVuijH8h9wN9AKjGeXg45FBOIQA115wENRKDwfr6BThDeh" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="FfBd0331qJdiUVEiVIZSEoWpa8ni0EYqpdUv3unTAO5V6q1UyLV5k1iNvhfKkGhxRcp"/>
+    </parameters>
+    <parameters name="5YuCafMdq16G5nO3KHQZLzENfxOufJpztweAtj1mf92cFZnPpYqMmrZSnz" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="CkdlnKKqA8VP8PcaNSbF0ew0nNsUGTTnGSmS8zmApAuTopC7dLalcPxJnYsDWX"/>
+    </parameters>
+    <parameters name="OYotYigtemE1xJt3mCvDJl0LYZHTiye3laXEztguZeEH8xRcA4X44azfi8vhB9lm7a1">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="ZvZCw3LY6N2xdvjKkoDQcjLjAyD5C0hetztbB6uC4tNt6U6dk3PqeOJx1kHMyU" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="xlsHLgDDd7E0vImFbs9ukSPiPKaAct5Juy8EogHIjsnNM94HhTuFHL996RGh7H3D83f"/>
+    </parameters>
+    <parameters name="8hkhbsz0JKnwAh3LS69or5gAzM3fo4B0C9d1h8Cv02JTGvjLecMjlz1h4n">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="NC7fQs7tf4At6KB7F8wtflcU6INvzmRnB8g3TlW70jDVgXLjISafSYgwIoYSkjxik1J2E">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="sj966zPXtISr77l087iPVDo7m2uz79NFDsN1VJ0pt8bEgPuk7kTWbVR7X7daJF"/>
+    </parameters>
+    <parameters name="PSRpNVQrjaG3pW7kDPbnts2pRGE7tT6GHempw5Asg8Or9SQ22NPYVCXHBz02PI">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="2Xo1GNQOXJiZJDXx2JtKlUiPiOAjAgMVe4qUhKpuVRD6yjIbxTA7fUkxOk4XX57SBO4">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="joqay2MtXdYMfVyd07RaIY4ytY1mO5n3wVSniVSDoALSD28ty32zv44DEu9xIzlxu6Ul"/>
+    </parameters>
+  </operations>
+  <operations name="1ZLQa0y6oi8x9OsUIFj31EHxBlKmP9IDogITVJrhywUgJZgube3WOFE8UdCHlR2M">
+    <returnType xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="bBRriLseS3OE6Ivfcad11GLaMEi5iH5VFuoAQ7e4aiSLLRQsDOqbwXdm60zgLv"/>
+    <parameters name="xqzTyqOAZPLzim9saMA2mw7t3RlqAuGKHsobMvXdggDy4VPw7f98KsOKDUhLwcVQ">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="yKN0mE4OGKbBcKIoBUeAeCS7ckubvIFlJwojErxTnsAxtc3ESGMKa5gkVoG"/>
+    </parameters>
+    <parameters name="oOAwL0dvdLDHPyHl70HyZlVuROa5gjUK8Nwn8fOg3jkiK11rKDv2PMIydos43verjJebg" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="U8UkXAtvubNGMvPI6LigEEl90GhniKUphVyXfkxrbBmeTt5uXWgwdlkAc0fO94Z" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="Nx1ybbSrFzuxb1V3OT87CoBWa0t4vKCcpkBnZuaa3Xwe8BaxzYCYDftx9eWlgyDaAyaM"/>
+    </parameters>
+    <parameters name="EiHAEO7hYfGC8WtQjypjYiJt22Zxbr3wiFvrsEoMX5Zjbux73IswzyPZIh" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="YGHp4hvsD9KezNhOtf6w2X19oI6FDFjBRDNaSmlIpRz3yek2Ob3TZIyIWD"/>
+    </parameters>
+    <parameters name="94IjV1kL3SwZaaJn7lW1ypjnfxO7nJkrIRVv8hhmSzprtkra50GiPRmzcxWC" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="XRZfSwocEbdY8phHOUbYcUGnR1bRloLVi6BgqVUoIJYb92HTsoPOnrRMKDKZUZR">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="u5DuTga1nTTDhWnzmXWsggrAsDgnBQK5A9XcwBRlOQxcpIriCRUQZfrPW5f50"/>
+    </parameters>
+    <parameters name="0a0O2KLvL8DEdYWYiE10Bds0yRYCwjUOBjGDwvDKFjDRrBhi9crGq308E4VlsyBDk">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+  </operations>
+  <operations name="wlYyiiAwMPcZQQp2BbEQQTg6UUOXA2ttAMMaYdnhE3vpKhRLY2OdQVB6x80wMDQ">
+    <returnType xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="kdkT0rZortPPt5tXMUF1biD7fOcKUX77QWKuV4eTo0gwQCcU8vnvywLZos9"/>
+    <parameters name="5gBPndgCTBxxjE3fTsw7oLWAU2Hqhcx2PrDgxQuzsh8czG7okjp3fiXsyy16XFwxzX7bnw" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="zM7kvo3AzTXu6YkpfANtttF1xzdo8CVbxm8P0OLfx1mwC6AVTRgYBguAlPla" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="UqE31Qu60OUcWBaeDgXGP5BsjVa6ttVS9iEwkSWvmpziNopqvCZ3co2x8kmI4ZODe6J"/>
+    </parameters>
+    <parameters name="NnHnDstwkOjTY0GJrEDxB7R5L7Bvk84HRWbMIN62YgYtwtPaOEdaJ4JNNlsuwrBC" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="nL6x9tTdmaFFGTOChCIISsREM5r2wmQCNb3SD2bBmBKAHCQMe8paWtiiNoKa">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="tgfufu1n0pvbMci1ozOgtcMhYCKsCvL8pnHoIUdHT0jXky0t8tv9RFdim5sgtTh4t" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="uf1nLQZpIoEfmr8ORRDxkX4rL6HkHJjrWYME7xJMNgg61endJbw69800SYDp7yE0"/>
+    </parameters>
+    <parameters name="ID9oTHVxtMHwILHankIrYCc31zNupWZqmohQpgRgsYM8qhEKKET0tY9Ourqm7PhOgwwRe" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="zEJUEkPfXidN6lMXj8GJPWl61MOqk1sxz0XkiLAwb9xELlwlmU5wLkheFI8B" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="E1zyYJFkzmHLZJZuxxMNkGONJYSYT6qLuUSGM9ExCg9KtVZLP40Hg9r1Khq"/>
+    </parameters>
+  </operations>
+  <operations name="r2dUDIrzHnnvBSFTgZFu004xGB8nQkRci0gDD6okiPoLTgri0qYgKtX7kAZ8hIYAl">
+    <returnType xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    <parameters name="zrtCU4pKI0XiL73M6q3O5uf0FGBDxTArivdBvv4MhXfUwZrH1Lfc8caX8L8s751ty6" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="FohbZIBrinxQ7f9cfQEFpB7gYFZJsZbm2kUUyGtzTJjwnWBTovYZEV5J8W9syJCkECbhU3" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="bbxdLv1My43hjTg7kHV3MPa70jazpdYSDwC4YEDeiXy1N1bL6If84VsCmk7IOaCJK5Sl82"/>
+    </parameters>
+    <parameters name="oGzLlR3grN2Z1Amkgc6J2l56wQTaCELZIfI8X9EgdRZHVsD68631nt8cx5z1" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="OCXOezidHuzowrN8oRDCcXEDqMDrJwfiVSTIB2nPPzN3j7BmYLo3lg8Wus08INta">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="mPDCWZUQN0W8kNgcBchoV5RmOr27sFqeqNb0JdNrTBHR1ZTYYGdktSgji6Qv8HnhzHWPn5" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="Qw9cBar0zXOaxzNPJQa4y43WuPE3RcClR7XM8GILlL1I48JEuJ3AnGY6zzDcYC5HzsxTK">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="mexlfRvRv1dFM1MPbUbPqZ6pxFYqcu26G048TSmE5cgN7Z5YLEE6wZiVw5hdNO44oU2y"/>
+    </parameters>
+    <parameters name="Dbm8vUJWYFxSXWuAabh2DiGD3H1DaapGDkoGknCCjlLRTlJrWpXHSU5fXNG7S4aqjO" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="CTX7syQflCt5pGQRSCN9KGUMRUxERzNOMrxpapdwIMyuWmz9D6JyWWt5oM"/>
+    </parameters>
+  </operations>
+  <operations name="wqcrWTdoe35vtgWzbpbSfK7Cy3sG68hlJzNM9KjsttWM5ZgCTyC9nMrOn6L2Pn">
+    <returnType xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="qMwIiZdSgktOK11uwdasxP5hKHp8yVBNs44JDmJs14rsvMGXEfyUFfRpJWpL2iD3voTKYt"/>
+    <parameters name="CzMmRjEXAhcZgLWw1T3qi3OdD70YHmO6edyvG25JtZv1MgpvRwpkG4lSCU" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="T8CMi1QwcDkpQGcQlpucpeNbQVkInJlxKTbNk6bDUJp86td03kj5dlbUvUbsGfJ2ZiKj5u"/>
+    </parameters>
+    <parameters name="UwTsQQrqqDrmomyDFn9o8E8ZtyuoIbBQ9QmiiOmx5UbDUe40XdrmXGT0RG">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:StdTypeDef" name="zdYZlfMdomjmWhaUyP5lLNJ1M5fSMwLJSL5SYmtHeGafKewxVPXfQPbueKmAOj6G"/>
+    </parameters>
+    <parameters name="4wpmt7iur7zTM4MTghddly6DAFJxLyWM7gBmuxCWYjCYUdzlp4aDKuhIPszM0kS4gGsom" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="MgMreFGQN2H516KryxkC65JGk8pUS3skXxEv4Ehim3nvOgaSp8iX7sBWmLISOtr" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="ki0Svwu6wbTJTuQU5alTdc5u96QrAIDwt8Vm2ZAuaBJbvvdwjfZwW3Ifki"/>
+    </parameters>
+    <parameters name="4dX9Os6VgcCAR7y4QNSVfQ13HShzLl2qaum8TGvokgaj6UokrA2YeWwGBVYJcbIYt" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="zuU7tByadctF6xkKoSEgWLZfMZofvbAgys8mIJefO1eVRZlxdM5gY1cjfpyE1595DGhh">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:ExtTypeDef" name="CfvvFZMUbN5yaUoQUHWoLsOXEe7DC0ayDNyTB3Bwh9L8sgwQZ7z0DRVrMwMSfl30sHS2"/>
+    </parameters>
+    <parameters name="3ZXHjmGucWVQ3Y1EzUzR04MCAG5ROK67s26y2o4DNLiWhRTNjDcnBSRTuJoTKY" mode="OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="t8bWfH4Cgfp3kpMOHpahCNjC2Fiu136Qk44fQ1RoIJyEmMPIpIBChE7DLoW0YTEfz1F" mode="IN_OUT">
+      <type xsi:type="ch.postfinance.zvis.model.primitives:TypeRef" ref="/"/>
+    </parameters>
+    <parameters name="VRLVm9NuDPseVOX0M0Zh2deL0B4gaPZKETqa8setWYVCJ7RHUYZGvNRT2m9C"/>
+  </operations>
+  <operations name="jRndMIyRayr9iTnHBDXbrv1iyGzxTF5pUDTjJuYfC62l8Ru3oW5SmKKswddU"/>
+</ch.postfinance.zvis.model.primitives:AbstractType>

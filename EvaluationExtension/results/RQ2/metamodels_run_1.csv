@@ -1,0 +1,11 @@
+model,nodes,edges,time,mem
+Macro,34,43,2570,21504
+SvgPath,79,129,3211,2299
+Primitives,42,63,288,1207
+mprologTermReference,37,61,224,2742
+SmallJava,62,103,342,1731
+bootstrap,46,74,279,1898
+notes,20,33,112,1869
+taskmodel,164,250,680,2229
+Turtle,48,79,135,1026
+FlowerDiagramNotation,58,116,137,2465

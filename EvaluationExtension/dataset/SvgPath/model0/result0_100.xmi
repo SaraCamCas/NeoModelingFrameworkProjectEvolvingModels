@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="ASCII"?>
+<svgPath:drawto_commands xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:svgPath="http://www.bestsolution.at/efxclipse/tooling/svgpath/SvgPath">
+  <drawto_commands xsi:type="svgPath:quadratic_bezier_curveto_argument_sequence">
+    <quadratic_bezier_curveto_arguments>
+      <c1>
+        <c1 xsi:type="svgPath:number" sign="0ZFVbcracqbbXRo5dAnGMPc4ZRtbDmJo0fvWpJ5sy3LyMmvmnKHSOC1ut5GTpWn">
+          <nonnegative_number>
+            <intseq/>
+            <floatseq>
+              <digits>3t155D9KGhZyKaiJt4yRB1nMeyCxTASEMXJgwlTkBxU4y46W54vDdPo8nXqfOoI</digits>
+            </floatseq>
+            <exponent sign="DwXbQEevyidMjuED1k0APYQqnozmEtWFmrRQD48nr6rrAQSOyJ5pfX8MdqNJg3b">
+              <digit_sequence/>
+            </exponent>
+          </nonnegative_number>
+        </c1>
+        <c2 xsi:type="svgPath:number" sign="gKHMLw2khQVKrUOP2ZxzE0mqrw53lpi1ltDxx1sR4LQaM6fWuvYbBRQppxrh">
+          <nonnegative_number>
+            <intseq>
+              <digits>qmpWLdv3DBTDaADptmttMYPOlvjbVEI1T82dMAdDcolnLJFL4akZEl2Fmcob4L</digits>
+            </intseq>
+            <floatseq>
+              <digits>mwQFLGVATtCknTyWOJAMDzCq8EYxpSU7oNaXVwU8YL7acVVj9KPcEkctAv</digits>
+              <digits>XargLShusrhzavJ7SvIfUEZxBbV692MiuXK0idpoBqLfBIPnuKAYXtoZg66Lnv</digits>
+            </floatseq>
+            <exponent sign="OpWFQI1MqcPOV6NR3BxJOD67JlFZrAM2LtAH554FxJL1IHFExcUtXDv7t1iZP">
+              <digit_sequence/>
+            </exponent>
+          </nonnegative_number>
+        </c2>
+      </c1>
+      <c2>
+        <c1/>
+        <c2/>
+      </c2>
+    </quadratic_bezier_curveto_arguments>
+    <quadratic_bezier_curveto_arguments>
+      <c1>
+        <c1 xsi:type="svgPath:number" sign="5DbMC881ZURXPaqrH7XHkemmGRot5LDWQuKSskVjVCjuOl4t94wPKxw4kAT6GhgfI">
+          <nonnegative_number>
+            <intseq/>
+            <floatseq>
+              <digits>3ys8jKiVpidHrBW4y7hdtskeSbflbTScf3NFeQ9rBq3TZ6vsH7VOy7w8IkQ</digits>
+            </floatseq>
+            <exponent sign="hWwdpmhgCCUtcvkWj7hAFOGSR1e2wF2HPgurwQI8Goj5GSgMc3Yv0nfct4r">
+              <digit_sequence/>
+            </exponent>
+          </nonnegative_number>
+        </c1>
+        <c2 xsi:type="svgPath:number" sign="XYbshr7fRpHU2WC07c7MXuqAq3ElhH9g45mgfFhlcjEhMz4kqhu98CPU1M57YUC5GoouzD">
+          <nonnegative_number>
+            <intseq/>
+            <floatseq>
+              <digits>4T1j0bXMcpku2mDKid6CCumpnyRsLcqiREt3kW9EmbgOKcOUgD512YKQtsifE8PmcW</digits>
+              <digits>8ymrQMBeJCqgbuAAlp24HGrfDo3IaXEjYWyAU8OdGuVw2MzcAjHjv6G65DUSICA</digits>
+            </floatseq>
+            <exponent sign="q4516cFoAoiDTC5WiOaRLE9bEs5q6PUBmhU5Z5L8wFFaOsY293ddx4190BqgcgdFlLy">
+              <digit_sequence/>
+            </exponent>
+          </nonnegative_number>
+        </c2>
+      </c1>
+      <c2>
+        <c1/>
+        <c2 xsi:type="svgPath:number" sign="kTs9zHaDcEY6aGXSk8m92N0rPLPwSx4Ki7Qh6BaMqbbRkYBYq4KFRkU798rKxtjn3k">
+          <nonnegative_number>
+            <intseq>
+              <digits>TnEFy7L37U5BZfYGiGQCcekVsoJgwPtS7dhoQlrnivbsCYoy5wFrwkeDDJu0y</digits>
+            </intseq>
+            <floatseq/>
+            <exponent sign="y1JZQGeIZ8ZRN6GNUsLvChOghmIoASt641GeaanPKG5tMTMofAuZ5TiEu3O">
+              <digit_sequence>
+                <digits>YxIIoAfqv7a7Xx7m5iTcePRU1uwltKW1X8K11yR0tlIdzKhwFigdOuwebDR5u76LBR</digits>
+                <digits>QRIlUQXH1cuKLhVx0o1clu04Llh8V4DWxqnnKlruidvq5ae0YNzvuUscX708t9pN7i</digits>
+              </digit_sequence>
+            </exponent>
+          </nonnegative_number>
+        </c2>
+      </c2>
+    </quadratic_bezier_curveto_arguments>
+    <quadratic_bezier_curveto_arguments>
+      <c1>
+        <c1/>
+        <c2/>
+      </c1>
+      <c2>
+        <c1/>
+        <c2/>
+      </c2>
+    </quadratic_bezier_curveto_arguments>
+    <quadratic_bezier_curveto_arguments>
+      <c1>
+        <c1 xsi:type="svgPath:number" sign="LlZ7km0h1U1ZdxacJEJfe32fZSubO9XJjnq552o5MftOk1itjtHDhjUhaUi6bGW3HI">
+          <nonnegative_number>
+            <intseq>
+              <digits>KcI71MGgmBi97qNyKef57tx65Yms3Bf1f4STfdzWxon9GT5H38yAUavs76XpOvj</digits>
+            </intseq>
+            <floatseq/>
+            <exponent sign="P7IFSf3fobjavC8awU453fE1RJ6VQhD0e6BelmEHZmnteUr0LF0knDSuSg9G32wO">
+              <digit_sequence/>
+            </exponent>
+          </nonnegative_number>
+        </c1>
+        <c2 xsi:type="svgPath:number" sign="foYYmVeKSP8bANgdh8Fr2eWRumSSYxKwKZMRSezosffSLPoc4m4mLVGh1meRZl2GR">
+          <nonnegative_number>
+            <intseq/>
+            <floatseq>
+              <digits>0nE3N3DDo5jTeFd7B8V1IcmfseXp7QGP2HTug0JFSidvq236nAtOJUPrEpiXED</digits>
+              <digits>mbVVpfqsk1by1ZKTH504OjJPkJGlUpZi2rbYDGcNArftZWHWaxJ9f7DNBzF</digits>
+            </floatseq>
+            <exponent sign="EINf2TYAHUfyacZpyXE89Q0gFKT6mQGMFUbOFTC0TUy6SWyFyJzfF54dqaIUodIGNrmo66">
+              <digit_sequence>
+                <digits>biId7vjklAxKDSHcBPS1rkve1QFcC6K27RLU2kgYZVt2CASANTV6NmCw1LY</digits>
+              </digit_sequence>
+            </exponent>
+          </nonnegative_number>
+        </c2>
+      </c1>
+      <c2>
+        <c1 xsi:type="svgPath:number" sign="fNKq4u8T0DNBgltKKx0WvAikASZYHMdBgLNmECjobkd3qrcMGrZrtXhP2WqmdTvRlIVTT">
+          <nonnegative_number>
+            <intseq>
+              <digits>dLvaPCqhGcBQsPOW8qstAmKfrc4P71s4olJtciMqEeqsP8pGoFdneQXWQejnAdENHNU7j</digits>
+            </intseq>
+            <floatseq/>
+            <exponent sign="h4ehdIAlzGtshC8YwcbXM6J0yYEX3hG7JgY5rPwir3MRItB7u61yjL66PvWdI3tonXBkm3">
+              <digit_sequence/>
+            </exponent>
+          </nonnegative_number>
+        </c1>
+        <c2/>
+      </c2>
+    </quadratic_bezier_curveto_arguments>
+    <quadratic_bezier_curveto_arguments>
+      <c1>
+        <c1/>
+        <c2/>
+      </c1>
+      <c2>
+        <c1 xsi:type="svgPath:number" sign="wUvpxnTJlzHPHZiaSJr3hg0RESy4B5zstMwSVz9IyksgTgpnpvd0mfHr2CYPTG1b">
+          <nonnegative_number>
+            <intseq>
+              <digits>VMacZAJO6wOt9NE7wHfBu3ssbkZfPFbBZBRyyNqAn8t9TaQbo1EbhJPWX8mcohen</digits>
+              <digits>lM0fNcL2vlr4ugHfuwgFfX2LOhrj7486htWgkctR8hfS3oZl81hBS8tMX9pL0aTqK2fZ6</digits>
+            </intseq>
+            <floatseq/>
+            <exponent sign="lPOO4s07w605kux26GNbQrzGMBWfKf30Ydvz6EsRJ1mnZthcjfODoe4b7XZ6x09wR5Omz">
+              <digit_sequence>
+                <digits>qdPdB5l8KwJ5KYYz9YjXPjqMpIoOdFF5MhAcUpXBs14xtyebeAcwBPNOQVHsZ</digits>
+              </digit_sequence>
+            </exponent>
+          </nonnegative_number>
+        </c1>
+        <c2 xsi:type="svgPath:number" sign="uN5DxkwAaHmC6cTBgvzTlDuCqJzredvaH7iSK1JaE91wlNiZHaczh5rTQy5pUfOUPTDh">
+          <nonnegative_number>
+            <intseq/>
+            <floatseq>
+              <digits>osvZ8FBXkNr4UeC9zqe9vwhThuX4YCoeXge0hcsXvUcbRwO0ytCgLxNnAPzu0TeMLgSXBr</digits>
+              <digits>8Z7tvrVox3ZAr4QMniuCsNId64mT2Cdj0iLyKvYTxpPPYBrjUljF2buTkKt</digits>
+            </floatseq>
+            <exponent sign="AeHQxpfoctHvHxkv9vqGOXNScZECTqblhyqb4rlHVZt6IFP0sar2NzRLGxhDgHkF3oTIy2">
+              <digit_sequence>
+                <digits>xemvLSgLtQtFwTlszegRe8jPTcgw4Weu4rKcKVQQyDhSRNlGCdsE4w11hY5yYr7GV41Hg</digits>
+              </digit_sequence>
+            </exponent>
+          </nonnegative_number>
+        </c2>
+      </c2>
+    </quadratic_bezier_curveto_arguments>
+    <quadratic_bezier_curveto_arguments>
+      <c1>
+        <c1/>
+        <c2/>
+      </c1>
+      <c2>
+        <c1 xsi:type="svgPath:number" sign="fCPyBgEBpJBERPHaZv3oVFAQHS675SSXaOM0OLsod9GZr4lQOvONCCSV799GaZ">
+          <nonnegative_number>
+            <intseq>
+              <digits>n6mriTusfLoQr3ZpEcSb71mfrS17MweOndmjuRpmLqrKPxGBhbhTU9iDMxHicY</digits>
+            </intseq>
+          </nonnegative_number>
+        </c1>
+      </c2>
+    </quadratic_bezier_curveto_arguments>
+    <quadratic_bezier_curveto_arguments/>
+    <quadratic_bezier_curveto_arguments/>
+    <quadratic_bezier_curveto_arguments/>
+  </drawto_commands>
+  <drawto_commands xsi:type="svgPath:vertical_lineto"/>
+  <drawto_commands xsi:type="svgPath:quadratic_bezier_curveto"/>
+  <drawto_commands xsi:type="svgPath:smooth_curveto"/>
+  <drawto_commands xsi:type="svgPath:vertical_lineto"/>
+  <drawto_commands xsi:type="svgPath:curveto"/>
+  <drawto_commands xsi:type="svgPath:closepath"/>
+  <drawto_commands xsi:type="svgPath:closepath"/>
+</svgPath:drawto_commands>

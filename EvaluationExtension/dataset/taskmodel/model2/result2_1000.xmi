@@ -1,0 +1,916 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:tpl="http://kr.re.etri.tpl/taskmodel">
+  <tpl:ConnectionElement parent="/476" itemState="1936865527"/>
+  <tpl:EnumItemElement parent="/715" itemState="-1905872540" value="1642410958"/>
+  <tpl:StateAction parent="/550" itemState="-1799388817" stateActionType="stay"/>
+  <tpl:StateAction parent="/738" itemState="-1865512446" stateActionType="entry"/>
+  <tpl:Function parent="/846" itemState="70750091" type="Oy6qxAkyTci207kgIuc75U5hg25RG3aPVVzcVB4hBb7Lj6IMRShixChM5P9ctOK"/>
+  <tpl:ActionElement parent="/275" itemState="-2048961177"/>
+  <tpl:EnumElement parent="/839" itemState="-131939470"/>
+  <tpl:ExpandTransElement parent="/397" itemState="413467590" source="/348" expand="/590" trans="/457"/>
+  <tpl:LineElement parent="/856" itemState="-1500913531"/>
+  <tpl:LineElement parent="/636" itemState="1884622922"/>
+  <tpl:ActionElement parent="/804" itemState="709620851"/>
+  <tpl:Function parent="/260" itemState="-1127776184" type="65cSM5lwUpuyDId3s3aH3ec5WM0TAch10Ef4GaeimMLqhwCREfM4eALhyG1gBWAAPlaeV0"/>
+  <tpl:ReferElement parent="/594" itemState="-1752239675" x2="1159608451" y2="-675006144" path="K2nat7v5908uUiY7pJO9Wa1bCWXmPTWt2Xrp4ZNS4JZnbGQFsc6ru5MpsddoYZKL"/>
+  <tpl:Symbol parent="/312" itemState="-1874188518" type="TxrfelQmpdl03AbO9ycycijJJQ0vaT9sseThyMeKARemwXCypWJiguoc2Kiz0"/>
+  <tpl:Constant parent="/95" itemState="1656703242" type="HJIaml6fGlZZRO8HzxTwHj57SN11XLZ588HYPUApOM4rmDjJkx1r5Yj6Kbz8kToe"/>
+  <tpl:ExpandTransElement parent="/521" itemState="-767953484" source="/771" expand="/26" trans="/725"/>
+  <tpl:StateAction parent="/132" itemState="-1046423536" stateActionType="exit"/>
+  <tpl:Symbol parent="/347" itemState="-258657286" type="CkBESaohWguEvxfMdNguvUb1UKqM1z8PdC5mH1a1CHTDdbNP4Xnq3tWdjS4ZFyK8sr"/>
+  <tpl:ModelDiagram parent="/690" itemState="-1620467007" script="EBznGkYi9YHB2rJOZj8ga3pSqteHUTe3VR0cdnA1eLZTtaAbPDVU4quA2xD0"/>
+  <tpl:Function parent="/28" itemState="-1407946673" type="9LlkmsDVNVNhystduCEUZ1xGE9zBSvWXJqYuyLqs1XMzyRZODobril2RF8HcHoQ"/>
+  <tpl:WithElement parent="/622" itemState="-941339600"/>
+  <tpl:EnumElement parent="/685" itemState="1973545000"/>
+  <tpl:Symbol parent="/1" itemState="-737824261" direction="out" type="lKLT2wh1ccw82MFE2iUyrfoKXFNXSkIdfaRA15xRzAU0wP6aoOxboK3YiAAjm2XWL9"/>
+  <tpl:Constant parent="/582" itemState="294128807" type="mljSjES0G6dL1f7SNLsn9l06WDJg3FMh9IukhTYDoNwzbFqFDQ34SvPMh4sD"/>
+  <tpl:WorkerElement parent="/190" itemState="-886770108" initialTask="/642"/>
+  <tpl:TaskElement parent="/17" itemState="-656261905" initialState="/198"/>
+  <tpl:LinkedElement parent="/53" itemState="1318110945" x2="359877525" y2="1967706294"/>
+  <tpl:ExpandTransElement parent="/592" itemState="1654181689" source="/424" expand="/61" trans="/348"/>
+  <tpl:ShapeElement parent="/356" itemState="35968130" x2="-1720659087" y2="592006456"/>
+  <tpl:LinkedElement parent="/745" itemState="713961766" x2="982160095" y2="1917099617"/>
+  <tpl:EnumElement parent="/720" itemState="-1500579490"/>
+  <tpl:ConnectorElement parent="/281" itemState="1030051412" exercise="/50"/>
+  <tpl:BlockElement/>
+  <tpl:IncludedElement parent="/2" itemState="-2099127944" includePath="I95a8JLd2tIQpsMcmz2rmuFzm57xJRqlq8eDyf4Ra5gYFEL5X6uboRaOtGyk7KZUP"/>
+  <tpl:TaskElement parent="/82" itemState="-824253711" initialState="/574"/>
+  <tpl:ActionElement parent="/686" itemState="-2043284484"/>
+  <tpl:LineElement parent="/393" itemState="-958362189"/>
+  <tpl:ModelElement parent="/762" itemState="931298645"/>
+  <tpl:ExpandTransElement parent="/908" itemState="-284562567" source="/110" expand="/411" trans="/845"/>
+  <tpl:ReferElement parent="/151" itemState="-1981862772" x2="-1009384264" y2="1625924694" path="hO0N43D7RdGehrcy353J06J4I2exgZf64CnxXjb9cYJsi5Y2JY9s00kTKsA4dFqT0"/>
+  <tpl:ActionElement parent="/637" itemState="-1016256004"/>
+  <tpl:ExpandTransElement parent="/136" itemState="1365362581" source="/771" expand="/58" trans="/487"/>
+  <tpl:ModelDiagram parent="/237" itemState="-733490357" script="ewARC8MmzvG993o0AegZgrBEitOSR8JYCd2wnC0SYuWeHMStFtknf6lhK5li5gcxa9Q"/>
+  <tpl:ReferElement parent="/328" itemState="1451533087" x2="809862275" y2="-817839788" path="hA3vZnhgvRVdNcZnzmb4he59HX2T6falbABq7qSXkTguexCI3FZdSOUeKt4x"/>
+  <tpl:EnumItemElement parent="/799" itemState="-430900752" value="-696111609"/>
+  <tpl:SubDiagram parent="/240" itemState="-1035781158"/>
+  <tpl:ModelDiagram parent="/712" itemState="1755116506" script="mVWVln0CxFurWaXRYBj5p45pKIsmVdL2EGlVFSCDsV56opW8wMrTd2y5VuqMVu"/>
+  <tpl:SubDiagram parent="/250" itemState="-1797882971"/>
+  <tpl:EnumItemElement parent="/469" itemState="1412505047" value="1963281485"/>
+  <tpl:StateElement parent="/317" itemState="-2013682376" attribute="target"/>
+  <tpl:StructBlockElement parent="/308" itemState="-1809526330" structType="run"/>
+  <tpl:LineElement parent="/220" itemState="-1080381926"/>
+  <tpl:ItemElement parent="/319" itemState="-1035237904"/>
+  <tpl:StateAction parent="/805" itemState="54018066" stateActionType="stay"/>
+  <tpl:LineElement parent="/739" itemState="2126366015"/>
+  <tpl:EnumElement parent="/775" itemState="1899873457"/>
+  <tpl:TaskElement parent="/481" itemState="1030610469" initialState="/472"/>
+  <tpl:IncludedElement parent="/203" itemState="174277543" includePath="mzVuULVzQByxfBUtggHJNV0R8wCVh5NjFxtDbW9nyUs1GCkjH7Ex2RrrxvsHcBJiMiz1OL"/>
+  <tpl:LinkedElement parent="/285" itemState="-1451916361" x2="115127420" y2="1407942840"/>
+  <tpl:ConnectorElement parent="/316" itemState="-1251129097" joinType="orjoin" exercise="/882"/>
+  <tpl:ShapeElement parent="/839" itemState="567699952" x2="-1606072992" y2="781148472"/>
+  <tpl:LinkedElement parent="/869" itemState="-1272366583" x2="1674466981" y2="-522563657"/>
+  <tpl:StateElement parent="/179" itemState="1983022098" attribute="initial"/>
+  <tpl:EnumItemElement parent="/319" itemState="2011361657" value="-1816008242"/>
+  <tpl:ModelDiagram parent="/754" itemState="-612971590" script="8uwnd9LI5VeoHEBIJKhrzJgwPR4jMZfakpOR0DZbmHPJ3mfxAeDoVf2X9lDIVbJHUV"/>
+  <tpl:ItemElement parent="/557" itemState="2091238291"/>
+  <tpl:TaskElement parent="/238" itemState="641136146" initialState="/757"/>
+  <tpl:ExpandTransElement parent="/48" itemState="355269257" source="/424" expand="/629" trans="/411"/>
+  <tpl:EnumItemElement parent="/373" itemState="-590227293" value="2121311750"/>
+  <tpl:EnumElement parent="/127" itemState="-1898913642"/>
+  <tpl:ConnectorElement parent="/504" itemState="720656069" exercise="/169"/>
+  <tpl:LineElement parent="/243" itemState="-1713780303"/>
+  <tpl:ExpandTransElement parent="/796" itemState="579377647" source="/552" expand="/43" trans="/487"/>
+  <tpl:SubDiagram parent="/233" itemState="-1692345526"/>
+  <tpl:ItemElement parent="/90" itemState="-1609809058"/>
+  <tpl:EnumItemElement parent="/188" itemState="-1769685725" value="1659204903"/>
+  <tpl:EnumItemElement parent="/205" itemState="-1572246876" value="1277752327"/>
+  <tpl:SubDiagram parent="/223" itemState="-983791308"/>
+  <tpl:ShapeElement parent="/667" itemState="1763681257" x2="2057037690" y2="-1460517343"/>
+  <tpl:ModelElement parent="/400" itemState="1920218396"/>
+  <tpl:LineElement parent="/194" itemState="1435839651"/>
+  <tpl:BlockElement/>
+  <tpl:StructBlockElement parent="/486" itemState="1027862893" structType="run"/>
+  <tpl:ExpandTransElement parent="/413" itemState="-2084701787" source="/397" expand="/519" trans="/397"/>
+  <tpl:EnumItemElement parent="/517" itemState="428381831" value="1136669593"/>
+  <tpl:StructBlockElement parent="/449" itemState="-1440416011" structType="destruct"/>
+  <tpl:EnumItemElement parent="/34" itemState="-472307550" value="2037463067"/>
+  <tpl:LineElement parent="/327" itemState="1630630541"/>
+  <tpl:ConnectorElement parent="/20" itemState="277703474" joinType="orjoin" conType="seqexer" exercise="/309"/>
+  <tpl:ReferElement parent="/818" itemState="-1463243015" x2="2098130666" y2="525810723" path="ZPKPgWhVlJm7qpjxawkrxxBxPPXLP6WjH66h1Pahp9HuRGgccrLENV0QUKctkegs8e"/>
+  <tpl:ModelElement parent="/332" itemState="-956571553"/>
+  <tpl:ExpandTransElement parent="/685" itemState="-832210003" source="/98" expand="/61" trans="/43"/>
+  <tpl:ConnectorElement parent="/311" itemState="446310465" joinType="orjoin" exercise="/50"/>
+  <tpl:StateElement parent="/823" itemState="1673114514" attribute="initial"/>
+  <tpl:Parameter parent="/25" itemState="-241095468"/>
+  <tpl:ModelElement parent="/300" itemState="-1224603355"/>
+  <tpl:WorkerElement parent="/170" itemState="1673454687" initialTask="/464"/>
+  <tpl:Symbol parent="/277" itemState="-61998498" direction="out" type="kFrvlyOeEfEalQhERSL1XDuLBY7tb4dkgwvNRc6JOCNnp8yHHY1sUCLjvF98hcwOBsZxzg"/>
+  <tpl:LinkedElement parent="/400" itemState="-1068631934" x2="1704811315" y2="-2004659993"/>
+  <tpl:StructBlockElement parent="/612" itemState="1878936913"/>
+  <tpl:ModelDiagram parent="/510" itemState="122832724" script="Tdhreiho7zg1vvgsElZMnCu3v0H2ry0ICdtBqWn2bHxxSCkG9igLL5ixZgVnrJtmns"/>
+  <tpl:Constant parent="/71" itemState="1419798868" type="qTgPMpOb8vUi2cvU3NSJTZsop8bVWhmadXJQh40nN2IRQHbXgd90tRYdnKxb3ts"/>
+  <tpl:StateElement parent="/131" itemState="-988377740" attribute="target"/>
+  <tpl:Constant parent="/84" itemState="569829334" type="iaY107v5OtrPr8MmCSSCI1bPMmET65c7i83c95WsSqmrA6V1UZfiQPB22ZcPjnMPl"/>
+  <tpl:ConnectionElement parent="/599" itemState="-1192435861"/>
+  <tpl:WorkerElement parent="/17" itemState="-425165919" initialTask="/683"/>
+  <tpl:IncludedElement parent="/568" itemState="-596783425" includePath="P8baofP6SWVczm5NTINGKYhHWHJ3UQrp3kDpqUkwraSEQpGBdZi8TTzrCmSSBdqx4H1P"/>
+  <tpl:StructBlockElement parent="/789" itemState="1494809578"/>
+  <tpl:ModelDiagram parent="/680" itemState="-1043413100" script="3TdzEv7RaJe1Ar6hOEefvrEi9078hh2YuBaxGzuPHbpt03JDFuxFFX0FWxSJUKcO"/>
+  <tpl:EnumItemElement parent="/541" itemState="-296758643" value="416445640"/>
+  <tpl:LinkedElement parent="/37" itemState="-1466137100" x2="-400024230" y2="2100742642"/>
+  <tpl:ModelDiagram parent="/679" itemState="1678452798" script="H1XIlrUk8t2L789JtqyBbB5gQTaLM4VUzQz28loVgkaenHEXco6DtX36AVPfPDNWS3gfx"/>
+  <tpl:BlockElement/>
+  <tpl:ReferElement parent="/17" itemState="-1013520603" x2="684662270" y2="1381239004" path="VgirkpQFX63EO8UwRNSsFEDTmID6amnBRb9xqmR0vHyvdw41xlnOZ8lVAnZeD1lnE"/>
+  <tpl:ModelDiagram parent="/168" itemState="355321619" script="2GIIkSTeCLg5JIuZ972AGcFxCkIThxs7cZbFPvsY9Et1vtRReGorTixu4g5aP9QP9"/>
+  <tpl:ConnectionElement parent="/244" itemState="-614612861"/>
+  <tpl:ItemElement parent="/213" itemState="2118004559"/>
+  <tpl:StructBlockElement parent="/771" itemState="1102560672" structType="run"/>
+  <tpl:IncludedElement parent="/239" itemState="1023480236" includePath="SihOUi5O8ZoxmD5GqQqipS1VGlcjmNu1SQePsMEABTnt0nJpsRufAMM0Br4JVC"/>
+  <tpl:Constant parent="/36" itemState="827484923" type="9QH604RaTmxE211HRBOapIFz1vUc03pCzEitOZYfgJBkqyPVkNfApvQUmEOk5z2isr8q"/>
+  <tpl:LinkedElement parent="/889" itemState="-1813171423" x2="-704468680" y2="-297314294"/>
+  <tpl:BlockElement/>
+  <tpl:ItemElement parent="/151" itemState="1692302998"/>
+  <tpl:ExpandTransElement parent="/639" itemState="1663241117" source="/822" expand="/113" trans="/798"/>
+  <tpl:Function parent="/676" itemState="-96129011" type="n2Vjc2sQvXXSh80cSYfBHuTbR2jRPZYHFfkxB7DVxfdRNTNBnab9ntn1ovkCafPN3TYC"/>
+  <tpl:ExpandTransElement parent="/503" itemState="1674202035" source="/424" expand="/89" trans="/356"/>
+  <tpl:WithElement parent="/667" itemState="616195877"/>
+  <tpl:ConnectorElement parent="/281" itemState="-821910171" joinType="orjoin" exercise="/175"/>
+  <tpl:Parameter parent="/857" itemState="-1623091699"/>
+  <tpl:ShapeElement parent="/482" itemState="236111732" x2="-2107470617" y2="971772787"/>
+  <tpl:ExpandTransElement parent="/487" itemState="-728392918" source="/627" expand="/12" trans="/689"/>
+  <tpl:SubDiagram parent="/446" itemState="2040640273"/>
+  <tpl:WithElement parent="/492" itemState="-1291565804"/>
+  <tpl:StateAction parent="/837" itemState="411089040" stateActionType="entry"/>
+  <tpl:Constant parent="/443" itemState="-403116551" type="5uZEzD8f3Wsxq8OKibyhGj0iD1eLjMdeo6aNG6PthdVA7AvX8KTMhqPAnaDOfo81OZ"/>
+  <tpl:ExpandTransElement parent="/246" itemState="-1112517320" source="/685" expand="/519" trans="/457"/>
+  <tpl:WithElement parent="/885" itemState="-364720900"/>
+  <tpl:Function parent="/143" itemState="1138516796" type="sBBjosdxwqqJjObNAPoqU50CpCcmMqrZ6oiVQik9LHUk3T7fLdY9QhSS46Xz8l7"/>
+  <tpl:ShapeElement parent="/391" itemState="854575439" x2="564908996" y2="881591822"/>
+  <tpl:EnumElement parent="/539" itemState="1716575762"/>
+  <tpl:EnumElement parent="/85" itemState="1420946221"/>
+  <tpl:ModelElement parent="/75" itemState="-379797648"/>
+  <tpl:ConnectorElement parent="/183" itemState="1529126136" joinType="orjoin" conType="seqexer" exercise="/309"/>
+  <tpl:ShapeElement parent="/322" itemState="-578461138" x2="231840634" y2="-568172257"/>
+  <tpl:LineElement parent="/116" itemState="-1199140296"/>
+  <tpl:ItemElement parent="/863" itemState="-410890926"/>
+  <tpl:ItemElement parent="/813" itemState="-1288228985"/>
+  <tpl:Function parent="/115" itemState="-2081724634" type="b3L2iYwhZiAQ0mPItqFU927ZCSqSD7BoSeB8dvtKQZf6QW7nFPBMKOXhUyd"/>
+  <tpl:Constant parent="/103" itemState="1737224186" type="mbUI0Udpe9M9YpVLDVoHZkGZHBptbgi4Kg0N05akEHoxiaLl7hFrfEq3FiqJOTkCZ4d7"/>
+  <tpl:WithElement parent="/753" itemState="1372024137"/>
+  <tpl:BlockElement/>
+  <tpl:StructBlockElement parent="/368" itemState="-1203230422"/>
+  <tpl:LinkedElement parent="/155" itemState="86160200" x2="1731054503" y2="793363984"/>
+  <tpl:BlockElement/>
+  <tpl:LineElement parent="/848" itemState="315026884"/>
+  <tpl:Symbol parent="/891" itemState="1079702765" type="Ge1f67WnEKOwY7O8JkT4guMMZlecwvVPMD3n9dsLAqKEb5wtz0cFy6yLmPQCsPKnR1FYkf"/>
+  <tpl:ItemElement parent="/787" itemState="-1448402118"/>
+  <tpl:ActionElement parent="/893" itemState="50250227"/>
+  <tpl:ModelDiagram parent="/427" itemState="-838631067" script="cvzlO0gRMvku2zL4OtDIxQWs5g54n19qJkptydH1JqQPUDnh78pApBUROI"/>
+  <tpl:EnumItemElement parent="/220" itemState="1121053293" value="-1299648317"/>
+  <tpl:LinkedElement parent="/10" itemState="-1234955551" x2="542658063" y2="872893701"/>
+  <tpl:TaskElement parent="/353" itemState="742232410" initialState="/576"/>
+  <tpl:TaskElement parent="/836" itemState="1371352472" initialState="/622"/>
+  <tpl:StateElement parent="/761" itemState="-449341220"/>
+  <tpl:ItemElement parent="/564" itemState="-787372025"/>
+  <tpl:Parameter parent="/773" itemState="-1725990374"/>
+  <tpl:ExpandTransElement parent="/828" itemState="1054492837" source="/725" expand="/457" trans="/669"/>
+  <tpl:StateAction parent="/551" itemState="-26268288" stateActionType="exit"/>
+  <tpl:WorkerElement parent="/639" itemState="-224035753" initialTask="/246"/>
+  <tpl:StructBlockElement parent="/641" itemState="1183895485"/>
+  <tpl:ModelElement parent="/481" itemState="-1055208393"/>
+  <tpl:WorkerElement parent="/605" itemState="-2034039523" initialTask="/38"/>
+  <tpl:ExpandTransElement parent="/470" itemState="1136953529" source="/813" expand="/577" trans="/326"/>
+  <tpl:EnumElement parent="/634" itemState="-573671448"/>
+  <tpl:TaskElement parent="/116" itemState="1120463564" initialState="/306"/>
+  <tpl:StructBlockElement parent="/645" itemState="590435605"/>
+  <tpl:StructBlockElement parent="/633" itemState="-630102898"/>
+  <tpl:LinkedElement parent="/843" itemState="1535507187" x2="1895782799" y2="1779677655"/>
+  <tpl:StructBlockElement parent="/447" itemState="1681217410" structType="run"/>
+  <tpl:ConnectionElement parent="/479" itemState="1465655331"/>
+  <tpl:StructBlockElement parent="/185" itemState="-2037776643"/>
+  <tpl:Function parent="/18" itemState="-1382990500" type="iXgtxy7hUFcliCUDCymlCTbchPuvORs6PRwSA5K1SBi9bJh9z0WwqzP5Ez7DHFw7qN"/>
+  <tpl:ConnectorElement parent="/815" itemState="1416491350" exercise="/567"/>
+  <tpl:StructBlockElement parent="/223" itemState="1239602776" structType="destruct"/>
+  <tpl:WorkerElement parent="/414" itemState="1387995495" initialTask="/217"/>
+  <tpl:ConnectorElement parent="/788" itemState="1366750447" conType="seqexer" exercise="/85"/>
+  <tpl:ItemElement parent="/433" itemState="-1336220549"/>
+  <tpl:Constant parent="/25" itemState="-2030105269" type="Zw01ROxmf4RrWHBf8InpYdLi94Z7S0itrWNWqjTe5CDOHInlZKJYiR7tXnhQCKHzx3"/>
+  <tpl:ModelElement parent="/700" itemState="-378317410"/>
+  <tpl:Function parent="/362" itemState="-844638421" type="QJ6y2twpUF32wE3hi1a5QTZdiIQA0ASbf4lMkxnn6Xp8r2aEaRiNeP7xwjcQry"/>
+  <tpl:WorkerElement parent="/342" itemState="442054937" initialTask="/641"/>
+  <tpl:Constant parent="/788" itemState="221758200" type="GIhBa8EIJkWU7fHg6o9pLxjWdWvK989ZfTQlnivUuSNnLJkmgBBFGbhD8PVq2S"/>
+  <tpl:ItemElement parent="/828" itemState="1613106230"/>
+  <tpl:BlockElement/>
+  <tpl:Parameter parent="/98" itemState="-472484858"/>
+  <tpl:TaskElement parent="/755" itemState="-724375734" initialState="/198"/>
+  <tpl:TaskElement parent="/181" itemState="-1930186428" initialState="/594"/>
+  <tpl:StateElement parent="/723" itemState="-1143251678"/>
+  <tpl:StateElement parent="/584" itemState="13992979" attribute="initial"/>
+  <tpl:StructBlockElement parent="/198" itemState="-1772472249"/>
+  <tpl:ModelElement parent="/163" itemState="-1401071581"/>
+  <tpl:WorkerElement parent="/308" itemState="-1880871644" initialTask="/189"/>
+  <tpl:ModelElement parent="/650" itemState="-1988719454"/>
+  <tpl:Function parent="/473" itemState="-355400477" type="lOg0PDCsLBBtFq6Vhjvf3aHV3AQ9qFhaov5tb8xK5jrI647oTXt9qCnBm1ofLPz3iub"/>
+  <tpl:ExpandTransElement parent="/66" itemState="1549716280" source="/654" expand="/771" trans="/321"/>
+  <tpl:ItemElement parent="/569" itemState="-1684305523"/>
+  <tpl:LineElement parent="/573" itemState="2093122991"/>
+  <tpl:BlockElement/>
+  <tpl:TaskElement parent="/417" itemState="-839945648" initialState="/622"/>
+  <tpl:TaskElement parent="/896" itemState="1194373646" initialState="/296"/>
+  <tpl:ModelDiagram parent="/70" itemState="-1293227886" script="YqMrtGubEwf7lEkzkthHtW0tRwWv6hRpaw2KbzWMmQidCQlXXfP9RsngqnoP"/>
+  <tpl:ModelElement parent="/253" itemState="747836945"/>
+  <tpl:Function parent="/802" itemState="-2132702062" type="7BIU3dQzVDvqhREnII3OLqO2SXyYfBXjy27ug8hnda51PLAt7dW8szNtpI"/>
+  <tpl:StateAction parent="/866" itemState="102327874" stateActionType="exit"/>
+  <tpl:Parameter parent="/458" itemState="-373331270"/>
+  <tpl:ConnectorElement parent="/118" itemState="-1690731885" joinType="orjoin" conType="seqexer" exercise="/183"/>
+  <tpl:BlockElement/>
+  <tpl:ConnectionElement parent="/360" itemState="-1210110772"/>
+  <tpl:ExpandTransElement parent="/473" itemState="1047447868" source="/160" expand="/457" trans="/343"/>
+  <tpl:WithElement parent="/467" itemState="910818169"/>
+  <tpl:SubDiagram parent="/454" itemState="1176024097"/>
+  <tpl:EnumElement parent="/445" itemState="-2092722642"/>
+  <tpl:Constant parent="/620" itemState="-482173773" type="Y2TtY1wkg9j6pFtnrFehdlWytYHAi0GPuFtVmnG5Pg9qJVJiWAtZF4VPqlT7CqnlFTgF4"/>
+  <tpl:Constant parent="/77" itemState="274355250" type="rntrNNiE9hXCOcRsMDJootwzh67HDCIv81NZ3ooJcr8VAwS79CXb4HeNHTiOYEkPd"/>
+  <tpl:WorkerElement parent="/258" itemState="-935253899" initialTask="/295"/>
+  <tpl:ReferElement parent="/512" itemState="-1295905470" x2="-1311045850" y2="-65089617" path="yPlXd1UbOTTVWYbSDyH3pwjXJGEfOeb7iGpGR6fQsdLviGnlNiZdVEkc5K23to"/>
+  <tpl:TaskElement parent="/720" itemState="-204354786" initialState="/658"/>
+  <tpl:Parameter parent="/770" itemState="-1339093502"/>
+  <tpl:BlockElement/>
+  <tpl:SubDiagram parent="/495" itemState="-982087163"/>
+  <tpl:Constant parent="/571" itemState="-930940065" type="QJHkEdvWowIe7X7YSMpt25dNhQlghCK7hVm4Uq9roZl35AYc5bMgacFqJQ2RgtrJ"/>
+  <tpl:ModelDiagram parent="/66" itemState="-937184586" script="BBiiJrTE83qiWnRDO7w1sqfD4Asgj2sPilNsKO1jdUuPbMorql2GiydP7GyR0VuSQ"/>
+  <tpl:SubDiagram parent="/168" itemState="634788044"/>
+  <tpl:ExpandTransElement parent="/763" itemState="1894004374" source="/879" expand="/29" trans="/326"/>
+  <tpl:IncludedElement parent="/327" itemState="1896790328" includePath="cfXzIgrqTNM3jWUfbrvHh5dEmCeWIZplCkNbJbBPs19UIiWyW3Pq2zXoRcSA5"/>
+  <tpl:WorkerElement parent="/14" itemState="-338926148" initialTask="/552"/>
+  <tpl:SubDiagram parent="/334" itemState="-1663935767"/>
+  <tpl:Symbol parent="/904" itemState="-840087283" type="OnNBQSqKmW88ppgk6nSr4f3fr56MUu2Zf3DgoOrYoiRKRHJgOuuC3flhzQN29n"/>
+  <tpl:WorkerElement parent="/68" itemState="624867731" initialTask="/700"/>
+  <tpl:LineElement parent="/890" itemState="-1822854266"/>
+  <tpl:TaskElement parent="/44" itemState="-2076346394" initialState="/379"/>
+  <tpl:Parameter parent="/413" itemState="-1309479816"/>
+  <tpl:TaskElement parent="/896" itemState="-167867839" initialState="/197"/>
+  <tpl:StateAction parent="/296" itemState="-1865495945" stateActionType="exit"/>
+  <tpl:ConnectionElement parent="/659" itemState="-192140416"/>
+  <tpl:Symbol parent="/599" itemState="-731234767" type="Y7tAH0tEJRwt01YLELfSoFBLERrS45z8gOpDjBf75Ofk6cRHtFk9225JRGJrtZJ"/>
+  <tpl:Function parent="/454" itemState="-512518721" type="tlrc2e7e3Pu2P85r9xkz5F4MbzKsKChL65DH9XIn77IlDyVasYLM3Xh7qgWxxIjB"/>
+  <tpl:BlockElement/>
+  <tpl:WithElement parent="/623" itemState="696472869"/>
+  <tpl:StateAction parent="/654" itemState="1116104366" stateActionType="entry"/>
+  <tpl:ExpandTransElement parent="/162" itemState="1098313415" source="/629" expand="/552" trans="/43"/>
+  <tpl:EnumItemElement parent="/437" itemState="2001722649" value="577743059"/>
+  <tpl:WithElement parent="/36" itemState="1246751779"/>
+  <tpl:SubDiagram parent="/347" itemState="-909744671"/>
+  <tpl:LineElement parent="/440" itemState="-1030812375"/>
+  <tpl:ModelElement parent="/521" itemState="-1558564574"/>
+  <tpl:ModelDiagram parent="/560" itemState="-603436319" script="7sHMp9pNq737IDJWRuGTUnpoIZbqvtmp8oQsoa1xxzEKWosmI2Tk31yLvMhTTib1MvSj3"/>
+  <tpl:BlockElement/>
+  <tpl:LineElement parent="/462" itemState="437243912"/>
+  <tpl:WorkerElement parent="/197" itemState="-2035945237" initialTask="/751"/>
+  <tpl:IncludedElement parent="/540" itemState="-1321274361" includePath="1IHDcUv97YiCpiqLos2jqDamCJ50f84jJCwx3sawq0mqBNhC3msWcamRUk"/>
+  <tpl:Parameter parent="/875" itemState="-2053436973"/>
+  <tpl:Parameter parent="/515" itemState="1099674734"/>
+  <tpl:Symbol parent="/35" itemState="-1666076468" type="UieFZTf8UXeViA8dnh61j1JqBW18iETd9AngT7HFHjpZpMGjF4aT7iKpWr9"/>
+  <tpl:StateAction parent="/897" itemState="-2003875154" stateActionType="entry"/>
+  <tpl:StateAction parent="/856" itemState="756201619" stateActionType="exit"/>
+  <tpl:Symbol parent="/697" itemState="2024556608" direction="out" type="pHE9A6ft3cYC7NzedEj5KnlkEvyAVTherK5oBMSMgG5TVNUjD5KJWr84mqBgtw"/>
+  <tpl:ExpandTransElement parent="/320" itemState="-685880976" source="/12" expand="/590" trans="/435"/>
+  <tpl:ModelElement parent="/127" itemState="-1905361687"/>
+  <tpl:WorkerElement parent="/692" itemState="1488510222" initialTask="/898"/>
+  <tpl:SubDiagram parent="/288" itemState="807139556"/>
+  <tpl:EnumItemElement parent="/7" itemState="1809600882" value="514985670"/>
+  <tpl:Function parent="/591" itemState="223180360" type="0F8pQ1zNmfKZbQ84QfK0yRrGGmlVfUw4ibUtTL645kwtgMdYRUC85iXAYkiHgA"/>
+  <tpl:Constant parent="/700" itemState="1496484641" type="8Fw1wyJRfHwwyvSscAUXjE2itWEuv0BmuG0S9p2bJ12f1AE6iogpncAas4UnAN"/>
+  <tpl:IncludedElement parent="/341" itemState="1278353364" includePath="T341diGdZc7IEhDdHPceTxZIYkQsDaGjfRQqGCbuNpwnD2Odoc9QdHSfhTFRDUnsc"/>
+  <tpl:EnumElement parent="/790" itemState="-1011691544"/>
+  <tpl:TaskElement parent="/199" itemState="-2129793109" initialState="/460"/>
+  <tpl:StateElement parent="/513" itemState="-95979456"/>
+  <tpl:ItemElement parent="/642" itemState="1551092732"/>
+  <tpl:ConnectorElement parent="/84" itemState="789468559" exercise="/567"/>
+  <tpl:Parameter parent="/795" itemState="-9465135"/>
+  <tpl:SubDiagram parent="/616" itemState="1221545264"/>
+  <tpl:TaskElement parent="/184" itemState="-2071949037" initialState="/576"/>
+  <tpl:LineElement parent="/788" itemState="1119479744"/>
+  <tpl:ModelDiagram parent="/468" itemState="-1759289492" script="s6G5HW2FYso84Xh3wspuSZfz075YAf7wsH7HUr6cyU8G5e4tobs6HkSq9bR0apxiEDQy"/>
+  <tpl:ConnectorElement parent="/376" itemState="327967526" joinType="orjoin" exercise="/309"/>
+  <tpl:EnumItemElement parent="/514" itemState="497280393" value="2087284028"/>
+  <tpl:Parameter parent="/822" itemState="-634413126"/>
+  <tpl:WithElement parent="/129" itemState="-828959132"/>
+  <tpl:ShapeElement parent="/467" itemState="-1409631884" x2="-2110767023" y2="-1097302766"/>
+  <tpl:BlockElement/>
+  <tpl:WithElement parent="/375" itemState="1905177647"/>
+  <tpl:IncludedElement parent="/696" itemState="2008686120" includePath="zoTJittSetSqtERBb7b1bcCONcxdAlG2yN17IVcfaH66v3JtuIqIxXHunikpSRdtlAaN"/>
+  <tpl:ActionElement parent="/594" itemState="1393147575"/>
+  <tpl:WorkerElement parent="/912" itemState="1636212833" initialTask="/375"/>
+  <tpl:Symbol parent="/463" itemState="-781951533" type="VDm0PHoqCq1hHzV7US1bzV2WrnM2uXNEPINQp40BnRH5vkqmwcCzcKcR3Yu2a"/>
+  <tpl:StateElement parent="/196" itemState="-120627193" attribute="target"/>
+  <tpl:ConnectorElement parent="/175" itemState="-1820766686" conType="seqexer" exercise="/624"/>
+  <tpl:IncludedElement parent="/806" itemState="1826412673" includePath="LZa149QKWSzY4hWD5qb4Qh5Jf4Let3TNNc0MRoe8XITEbkiLHKQBGtf1ofcxQ"/>
+  <tpl:StateAction parent="/141" itemState="879990670" stateActionType="stay"/>
+  <tpl:StateElement parent="/535" itemState="1571650365" attribute="initial"/>
+  <tpl:ExpandTransElement parent="/900" itemState="-2121538343" source="/89" expand="/411" trans="/404"/>
+  <tpl:EnumElement parent="/704" itemState="219762972"/>
+  <tpl:EnumItemElement parent="/518" itemState="804555407" value="984861335"/>
+  <tpl:Constant parent="/256" itemState="1581377664" type="i48PGH3Gwt63p5bVIfiwBOa7R9tk5942ZYXGk16BoSSsBX9nHWJWRsGGtMNqc0uSwrGK"/>
+  <tpl:WorkerElement parent="/353" itemState="-174982776" initialTask="/686"/>
+  <tpl:StateElement parent="/792" itemState="1589176279" attribute="target"/>
+  <tpl:ShapeElement parent="/490" itemState="-716012149" x2="-493368216" y2="-41298495"/>
+  <tpl:EnumElement parent="/236" itemState="630378285"/>
+  <tpl:StructBlockElement parent="/12" itemState="-881617192" structType="run"/>
+  <tpl:Parameter parent="/398" itemState="386202432"/>
+  <tpl:TaskElement parent="/749" itemState="-1393089970" initialState="/49"/>
+  <tpl:ItemElement parent="/279" itemState="-141485955"/>
+  <tpl:ActionElement parent="/0" itemState="-1863929427"/>
+  <tpl:WorkerElement parent="/357" itemState="1875725056" initialTask="/116"/>
+  <tpl:ModelDiagram parent="/138" itemState="-931911233" script="l7sEtGDKZm7BfEQEMUTjaCIKiN9yAg9g2epi16lWvePjLaJZbaBXwlR81x5P8NBJrswiR"/>
+  <tpl:ActionElement parent="/499" itemState="767065407"/>
+  <tpl:LineElement parent="/523" itemState="-390838870"/>
+  <tpl:ActionElement parent="/35" itemState="1784197241"/>
+  <tpl:LineElement parent="/288" itemState="-1770093000"/>
+  <tpl:ItemElement parent="/299" itemState="-53909825"/>
+  <tpl:LinkedElement parent="/283" itemState="-1656278320" x2="1565971303" y2="-282836810"/>
+  <tpl:ConnectionElement parent="/510" itemState="-215839282"/>
+  <tpl:EnumItemElement parent="/644" itemState="-942452281" value="189269022"/>
+  <tpl:ModelDiagram parent="/462" itemState="1207656527" script="Ia8mJ8wNZevPZ2GqqWLpeJBujG10B4gAFF7VxpqUyZD6SvcHJXQOrUFzVYooLoA1lbX"/>
+  <tpl:Function parent="/23" itemState="-889843927" type="uVDEqJjbH9p40OkYnLkLweinznNtqNai5sHRE0NV4Vo9K6U7NVYf3frvmC"/>
+  <tpl:LinkedElement parent="/100" itemState="-1139334689" x2="1628117236" y2="984121476"/>
+  <tpl:SubDiagram parent="/471" itemState="-443577196"/>
+  <tpl:EnumItemElement parent="/695" itemState="1201470132" value="-1742149060"/>
+  <tpl:WorkerElement parent="/727" itemState="1646321822" initialTask="/671"/>
+  <tpl:ExpandTransElement parent="/374" itemState="-503509561" source="/61" expand="/629" trans="/225"/>
+  <tpl:LinkedElement parent="/269" itemState="913365339" x2="-2078743469" y2="334226220"/>
+  <tpl:WorkerElement parent="/397" itemState="352819047" initialTask="/584"/>
+  <tpl:ModelElement parent="/119" itemState="290701358"/>
+  <tpl:WithElement parent="/62" itemState="1261346201"/>
+  <tpl:StructBlockElement parent="/215" itemState="867474094" structType="destruct"/>
+  <tpl:ConnectionElement parent="/205" itemState="1148109963"/>
+  <tpl:StateAction parent="/187" itemState="1675296012" stateActionType="stay"/>
+  <tpl:Symbol parent="/726" itemState="-1280851630" type="Tgo3pJDCS8h3W5pYNbNT7UgHyBVL1vXIt5AXhZPNl2H9E9wz6GSwaFH05SFyUKnwWK"/>
+  <tpl:WorkerElement parent="/499" itemState="708198761" initialTask="/789"/>
+  <tpl:ConnectorElement parent="/452" itemState="920231012" exercise="/588"/>
+  <tpl:SubDiagram parent="/634" itemState="777137600"/>
+  <tpl:ModelDiagram parent="/184" itemState="2043715505" script="286qqEySYnlN2lWbqDJRgpnf7uEtf9gvhvMBwofupfDE7rqTNxkf8KPWvO1Noo5M1nzQ"/>
+  <tpl:ReferElement parent="/873" itemState="-42853426" x2="1223720369" y2="-143291277" path="DaU6B9t2hNGPFlSFtdRKV4whssZjYQtB2txOViRruD4sUwJ74qzItwI0rzFU"/>
+  <tpl:SubDiagram parent="/667" itemState="2097772911"/>
+  <tpl:ActionElement parent="/732" itemState="-247091187"/>
+  <tpl:ActionElement parent="/658" itemState="67883073"/>
+  <tpl:WithElement parent="/901" itemState="376263839"/>
+  <tpl:LinkedElement parent="/157" itemState="-169553012" x2="962511369" y2="-1067221809"/>
+  <tpl:ShapeElement parent="/307" itemState="-322161358" x2="-300516350" y2="-1626320964"/>
+  <tpl:WithElement parent="/261" itemState="-212558846"/>
+  <tpl:Parameter parent="/651" itemState="1474163210"/>
+  <tpl:Function parent="/682" itemState="-1546243741" type="jlJzfHrJQ6MZgi4wg1eB7qwn1bEnpr2JUPtAfcvVtQyOdOs6YpFUQH5BKqkajFPKmjcJE"/>
+  <tpl:ActionElement parent="/363" itemState="-967435495"/>
+  <tpl:WithElement parent="/549" itemState="-1524428923"/>
+  <tpl:ShapeElement parent="/6" itemState="-1248901994" x2="-466912276" y2="653143429"/>
+  <tpl:LinkedElement parent="/689" itemState="192022442" x2="1595545247" y2="56521566"/>
+  <tpl:ConnectorElement parent="/146" itemState="-2067123513" joinType="orjoin" exercise="/175"/>
+  <tpl:WorkerElement parent="/260" itemState="-2044538877" initialTask="/550"/>
+  <tpl:BlockElement/>
+  <tpl:ModelElement parent="/823" itemState="-795008141"/>
+  <tpl:ActionElement parent="/218" itemState="255247107"/>
+  <tpl:ConnectionElement parent="/331" itemState="1691739863"/>
+  <tpl:TaskElement parent="/117" itemState="363931176" initialState="/296"/>
+  <tpl:Symbol parent="/140" itemState="314223292" type="YjfbJeeXpsb16slIlpw5iOKHhr9vHGSRa050flo640ByHYkiF0SOx8Bo3H"/>
+  <tpl:Symbol parent="/664" itemState="543179652" type="yKSkvoJB4CNDPKNfsHqtz9XOSZOLlzHGVsnRlSq08OIXOwZf688N4Yrr5ODw9rf2x2"/>
+  <tpl:ShapeElement parent="/644" itemState="-358790041" x2="-699875156" y2="1016480603"/>
+  <tpl:BlockElement/>
+  <tpl:ModelElement parent="/824" itemState="-1713191843"/>
+  <tpl:LinkedElement parent="/280" itemState="-1982921945" x2="347532729" y2="-722287342"/>
+  <tpl:Symbol parent="/231" itemState="-1629445819" direction="out" type="ZthODOuEROfqR5JcmFCSjTtl4ktW7Nlfm4QkXqDNBFgoaAqtn8UWaIPZpJ9fa0k"/>
+  <tpl:ConnectorElement parent="/48" itemState="1537679279" joinType="orjoin" conType="seqexer" exercise="/625"/>
+  <tpl:StructBlockElement parent="/468" itemState="-1616423108"/>
+  <tpl:ModelElement parent="/167" itemState="-1148982609"/>
+  <tpl:SubDiagram parent="/452" itemState="949916192"/>
+  <tpl:EnumElement parent="/58" itemState="405077373"/>
+  <tpl:TaskElement parent="/884" itemState="831695419" initialState="/296"/>
+  <tpl:ConnectorElement parent="/295" itemState="-924961107" joinType="orjoin" conType="seqexer" exercise="/199"/>
+  <tpl:LineElement parent="/325" itemState="-121489209"/>
+  <tpl:StateElement parent="/575" itemState="129739074" attribute="target"/>
+  <tpl:IncludedElement parent="/795" itemState="-1004578249" includePath="IcQomqx7naAo4lrPCKlkzmM6yk0i1hQ9LTH7pEKUkxMcJKQSrhg9t20nzEJBnh9dZA"/>
+  <tpl:ConnectionElement parent="/608" itemState="-1344523945"/>
+  <tpl:WorkerElement parent="/720" itemState="878374560" initialTask="/157"/>
+  <tpl:WithElement parent="/372" itemState="-1364405323"/>
+  <tpl:EnumItemElement parent="/91" itemState="381701416" value="1241797974"/>
+  <tpl:BlockElement/>
+  <tpl:ItemElement parent="/276" itemState="1815499266"/>
+  <tpl:Constant parent="/369" itemState="505137506" type="TExO5nrqz2X2LfKP6NB73XcE6J9GZexfEE7mQYBWGwMXoG6oHv3WGBQtHPTPHke6BZxsjp"/>
+  <tpl:ItemElement parent="/158" itemState="-901566123"/>
+  <tpl:ModelElement parent="/323" itemState="808835278"/>
+  <tpl:ConnectorElement parent="/715" itemState="509150058" conType="seqexer" exercise="/567"/>
+  <tpl:Function parent="/224" itemState="-596894824" type="03qQivGr7tB1ldqhY29vad4kJFnq7EblcIqsClJuEELEbnilTW7Uv2JXdO2rCIB2J5"/>
+  <tpl:ModelDiagram parent="/879" itemState="643672718" script="sHPerNVqndJGNz9mrZF5caK5t2vdfjh0Y07uEGoYRkElk3QoF4pZ3fOfdeMP6uXq"/>
+  <tpl:StateAction parent="/588" itemState="1703785245" stateActionType="entry"/>
+  <tpl:EnumItemElement parent="/130" itemState="1689166436" value="-246517987"/>
+  <tpl:ExpandTransElement parent="/322" itemState="-1004621241" source="/411" expand="/411" trans="/331"/>
+  <tpl:SubDiagram parent="/508" itemState="1007683780"/>
+  <tpl:LinkedElement parent="/315" itemState="-609394669" x2="-2072450762" y2="467593828"/>
+  <tpl:ConnectionElement parent="/856" itemState="-1025683475"/>
+  <tpl:ConnectionElement parent="/833" itemState="1984530796"/>
+  <tpl:Symbol parent="/825" itemState="-419185642" direction="out" type="I5RFUl34eODaplof5CU5Do6hR7xvxpSdgaW2EtrNA0IAGlVXg4Y03lWSew"/>
+  <tpl:EnumElement parent="/494" itemState="-1554342366"/>
+  <tpl:ActionElement parent="/596" itemState="1476154959"/>
+  <tpl:ConnectionElement parent="/46" itemState="2079110713"/>
+  <tpl:ReferElement parent="/277" itemState="1149293587" x2="1861589233" y2="1905389677" attribute="external" path="ef8aHl4javUaQFmy6Uc7CJIAQ2NI07gqwct9NMHQaJVRW5D8b7ObtbS1OazgrqRDMBj"/>
+  <tpl:EnumItemElement parent="/724" itemState="67919466" value="1500919289"/>
+  <tpl:WorkerElement parent="/797" itemState="1013082752" initialTask="/336"/>
+  <tpl:EnumElement parent="/3" itemState="-328862494"/>
+  <tpl:TaskElement parent="/251" itemState="348037019" initialState="/576"/>
+  <tpl:EnumItemElement parent="/665" itemState="-411160402" value="656322765"/>
+  <tpl:ItemElement parent="/702" itemState="-1981045688"/>
+  <tpl:ReferElement parent="/643" itemState="638760082" x2="-1212920235" y2="-492229622" attribute="external" path="J2XWFnyKhl7QQLYBpr7ruvuUsu7rbAigYzfCcTjBItNb6svzb9NXcteh4Nn"/>
+  <tpl:Parameter parent="/600" itemState="1587751411"/>
+  <tpl:EnumItemElement parent="/305" itemState="111880000" value="1522597524"/>
+  <tpl:Symbol parent="/98" itemState="-1189783345" direction="out" type="dfQ6pwUdK1OwqfUR1YMRUCwbtqPd7xx0htnlsJ5LmdzAD4x3lB6pOQjDYi0OD76bDmz"/>
+  <tpl:Symbol parent="/165" itemState="2021996801" direction="out" type="RIVfLn58cPAOuKIDLvd8Z8UtMa8zlUl47vPwGHyl4pJv1bZev36sJZUMrt2cD5KCzncz"/>
+  <tpl:StateAction parent="/53" itemState="177488914" stateActionType="entry"/>
+  <tpl:ExpandTransElement parent="/697" itemState="-1340796238" source="/813" expand="/725" trans="/160"/>
+  <tpl:Symbol parent="/549" itemState="-388450650" direction="out" type="Ib7bx7fJyBfWfVnERZHFFCTvJiQjkiXlSX9PrbIZWihLlQ3sVBHTqyWlw3CmZAGP"/>
+  <tpl:Constant parent="/717" itemState="-958984675" type="IVmZRm3NEs9HyRaCQzSIaSGNT2LKzq4cLTvBfkhqcV1e8DWPjEZtjYZB6ouH10Kr5U"/>
+  <tpl:ConnectorElement parent="/743" itemState="245020444" conType="seqexer" exercise="/82"/>
+  <tpl:ItemElement parent="/284" itemState="-397103900"/>
+  <tpl:IncludedElement parent="/240" itemState="1246543419" includePath="ZvYmhKAZq4up68JD1Z4MinSzcbDYkrk7zWhKHjNA2zIBPz6nP0niJrQXumOWLqEdFbp"/>
+  <tpl:BlockElement/>
+  <tpl:ReferElement parent="/307" itemState="-388303560" x2="2024525723" y2="-357394813" attribute="external" path="Xiwl6O0EqJgz7y7eny7libDdyQh7Mi7S7h9mmpeoidgm1nHCnnBtHSnWvvJZO8rw6vnot"/>
+  <tpl:StateAction parent="/635" itemState="1734545358" stateActionType="stay"/>
+  <tpl:ExpandTransElement parent="/355" itemState="-111059280" source="/822" expand="/845" trans="/514"/>
+  <tpl:ModelDiagram parent="/88" itemState="777100248" script="lyxGFB9A3tblFYRMOrTYz7Tu2HFQJuWOW6BmYFvF98IQggOdR4ip0488VwARvTVS"/>
+  <tpl:ExpandTransElement parent="/335" itemState="-697528456" source="/225" expand="/120" trans="/633"/>
+  <tpl:ModelElement parent="/829" itemState="-326660789"/>
+  <tpl:ShapeElement parent="/585" itemState="770456404" x2="979110856" y2="398325899"/>
+  <tpl:ActionElement parent="/770" itemState="585874770"/>
+  <tpl:Function parent="/802" itemState="2139096954" type="1v344d9CsepMDjGvLZFVlBrM9pk2Ljili1QHvCuG6y1k28UKZyMncpFofbe4d90yX836"/>
+  <tpl:TaskElement parent="/18" itemState="658503763" initialState="/719"/>
+  <tpl:StateAction parent="/457" itemState="1610971661" stateActionType="stay"/>
+  <tpl:ReferElement parent="/551" itemState="1891931398" x2="192560336" y2="-1760966270" attribute="external" path="o17KJINVkDg2trQTKYLBohQBPvJ1Q6WeUh6rmXTvYNFQxIvfSW8yYdVWzyV"/>
+  <tpl:ModelDiagram parent="/110" itemState="15785048" script="r85DAum1TDiMh1cg2Ha8lGR8sdE31jVI7WQjK5WDOc9IOApRRa4dYI72wU1O7"/>
+  <tpl:ItemElement parent="/909" itemState="-270243641"/>
+  <tpl:ItemElement parent="/368" itemState="-960384144"/>
+  <tpl:ConnectionElement parent="/760" itemState="-541369803"/>
+  <tpl:Symbol parent="/260" itemState="-271492242" direction="out" type="Z4rdYhxHHzNfMslj4StqD8AwLPJHDzORZmDF1xhepmVri1mK4Bd6tvDrkrmHkLFSiN04qx"/>
+  <tpl:IncludedElement parent="/106" itemState="-240396815" includePath="ouZM3YZTxek6LJSEjhWxUqJEpDLGnAhHtzo26dYfE9TluRiuX54Og9hJ7shVM3Tf"/>
+  <tpl:ConnectionElement parent="/408" itemState="1427926763"/>
+  <tpl:IncludedElement parent="/624" itemState="1771762193" includePath="TE8NR2RQ4inFznuaYYPmUmGtt8BvIZiwperbdI1fVRMmwihvgWnn8GLPOrg1fEvlAxnt"/>
+  <tpl:StateAction parent="/321" itemState="-948613701" stateActionType="stay"/>
+  <tpl:Function parent="/15" itemState="1868480971" type="veloJj8X2pKjE2VBzJ7ND6vPNXquRbdcJGukqskFz1VyQ3ILgOqZ5JMNnLu8jvMa2i"/>
+  <tpl:EnumItemElement parent="/23" itemState="-57683837" value="1518732859"/>
+  <tpl:Symbol parent="/399" itemState="1246205741" type="b6BNkz6BJ3b7ftck5ViMbRyGBOW1bf653KoC96AMgIPmPNte7oG2AIRx6WN8ywQCH"/>
+  <tpl:ExpandTransElement parent="/450" itemState="1256258639" source="/845" expand="/552" trans="/160"/>
+  <tpl:StateAction parent="/765" itemState="-869513377" stateActionType="exit"/>
+  <tpl:ConnectorElement parent="/626" itemState="-995696692" exercise="/178"/>
+  <tpl:Constant parent="/294" itemState="-2029571358" type="81yL6BNtLV5jMqhWQqtjV9Oae1m3wLjiWtZUbMEi0OaR8GRJesbTaOjPfa6yKt"/>
+  <tpl:Parameter parent="/128" itemState="1584151073"/>
+  <tpl:BlockElement/>
+  <tpl:Constant parent="/239" itemState="1160399929" type="C7Mwm9R7tO3JOQ0LXKBwDjjJOOHlzSMMcqFJeWoPPQf5VJgufFssldDyfGIz9aI6Q"/>
+  <tpl:TaskElement parent="/604" itemState="491569354" initialState="/594"/>
+  <tpl:WithElement parent="/833" itemState="1709475756"/>
+  <tpl:LinkedElement parent="/612" itemState="-4588175" x2="-727818487" y2="537017"/>
+  <tpl:Function parent="/543" itemState="1521719795" type="osrQN7rXvBSx30lN5SJBvOQLbXRjjEabGqMrUZUTocDoxiCiZFhanIH8mK"/>
+  <tpl:EnumItemElement parent="/136" itemState="2055640629" value="-587301718"/>
+  <tpl:StateElement parent="/238" itemState="750665606" attribute="initial"/>
+  <tpl:ShapeElement parent="/214" itemState="-358483848" x2="1684527043" y2="-1243171713"/>
+  <tpl:LineElement parent="/780" itemState="467948158"/>
+  <tpl:Function parent="/177" itemState="387303317" type="ywtSNOudZ2Crywsr8YmAlAjYf05k45qkDg9OjbKjgO0OUmkkeMdAnNvEKwY4T9m3Bv"/>
+  <tpl:LineElement parent="/657" itemState="-1722363484"/>
+  <tpl:ModelElement parent="/244" itemState="1697902543"/>
+  <tpl:ModelDiagram parent="/472" itemState="-660792156" script="hs6TAUE1qNGDqV6WYYKhkGn0jcqBnPRZy8j5wGKtmoGYZxDyGm1pbOg2Aa9FQOERb6o3"/>
+  <tpl:Parameter parent="/782" itemState="681503953"/>
+  <tpl:EnumItemElement parent="/679" itemState="-1356174878" value="-379857630"/>
+  <tpl:EnumItemElement parent="/646" itemState="797931715" value="-1242024538"/>
+  <tpl:StructBlockElement parent="/679" itemState="456763428" structType="run"/>
+  <tpl:Function parent="/743" itemState="-1837348400" type="ujsdWNFiF72RW73AGwu4206YRf88yrDr7lPaG8CpNNLLJpWOXB6hScXiDmxKRyUnZs3zg"/>
+  <tpl:StateElement parent="/468" itemState="-703612282" attribute="initial"/>
+  <tpl:LineElement parent="/179" itemState="724605862"/>
+  <tpl:LineElement parent="/401" itemState="-172317716"/>
+  <tpl:EnumElement parent="/691" itemState="-1736396891"/>
+  <tpl:StructBlockElement parent="/872" itemState="1519648322"/>
+  <tpl:WorkerElement parent="/840" itemState="-1843648247" initialTask="/605"/>
+  <tpl:LineElement parent="/790" itemState="-94237887"/>
+  <tpl:ConnectionElement parent="/458" itemState="330851070"/>
+  <tpl:WorkerElement parent="/503" itemState="454267223" initialTask="/7"/>
+  <tpl:ShapeElement parent="/201" itemState="1587644872" x2="932142939" y2="1214850095"/>
+  <tpl:ConnectionElement parent="/348" itemState="1269365398"/>
+  <tpl:ShapeElement parent="/577" itemState="1383929779" x2="-247019486" y2="833659559"/>
+  <tpl:ConnectorElement parent="/567" itemState="-173754829" joinType="orjoin" conType="seqexer" exercise="/660"/>
+  <tpl:Constant parent="/686" itemState="10919097" type="FgtuDVAeX8hTXoMuzF4Lw9jXmJsjGRXLH8ohuGn9Oee804zURRhj5IXuGD"/>
+  <tpl:ConnectorElement parent="/609" itemState="1615751718" conType="seqexer" exercise="/882"/>
+  <tpl:ReferElement parent="/309" itemState="-730008026" x2="-1252473879" y2="-480376500" path="lrKOVnXDYKXTuIiOdAcgIxZajN7SOXQYySqWgdsiYRO7l23J0q4S6UyKmSc0C1obvXvu2Z"/>
+  <tpl:StateAction parent="/244" itemState="1605286038" stateActionType="exit"/>
+  <tpl:StructBlockElement parent="/481" itemState="-1055574118" structType="run"/>
+  <tpl:WithElement parent="/433" itemState="464882020"/>
+  <tpl:ModelDiagram parent="/328" itemState="-1889595934" script="nPOSXF53zlrPtPHrMNWsM5Q2HKOV7myO26WPGWig3gCgjwOGkkH4kjQjGJn3hpT"/>
+  <tpl:ConnectionElement parent="/132" itemState="-886003966"/>
+  <tpl:ConnectorElement parent="/387" itemState="-1045951998" joinType="orjoin" exercise="/183"/>
+  <tpl:Symbol parent="/830" itemState="2003231758" type="590osnR9cVvbNJtoTSic3KFAu5eUra22dAIi9MGytKlvinwTJ0PVuW3Kid0Iz"/>
+  <tpl:StructBlockElement parent="/813" itemState="-1536299321"/>
+  <tpl:ItemElement parent="/14" itemState="-1868755368"/>
+  <tpl:IncludedElement parent="/446" itemState="-54946607" includePath="3XQj3h0L8rn2w1Vwh5pkUEKkR5JI3VhFpzCrHPno63TPIGT6AKw7jrS4Mv"/>
+  <tpl:EnumElement parent="/462" itemState="-1492081599"/>
+  <tpl:ItemElement parent="/711" itemState="-110730254"/>
+  <tpl:EnumElement parent="/542" itemState="552241936"/>
+  <tpl:EnumElement parent="/11" itemState="654196927"/>
+  <tpl:ConnectionElement parent="/471" itemState="-1622351894"/>
+  <tpl:ItemElement parent="/386" itemState="-918657616"/>
+  <tpl:StateElement parent="/450" itemState="1326283577" attribute="initial"/>
+  <tpl:SubDiagram parent="/513" itemState="-1055118727"/>
+  <tpl:ActionElement parent="/799" itemState="557413830"/>
+  <tpl:Parameter parent="/466" itemState="-194341493"/>
+  <tpl:ItemElement parent="/54" itemState="1987463072"/>
+  <tpl:Parameter parent="/370" itemState="-1646641420"/>
+  <tpl:WithElement parent="/559" itemState="2083292917"/>
+  <tpl:ItemElement parent="/432" itemState="1327058498"/>
+  <tpl:ModelDiagram parent="/898" itemState="765900884" script="74DrjRUj5bp5PJkFprRBd5tQ4sKglh9K2gNGsQm5W93cTVlA2QefJwbmx2to"/>
+  <tpl:StateElement parent="/372" itemState="-1051357647" attribute="initial"/>
+  <tpl:LinkedElement parent="/734" itemState="1122704945" x2="235502166" y2="1281706514"/>
+  <tpl:WithElement parent="/424" itemState="802613606"/>
+  <tpl:WithElement parent="/460" itemState="1793681642"/>
+  <tpl:LineElement parent="/795" itemState="-372706879"/>
+  <tpl:ShapeElement parent="/586" itemState="863568661" x2="-848037686" y2="129761429"/>
+  <tpl:ReferElement parent="/695" itemState="1135748410" x2="614044721" y2="-669076981" attribute="external" path="HgUZhfPCl4uL7RBdSMgiYGcYckBcuFStUI0hYoaxa6kYk6WF3D8w0KtjT2yLux4vz"/>
+  <tpl:ItemElement parent="/343" itemState="-1989924342"/>
+  <tpl:ModelElement parent="/457" itemState="1430597090"/>
+  <tpl:WorkerElement parent="/341" itemState="1009512028" initialTask="/134"/>
+  <tpl:Constant parent="/123" itemState="72650039" type="yUYYirXBYJFDiJK6wIhnI7nMX1vrTqc7zEZ47VjhEnixptUnPfR9Gw4n4hyzAIf1TkoIm"/>
+  <tpl:Function parent="/556" itemState="-661284586" type="bp7IzCiWGmQwJUNjRMqMlbAe58jnqCabvEUFXDexMo9DWEYQ4q0tutuFs6Xr0c3"/>
+  <tpl:EnumItemElement parent="/328" itemState="-1255536687" value="-1053891263"/>
+  <tpl:WorkerElement parent="/19" itemState="-213977704" initialTask="/537"/>
+  <tpl:ModelDiagram parent="/13" itemState="548601387" script="CkOrPUnU7LOGo97CD71DnBVKhchh8AO5zLLtiRYWQ3tVFXfaSzCbkxGLJ7"/>
+  <tpl:ConnectorElement parent="/804" itemState="1140544015" conType="seqexer" exercise="/489"/>
+  <tpl:WithElement parent="/165" itemState="-2021893083"/>
+  <tpl:ConnectionElement parent="/271" itemState="1376183244"/>
+  <tpl:LineElement parent="/309" itemState="-1843512244"/>
+  <tpl:LineElement parent="/245" itemState="1430364260"/>
+  <tpl:TaskElement parent="/558" itemState="2096913373" initialState="/661"/>
+  <tpl:BlockElement/>
+  <tpl:StateAction parent="/467" itemState="-1715901329" stateActionType="stay"/>
+  <tpl:ExpandTransElement parent="/499" itemState="1960341130" source="/98" expand="/457" trans="/879"/>
+  <tpl:ActionElement parent="/756" itemState="1338761239"/>
+  <tpl:ModelDiagram parent="/476" itemState="-1288170100" script="AF8zsOvIusUurfqdJH4CUhgN6mc6yHNFiFgo1pnsLxqgAUTKT45WLTBbLrsEmQR"/>
+  <tpl:LinkedElement parent="/229" itemState="-1888177129" x2="1646269722" y2="554683167"/>
+  <tpl:WorkerElement parent="/789" itemState="1132812126" initialTask="/152"/>
+  <tpl:EnumElement parent="/894" itemState="1276803224"/>
+  <tpl:SubDiagram parent="/82" itemState="933150774"/>
+  <tpl:WithElement parent="/88" itemState="-937931584"/>
+  <tpl:ConnectorElement parent="/209" itemState="-1729249249" conType="seqexer" exercise="/652"/>
+  <tpl:ModelDiagram parent="/621" itemState="775265561" script="65OUUBTsYubP7a81VujVO1BSdxxVYWSu4iceQkTaKwxH1gz5ezEYjWhNx4xv"/>
+  <tpl:ShapeElement parent="/867" itemState="565752691" x2="2030205065" y2="-970752032"/>
+  <tpl:BlockElement/>
+  <tpl:ExpandTransElement parent="/414" itemState="-1333384145" source="/822" expand="/826" trans="/26"/>
+  <tpl:Constant parent="/23" itemState="258463386" type="QfSbjY0fBJLmrdakyiPKA0jEOjsQa0D4JzfvvhT8JJijh1uwcJ3642ktd5NZC4"/>
+  <tpl:ItemElement parent="/642" itemState="323012286"/>
+  <tpl:Constant parent="/877" itemState="1683988489" type="XzUtPJeBdfP7jQb2fYVZMQIXFsSBzt8Xgldc8NBNrttdpCePNyCTt1E6fFZDAvWtGdqE"/>
+  <tpl:ReferElement parent="/873" itemState="-2013122649" x2="1317607277" y2="-625489464" attribute="external" path="oHoxR8oasNaHhMWf3BXNUaTvxX1xKLe0ZSECKove1eThuI920AJycQy6HVHU"/>
+  <tpl:ReferElement parent="/902" itemState="1093972515" x2="-1778633535" y2="452881782" attribute="external" path="2lvWNQxZvVK5Lx4anDmDiOgisCHoFD6KajqbsiC0Sbhe8odbVftjPJhrIrn3u"/>
+  <tpl:ShapeElement parent="/830" itemState="48226877" x2="-174681366" y2="1639906532"/>
+  <tpl:ExpandTransElement parent="/100" itemState="-1794093879" source="/813" expand="/43" trans="/685"/>
+  <tpl:SubDiagram parent="/744" itemState="1933428438"/>
+  <tpl:Function parent="/328" itemState="798151514" type="oqL7VMl7yzs6nTQrh6t4w3cQhx6a5AZsrsv4cYfnka70x6nlBwEIW9cjuGWqon4qWgJY"/>
+  <tpl:WorkerElement parent="/384" itemState="522676590" initialTask="/360"/>
+  <tpl:ModelDiagram parent="/7" itemState="-476378320" script="MEFWam3302AunUTPBLzulRT83OiyUSxcNk1dfCpq0q87vi2Rq8OQJeI8ziN"/>
+  <tpl:Symbol parent="/408" itemState="-1818539151" direction="out" type="UKFxrAJVoG5y3WhnmBNOhCknPs08XbEJgIJ2BWINI2FABGgpgtAFDJWfIZSChpWtcLquf"/>
+  <tpl:BlockElement/>
+  <tpl:WithElement parent="/105" itemState="16697850"/>
+  <tpl:Parameter parent="/506" itemState="-691458342"/>
+  <tpl:ModelDiagram parent="/102" itemState="-1676662762" script="XRjEJW410toRh9krf0At2wMot093XXFZfOV78XZUiW4QiIAEu7wl8cEWl5f6wQ3Ie"/>
+  <tpl:WithElement parent="/809" itemState="-472134032"/>
+  <tpl:Constant parent="/688" itemState="-194632821" type="uq8P6WouDlTFVmA3l22v25kRBQ4f0Fc0KxGF5rbCWtu86aUyRovMGd5j98UK"/>
+  <tpl:StructBlockElement parent="/418" itemState="1656193736" structType="destruct"/>
+  <tpl:ConnectorElement parent="/811" itemState="-718015805" joinType="orjoin" conType="seqexer" exercise="/652"/>
+  <tpl:ModelElement parent="/551" itemState="-458902709"/>
+  <tpl:WorkerElement parent="/306" itemState="884736710" initialTask="/885"/>
+  <tpl:ItemElement parent="/202" itemState="1798514534"/>
+  <tpl:ExpandTransElement parent="/270" itemState="-214274680" source="/43" expand="/39" trans="/845"/>
+  <tpl:EnumElement parent="/398" itemState="324461018"/>
+  <tpl:StateElement parent="/252" itemState="95502790" attribute="target"/>
+  <tpl:ModelDiagram parent="/22" itemState="575542273" script="nGul9IixGQGx7lLnW8qQZz54qvcERgEiGfcPQV25zjRrWuHgZf4IM1EojZBtxkc"/>
+  <tpl:StateElement parent="/684" itemState="-1840418437" attribute="initial"/>
+  <tpl:LinkedElement parent="/467" itemState="-405225021" x2="439962165" y2="2070965481"/>
+  <tpl:Parameter parent="/773" itemState="1945791840"/>
+  <tpl:Parameter parent="/545" itemState="-272253830"/>
+  <tpl:EnumElement parent="/261" itemState="2039210728"/>
+  <tpl:Function parent="/749" itemState="-971374724" type="rgMqYJSQzQyyJUEP8FMfRQIYavUmqsbWa6YvNvkeT1SoT8tK7tfRHGCBmV7BU"/>
+  <tpl:StructBlockElement parent="/198" itemState="145944794" structType="run"/>
+  <tpl:ReferElement parent="/871" itemState="917523138" x2="-581080443" y2="1474508259" attribute="external" path="bhzl96nMNpCtJaWkR2PJnrvBgqHzZipbUpU1gjjVo9RJAYmj8GoL1sHTxm1Vcedwc1Lve"/>
+  <tpl:SubDiagram parent="/103" itemState="47740145"/>
+  <tpl:StateAction parent="/452" itemState="-1016214097" stateActionType="entry"/>
+  <tpl:StateElement parent="/144" itemState="-597767807"/>
+  <tpl:Parameter parent="/8" itemState="1584230386"/>
+  <tpl:StructBlockElement parent="/797" itemState="1749961721"/>
+  <tpl:Symbol parent="/52" itemState="-2042906677" type="Jb12Li0plpiIafQ72mHOqLRvehxTSciinlcKO7Inc4cWTpHm88NYRB0lD2yBxW8wuu"/>
+  <tpl:ReferElement parent="/60" itemState="2031763935" x2="-474826512" y2="1203993729" attribute="external" path="6jwXGg4l9pyh85cQLOF3HqZt2SuIGqEo8bKbaImRmmOvXbNiZIU8zuSBUeTXgvZq9iq2"/>
+  <tpl:Constant parent="/848" itemState="-1638613272" type="0PueBABiaYrt0HnP72MZI4axhsMKNnjBEhunzGqhUrk62EdmbsOZPflLYQ6qXsnlEqw"/>
+  <tpl:ConnectorElement parent="/256" itemState="-2132904748" joinType="orjoin" conType="seqexer" exercise="/470"/>
+  <tpl:ItemElement parent="/356" itemState="-1377552303"/>
+  <tpl:StateElement parent="/418" itemState="1273145319"/>
+  <tpl:EnumItemElement parent="/642" itemState="148844481" value="862608087"/>
+  <tpl:EnumElement parent="/307" itemState="2138155037"/>
+  <tpl:ModelDiagram parent="/142" itemState="-1080317725" script="fJyWW1ZbvZ9qaRykD3x5gZsfmSys26o8uZJOvIPwsRZNrqzv5QhxM4VeaZJV"/>
+  <tpl:WithElement parent="/587" itemState="-282964301"/>
+  <tpl:ExpandTransElement parent="/591" itemState="-845660213" source="/725" expand="/763" trans="/850"/>
+  <tpl:SubDiagram parent="/454" itemState="-1809599245"/>
+  <tpl:Parameter parent="/95" itemState="-583808198"/>
+  <tpl:ModelDiagram parent="/302" itemState="-1746070523" script="kWnzjojIvjVvQxvcnKJmclEh2cnGkxDoZXdkqWeRzSBhiCLb72hjhrdRGzjZY"/>
+  <tpl:ModelElement parent="/138" itemState="-193368011"/>
+  <tpl:EnumItemElement parent="/278" itemState="-1440561222" value="-1439469146"/>
+  <tpl:StructBlockElement parent="/799" itemState="1389060692" structType="run"/>
+  <tpl:StateAction parent="/226" itemState="-129956610" stateActionType="stay"/>
+  <tpl:StateAction parent="/854" itemState="767220203" stateActionType="stay"/>
+  <tpl:StateElement parent="/265" itemState="-727517789" attribute="initial"/>
+  <tpl:ConnectionElement parent="/434" itemState="298594331"/>
+  <tpl:WithElement parent="/779" itemState="1259047193"/>
+  <tpl:Constant parent="/777" itemState="-1798348975" type="tj6bWW85X3SvTSYG83umBSqV5mGmctIgBvKwDQxayodwLke2rFJsv0L3pdIIpDIM"/>
+  <tpl:ConnectionElement parent="/693" itemState="-2037836825"/>
+  <tpl:Constant parent="/631" itemState="-192065815" type="VRrjP38Ty9f3ox1Hl90v6BAetFUwLtr4QCE3PrR4jCu2ViwDGFJ8B2a7yNTyw8iGq4a1h"/>
+  <tpl:LineElement parent="/774" itemState="803475696"/>
+  <tpl:ItemElement parent="/806" itemState="2094825867"/>
+  <tpl:ActionElement parent="/840" itemState="1539872905"/>
+  <tpl:ShapeElement parent="/813" itemState="2079395098" x2="84956879" y2="1809402780"/>
+  <tpl:ConnectorElement parent="/651" itemState="2009719532" joinType="orjoin" conType="seqexer" exercise="/176"/>
+  <tpl:ExpandTransElement parent="/473" itemState="-186595819" source="/815" expand="/435" trans="/89"/>
+  <tpl:WorkerElement parent="/662" itemState="1746863039" initialTask="/715"/>
+  <tpl:TaskElement parent="/250" itemState="645175476" initialState="/93"/>
+  <tpl:StateElement parent="/206" itemState="-1973592050"/>
+  <tpl:Symbol parent="/688" itemState="-676456229" type="vOBqZFFM9NSLGjZO9bJG2SyTlXruR71g2ExF9UNUu9V5TPWb03uE0tJnoVV"/>
+  <tpl:StructBlockElement parent="/773" itemState="1403746699" structType="run"/>
+  <tpl:StructBlockElement parent="/391" itemState="-301960776"/>
+  <tpl:ConnectorElement parent="/325" itemState="1382597382" exercise="/82"/>
+  <tpl:ReferElement parent="/557" itemState="-4638926" x2="393762862" y2="1392477717" path="5In4uWEalsOT2Xym6kfwgdFeMfwc8Xc8ELsrm8aLMDpKH3e8zOsuBAmbbZOkrijVKvLur"/>
+  <tpl:TaskElement parent="/747" itemState="156348763" initialState="/460"/>
+  <tpl:ReferElement parent="/640" itemState="-230461509" x2="339702667" y2="1747677640" attribute="external" path="S90Kp63CoZ9w0xzqu0REdQiHT9dmQ3JxVbAOUW0F8OC1mVXmAz63kTp2KJ"/>
+  <tpl:Constant parent="/464" itemState="1749139306" type="l7tmKRqhsQazutjmLi2Q8ZCCj1xzr1ApLbdd6f9sH8LxJxrpB1TpDvpIk2jkOgcqhjeYO"/>
+  <tpl:Function parent="/341" itemState="-1547074963" type="iVglrd7p2wWqray09ci1cWVUwdXdfLLf15ek5G5lZtn6DiyAxNxDHl1FyairsWNYeU5"/>
+  <tpl:EnumElement parent="/345" itemState="-1980755367"/>
+  <tpl:LinkedElement parent="/796" itemState="-1048516472" x2="356412052" y2="-1214962240"/>
+  <tpl:ShapeElement parent="/66" itemState="546817991" x2="44063531" y2="-1483450869"/>
+  <tpl:Constant parent="/507" itemState="-332910940" type="IIHwn0AchhOLYq2v8n07RgqRb4fR741YAIUgH2Qlv97OTdhuPkGWVLKCYKmL"/>
+  <tpl:Constant parent="/860" itemState="1136965378" type="rhWMZVp8RZlSA1BY7usjFDPST50cMRMFXEooHLQKruGTAsMf728YXQnbDn1LxCLX3T8XXi"/>
+  <tpl:LineElement parent="/270" itemState="1007490964"/>
+  <tpl:StateAction parent="/229" itemState="1073814674" stateActionType="entry"/>
+  <tpl:ConnectorElement parent="/169" itemState="-1222761820" joinType="orjoin" exercise="/372"/>
+  <tpl:Constant parent="/68" itemState="1412591323" type="TxUPeVnf9BA1tiyp3WmEyXApbUHDod1RO4pkXM9o8Pe2rjvA9oyVcFwfXYMj"/>
+  <tpl:ModelElement parent="/407" itemState="2063897169"/>
+  <tpl:ConnectorElement parent="/342" itemState="456732611" conType="seqexer" exercise="/169"/>
+  <tpl:StateAction parent="/748" itemState="-311813689" stateActionType="exit"/>
+  <tpl:ShapeElement parent="/349" itemState="-906633475" x2="679084455" y2="-370368767"/>
+  <tpl:ActionElement parent="/700" itemState="406081120"/>
+  <tpl:StateElement parent="/488" itemState="-615896579" attribute="initial"/>
+  <tpl:ActionElement parent="/286" itemState="-564960500"/>
+  <tpl:LineElement parent="/366" itemState="-1645046851"/>
+  <tpl:ActionElement parent="/73" itemState="1549073289"/>
+  <tpl:EnumItemElement parent="/187" itemState="-2100814150" value="256582782"/>
+  <tpl:LinkedElement parent="/566" itemState="-847490468" x2="-166473496" y2="497284974"/>
+  <tpl:StructBlockElement parent="/268" itemState="-646019146" structType="run"/>
+  <tpl:EnumItemElement parent="/670" itemState="-583441754" value="-26562761"/>
+  <tpl:LinkedElement parent="/526" itemState="-1701429400" x2="-866275566" y2="1716742842"/>
+  <tpl:SubDiagram parent="/387" itemState="-275403096"/>
+  <tpl:EnumItemElement parent="/902" itemState="-1946896040" value="-1325159773"/>
+  <tpl:Function parent="/468" itemState="-1425790742" type="VNUEQa9hTSixgpP4YSfRNRyxOfamZp8UQZWbvp5NBWzlKMLDdVK39YcxRaau6f5lgJaN"/>
+  <tpl:StateElement parent="/174" itemState="1283504528" attribute="initial"/>
+  <tpl:TaskElement parent="/869" itemState="-924299091" initialState="/608"/>
+  <tpl:StructBlockElement parent="/879" itemState="-1759855314" structType="run"/>
+  <tpl:StateElement parent="/281" itemState="456383955" attribute="target"/>
+  <tpl:ModelElement parent="/514" itemState="300829785"/>
+  <tpl:Constant parent="/297" itemState="-105078593" type="oqQTrtRU0qbvWxIDXsNOaWkTrJmc7Px15iFld0YeiAMZ2ujBa2YfF6qQf24wcs8JgzRh"/>
+  <tpl:ExpandTransElement parent="/744" itemState="-1531169790" source="/160" expand="/908" trans="/514"/>
+  <tpl:ShapeElement parent="/259" itemState="-1541275118" x2="123247404" y2="1844048514"/>
+  <tpl:Function parent="/698" itemState="2059950461" type="Xz8EEAvS1ZLJ0z7bhbKiHp6D3dTTT3CAYY6BkkTL3dNJBeCLo9RQy6r548k5Xt"/>
+  <tpl:Parameter parent="/373" itemState="475731359"/>
+  <tpl:ModelElement parent="/60" itemState="773961744"/>
+  <tpl:ReferElement parent="/792" itemState="1071866874" x2="-536330618" y2="-1430154735" attribute="external" path="6Km9zZmFeVumd4jjSMdQsEP1Pimp9m2UDM14KXFmJJDnWUKs2UzeyqiMgxwcq33ybF"/>
+  <tpl:IncludedElement parent="/160" itemState="-1211878808" includePath="eBEEdeZC0tCsfX8wB2rrctem91waB2sh7JBH6yf44s5pHWsIaa0dnM0OTRSDzNsqc1y"/>
+  <tpl:EnumElement parent="/134" itemState="852881614"/>
+  <tpl:ActionElement parent="/670" itemState="626246778"/>
+  <tpl:ModelDiagram parent="/118" itemState="1201943681" script="QpuvfnB7CvPhEh9tlw8X9l3gaI8I0goJbOVl7xFlLOAo8V54Tq02w1DnCfs7nhwi68"/>
+  <tpl:Function parent="/374" itemState="-1156067269" type="yUCXRslh39SsXMqo7WrO9kUdpRwkY7QmqRP421btjIj7h1UIghBrwGQEChOxlwA"/>
+  <tpl:Symbol parent="/292" itemState="454353514" direction="out" type="jefmS2LVA72tvCy6VfWcBNhUcPf4nxbO0wZFrf7mTANV483t8Fg1v8HkknX"/>
+  <tpl:SubDiagram parent="/273" itemState="-1810670283"/>
+  <tpl:ItemElement parent="/288" itemState="30963562"/>
+  <tpl:IncludedElement parent="/391" itemState="418907803" includePath="30SN7Z2M92lvMjECCrsgxyDdYETV9B5A29PB6ikzEvCPeVaxGP3P36rc6eG"/>
+  <tpl:ExpandTransElement parent="/671" itemState="-400543261" source="/539" expand="/583" trans="/343"/>
+  <tpl:Symbol parent="/162" itemState="655270011" direction="out" type="9uzV4gXJeHp3rMtciNUZ8VgNQSjFagKlrdz37icKju7VuZFxKOGYhKozTKORvCDiwLs"/>
+  <tpl:IncludedElement parent="/25" itemState="-101587850" includePath="CwlSaoJD2lKCtVCSSNk09vPYoZ0FV2EnMPnMBDCmenV5Zzm2pkjKUK4GapPxmfkKTFhlG"/>
+  <tpl:ActionElement parent="/850" itemState="1059273438"/>
+  <tpl:WorkerElement parent="/759" itemState="-1455666197" initialTask="/42"/>
+  <tpl:ModelElement parent="/487" itemState="-1589282987"/>
+  <tpl:ReferElement parent="/724" itemState="1694438124" x2="1186984057" y2="-1492745022" path="xBJjHzqUbEgTax2cVdkkb4WNhox5eZJxssvjB4L8xJIbiQ3KvdBjnpexaAc9aRqMNig"/>
+  <tpl:SubDiagram parent="/694" itemState="109964746"/>
+  <tpl:Constant parent="/812" itemState="-1809447503" type="QCOyJ1ztMGqgfiOQpQ3cScxloCV8906fjYyOiRjUeQuJxMadGkpH3CZiYT4B3efiLJR"/>
+  <tpl:ItemElement parent="/787" itemState="403289264"/>
+  <tpl:ReferElement parent="/286" itemState="2071936718" x2="437659345" y2="-1985596402" path="bmOJFaVaeUMgJMwytJkPA35xY5wOnQ5QLXpZKyEDWNAG4ghbWY7sCjiIykkWbX"/>
+  <tpl:Parameter parent="/512" itemState="2093120630"/>
+  <tpl:Symbol parent="/517" itemState="-28437237" direction="out" type="mccZua9r78uNU4Xae5aiCgQDsfngdMjPKdAC0vB6qPItr49q7dlK90gKCBl4zS"/>
+  <tpl:SubDiagram parent="/610" itemState="1170663872"/>
+  <tpl:LineElement parent="/870" itemState="1887766750"/>
+  <tpl:ActionElement parent="/597" itemState="2062391155"/>
+  <tpl:IncludedElement parent="/675" itemState="1025735332" includePath="pI5ALdrQq375KzdUIcaTJZJdr2HHqUIxAMfa8vcPZByU1wIIkj8X60m8wzCQIqkD"/>
+  <tpl:ModelDiagram parent="/770" itemState="-198622819" script="BUsH2dgPhqtNhNW3CcBuToiqt6pBQ4Pdurrz4zEarRLajnEgEuFEtJZz51bgXBQc3I1F"/>
+  <tpl:ConnectorElement parent="/531" itemState="-919525088" joinType="orjoin" exercise="/702"/>
+  <tpl:ShapeElement parent="/331" itemState="-480088966" x2="-1007952007" y2="758205853"/>
+  <tpl:ModelDiagram parent="/59" itemState="-173489187" script="VUN26lCgZyNVOqIXzODZtzQsz3FdH88iESB64DVbsFjMcYrp83HpnMO9j40YGBloDJCL0"/>
+  <tpl:Function parent="/696" itemState="-1001359432" type="MpTbmkckcDtojx8bxfZw1kLSGhZu8msMxFeRajwzskiBlbGhYgXVusFhsY1Iuq7Br"/>
+  <tpl:WithElement parent="/647" itemState="-995898953"/>
+  <tpl:StructBlockElement parent="/553" itemState="-1890387278" structType="run"/>
+  <tpl:ItemElement parent="/428" itemState="-1250227829"/>
+  <tpl:ShapeElement parent="/149" itemState="394873082" x2="-983332440" y2="1446470541"/>
+  <tpl:WorkerElement parent="/408" itemState="-92085392" initialTask="/574"/>
+  <tpl:ItemElement parent="/691" itemState="1909781712"/>
+  <tpl:ActionElement parent="/789" itemState="-2032415402"/>
+  <tpl:ConnectionElement parent="/715" itemState="888980075"/>
+  <tpl:Parameter parent="/184" itemState="-1198318919"/>
+  <tpl:EnumItemElement parent="/653" itemState="-653452576" value="1028794426"/>
+  <tpl:ShapeElement parent="/337" itemState="-2061009578" x2="-1105422164" y2="52837354"/>
+  <tpl:ConnectorElement parent="/482" itemState="-1275564522" conType="seqexer" exercise="/107"/>
+  <tpl:StructBlockElement parent="/320" itemState="-2022466533" structType="run"/>
+  <tpl:EnumItemElement parent="/310" itemState="-926633502" value="177944130"/>
+  <tpl:ExpandTransElement parent="/142" itemState="1050674338" source="/110" expand="/152" trans="/669"/>
+  <tpl:BlockElement/>
+  <tpl:Constant parent="/910" itemState="1905737426" type="sBeE7NLEYOapu2nNfFqQ9N6c9w7VYGpmHCI5rr6VU61CA7A5BVRFWPV7Xzteqno"/>
+  <tpl:ConnectorElement parent="/681" itemState="1796985975" joinType="orjoin" conType="seqexer" exercise="/169"/>
+  <tpl:StateElement parent="/284" itemState="-2039542631" attribute="target"/>
+  <tpl:WorkerElement parent="/897" itemState="1211675277" initialTask="/904"/>
+  <tpl:StateAction parent="/837" itemState="752074970" stateActionType="stay"/>
+  <tpl:ReferElement parent="/210" itemState="-461664056" x2="-1946198013" y2="-2040227859" path="zhZNqHx29imZL0pqdcGyTJ2twtn8I0FviY7EmtCPRIkHqmVJUlJTzlN7yKy0YDrSeT27rQ"/>
+  <tpl:ActionElement parent="/347" itemState="1848621493"/>
+  <tpl:ShapeElement parent="/795" itemState="-530679408" x2="-1294050433" y2="742616696"/>
+  <tpl:ReferElement parent="/145" itemState="1384017813" x2="169356479" y2="779514655" path="QhmIb40xKMOuixRH7d3fThQQphZCnIXiDW8n9SNYhdbeiDc1bKzTcqvVVvW1LUu0Qg"/>
+  <tpl:ExpandTransElement parent="/843" itemState="1642589962" source="/39" expand="/850" trans="/58"/>
+  <tpl:Symbol parent="/221" itemState="1062662517" type="9849kzXe2JQ9QqD37hjnZliO1E4onxDLofny3ocApUnKFCsxEfCxGQFUfferm"/>
+  <tpl:EnumItemElement parent="/416" itemState="334969189" value="1586269068"/>
+  <tpl:ModelDiagram parent="/160" itemState="-1354439185" script="vj8iwclNoIpEmyIwVBXFT1Va0yU8je8UZalf8cqH3ak5GexBZ7SzVUt6JtEsd"/>
+  <tpl:ConnectionElement parent="/820" itemState="-1567030761"/>
+  <tpl:Parameter parent="/399" itemState="-369668378"/>
+  <tpl:EnumElement parent="/480" itemState="2061793424"/>
+  <tpl:ExpandTransElement parent="/97" itemState="167561151" source="/29" expand="/113" trans="/685"/>
+  <tpl:LineElement parent="/477" itemState="1468900550"/>
+  <tpl:ModelElement parent="/267" itemState="-1461872439"/>
+  <tpl:ActionElement parent="/259" itemState="553134293"/>
+  <tpl:ModelDiagram parent="/167" itemState="835645385" script="cBMk5XsqzpiJvhXONpkxOvqMOWtKlZTdeCwDrqu3cXRlZPOtdychODc9i3aKIZG"/>
+  <tpl:Constant parent="/436" itemState="251935098" type="ftujVqCkRIBMaLiY6E0QPobv3q8NxLCExd93qAzXi2lYnaZEQydAf5kaeL"/>
+  <tpl:LineElement parent="/581" itemState="1422119739"/>
+  <tpl:BlockElement/>
+  <tpl:ModelDiagram parent="/875" itemState="988804670" script="jgMpGpfiW6re3lAhJAKD58Gm9UrX7kG0CbeBJSr9owyNdHRSTdRzxgim2snh1d0qeK"/>
+  <tpl:WithElement parent="/314" itemState="409436414"/>
+  <tpl:WithElement parent="/702" itemState="1651442956"/>
+  <tpl:Parameter parent="/246" itemState="-2068476714"/>
+  <tpl:ModelDiagram parent="/701" itemState="-1770222280" script="8ZF5FDVQ0NvVLrbfICBtbjGLfkkQO7eJfMCkKmsTVantJeHJQjawLaY5bJtwNhpe5"/>
+  <tpl:BlockElement/>
+  <tpl:WithElement parent="/842" itemState="2026903934"/>
+  <tpl:ExpandTransElement parent="/651" itemState="2035709682" source="/411" expand="/813" trans="/160"/>
+  <tpl:ModelDiagram parent="/242" itemState="-1618188411" script="9ZbhULIu5kWEeDlTqWwnuGCCPN2ujDHtvHhPBsegnuTRByOVMTfPXBjvvZ4HFz88W"/>
+  <tpl:WithElement parent="/813" itemState="-498821774"/>
+  <tpl:StateElement parent="/145" itemState="-930622366" attribute="initial"/>
+  <tpl:Constant parent="/320" itemState="952641087" type="17JDaMc1hKj6I7Eqc46vHQnkkKPcT6DFotbMFXDSMYxdZoDmWIFCHCzpQCXsWD"/>
+  <tpl:ItemElement parent="/695" itemState="129276107"/>
+  <tpl:IncludedElement parent="/59" itemState="171609714" includePath="sYSCHzaLgYFTznpegI0KZrYLRkcBqCBITNA5lCUEkjpkLFIw5ds3syB8edEjGxy"/>
+  <tpl:ModelDiagram parent="/560" itemState="-232197482" script="YSK7MthXgKx3WNSc408hFe8UiQInaahZ95JaoPwcOz8yGhrmWSnaYRHhE3FbStb3NacAO"/>
+  <tpl:ShapeElement parent="/529" itemState="2126933738" x2="197851448" y2="1842987409"/>
+  <tpl:StateElement parent="/19" itemState="716923424"/>
+  <tpl:StateAction parent="/595" itemState="1262714582" stateActionType="exit"/>
+  <tpl:ActionElement parent="/185" itemState="507969392"/>
+  <tpl:ShapeElement parent="/218" itemState="1188060262" x2="-53070505" y2="1239391063"/>
+  <tpl:StateAction parent="/559" itemState="-1250933996" stateActionType="exit"/>
+  <tpl:ConnectorElement parent="/459" itemState="1257432154" conType="seqexer" exercise="/476"/>
+  <tpl:LinkedElement parent="/841" itemState="-450377682" x2="1541423906" y2="1131781691"/>
+  <tpl:LineElement parent="/703" itemState="70956109"/>
+  <tpl:LineElement parent="/451" itemState="618212337"/>
+  <tpl:ShapeElement parent="/808" itemState="-2120678448" x2="-2068346433" y2="1121783791"/>
+  <tpl:IncludedElement parent="/463" itemState="1043788046" includePath="z3W6JPFzkjmvxsVEP1PTtEcCri4ENao8dhnidKr2Swi5y0erUaUvxxIIHw"/>
+  <tpl:Symbol parent="/192" itemState="-151431573" type="8KBmKSLuTiRzl1oRaRzTvwdUN1DTZJ66frV9anXKklW3SgU8hINASItB6Fbl"/>
+  <tpl:EnumItemElement parent="/413" itemState="-743403590" value="1327590675"/>
+  <tpl:WithElement parent="/301" itemState="-1172464182"/>
+  <tpl:ReferElement parent="/481" itemState="-1853438349" x2="1046010404" y2="1341313477" attribute="external" path="tg3HTgqne9nyHBYVMvArSBUTsepx8OgCDdOb3hLua3vjzWZO4yogq2xAZo48nE9"/>
+  <tpl:ExpandTransElement parent="/117" itemState="545642527" source="/43" expand="/369" trans="/689"/>
+  <tpl:WorkerElement parent="/136" itemState="-1660822015" initialTask="/486"/>
+  <tpl:Parameter parent="/638" itemState="-208562332"/>
+  <tpl:StateElement parent="/160" itemState="-500473575" attribute="target"/>
+  <tpl:TaskElement parent="/874" itemState="1421042503" initialState="/300"/>
+  <tpl:StateElement parent="/876" itemState="-217233217"/>
+  <tpl:Function parent="/727" itemState="-590215786" type="31z8Tfe7SIj70RqSGVSCsh7DAMaaiclO7oXq4yrOLGAAEz38aXPKw337Lo"/>
+  <tpl:TaskElement parent="/507" itemState="-1684262005" initialState="/379"/>
+  <tpl:ShapeElement parent="/634" itemState="787392978" x2="-1514644785" y2="1512470259"/>
+  <tpl:SubDiagram parent="/350" itemState="-978634000"/>
+  <tpl:LineElement parent="/404" itemState="-1247361279"/>
+  <tpl:ExpandTransElement parent="/676" itemState="1294920646" source="/113" expand="/110" trans="/577"/>
+  <tpl:LineElement parent="/72" itemState="359402955"/>
+  <tpl:Constant parent="/606" itemState="986174035" type="WZA0RFcwvduh380hziQ68bRdoxWErm17pUWzSoo4576OYFiQfqy7vtHrZBAIGVkBBsX"/>
+  <tpl:Function parent="/623" itemState="-1026341013" type="nTjNbWxZafQblRWXnLiZUYRAqZKxDl9Ur4hPHeBxPJAdfGuzsYLpstDyhv8PsMYJZc"/>
+  <tpl:Symbol parent="/74" itemState="-902474893" direction="out" type="agJSZhKMeKhPZIGXzoEcK8gD4lCO8mm9Wxy1qpRuTyvqo0Nf0jbrjlSdNyYYBu"/>
+  <tpl:LineElement parent="/875" itemState="-4884578"/>
+  <tpl:ReferElement parent="/395" itemState="-1311708577" x2="540229613" y2="-2052605544" path="lRzsApFbyQe1wsRl1s6szv38fuG2hlvD84nyVDoxbz7Q8D7eze6anAkFmD"/>
+  <tpl:SubDiagram parent="/910" itemState="435544740"/>
+  <tpl:Function parent="/307" itemState="-2058793035" type="h0IlsuRZIQwKBu1M1c1FZ1hLpyTHOLtKUe2m24uJwR1TnYWIIr02BCSQV3Vv"/>
+  <tpl:ShapeElement parent="/790" itemState="-52578282" x2="-934679980" y2="292544700"/>
+  <tpl:TaskElement parent="/141" itemState="-841179203" initialState="/658"/>
+  <tpl:Symbol parent="/505" itemState="-1534616193" type="l8hOzMqn5MvIDAZCYZclT77Hn6UBmrghh0X8YHoFM4rvZ3LoVeMgmlwi52Bo"/>
+  <tpl:Parameter parent="/687" itemState="-1507872558"/>
+  <tpl:ModelDiagram parent="/440" itemState="211689163" script="SKopf8gWUxNTuxiQOeqx0TwJJGgWIDRWKqMR9k93uuy1MBUH9EDw0KursL"/>
+  <tpl:ItemElement parent="/486" itemState="1537538304"/>
+  <tpl:ReferElement parent="/53" itemState="1094429976" x2="-1224716139" y2="-1124379491" path="3suZBXdj4HvtA6u8ry3E2DyhHoqRf8LSkE7WA5kZmNK1u6A6jmutQrhHKKpPnkanbw"/>
+  <tpl:Symbol parent="/857" itemState="-1563524107" type="igWw8l3PSIgaPPIaC7XSBNrwX4CdDPTzDnG2NS6zgiGCqwFlqrhrPWgvHJK5YzlLX"/>
+  <tpl:Parameter parent="/787" itemState="1033159089"/>
+  <tpl:Symbol parent="/395" itemState="834582684" direction="out" type="Lgys5S3D4dZCrNiIT8acrCSARtqFYmx0Uyp1TAD2zTDAWLT6b3l98gGzmKT7t1Le"/>
+  <tpl:ExpandTransElement parent="/903" itemState="1149608974" source="/424" expand="/29" trans="/685"/>
+  <tpl:StateAction parent="/796" itemState="-1218955496" stateActionType="stay"/>
+  <tpl:Parameter parent="/454" itemState="-424282548"/>
+  <tpl:ShapeElement parent="/868" itemState="1624688480" x2="-1722068522" y2="697748235"/>
+  <tpl:SubDiagram parent="/503" itemState="-16489322"/>
+  <tpl:WithElement parent="/764" itemState="857218481"/>
+  <tpl:ItemElement parent="/809" itemState="-1995298310"/>
+  <tpl:EnumElement parent="/297" itemState="528055702"/>
+  <tpl:BlockElement/>
+  <tpl:ConnectorElement parent="/31" itemState="2089202577" conType="seqexer" exercise="/882"/>
+  <tpl:ModelElement parent="/78" itemState="324164369"/>
+  <tpl:LinkedElement parent="/729" itemState="1641764710" x2="327958483" y2="-266031044"/>
+  <tpl:TaskElement parent="/724" itemState="-1896718977" initialState="/594"/>
+  <tpl:ReferElement parent="/315" itemState="1483244977" x2="693859983" y2="1335017675" path="QYkoLYhpKSf3sWdNcVxmXYhZsOjeRxn88xbz1DUDkfs2HG00zGwT1Myuxh"/>
+  <tpl:Function parent="/145" itemState="639384129" type="H7Baj3Wch2rhKqOHPb5jTKChIn6ON00Ac8O0XGEIHrmOQ4JL779VgTMsuKdBRr1y"/>
+  <tpl:ConnectionElement parent="/108" itemState="1530349923"/>
+  <tpl:ActionElement parent="/147" itemState="1505523586"/>
+  <tpl:Constant parent="/748" itemState="-1609098617" type="ao77BML6W09v3O6bMDPKxsN9uz08CfDql2xzqCyZRctGqH9JnIL0qRtlzr"/>
+  <tpl:EnumElement parent="/910" itemState="1730440244"/>
+  <tpl:Parameter parent="/488" itemState="1745683730"/>
+  <tpl:ReferElement parent="/551" itemState="-1362499419" x2="-832271702" y2="-1595570724" attribute="external" path="niY1RECGOt3FNwhkWeCv4WgKMuGQUF5F56Ph79pQP2eYHKPlbvxOA388ja2"/>
+  <tpl:IncludedElement parent="/503" itemState="1883507567" includePath="DArAJhti7uNerUQ5hkxerdswvQeDxxC3IeKWYk8Ieu99ueiEbJC7aSlHN5N9DKR54"/>
+  <tpl:ShapeElement parent="/818" itemState="-1417364899" x2="-1580410448" y2="-2125102292"/>
+  <tpl:TaskElement parent="/62" itemState="867391995" initialState="/751"/>
+  <tpl:LinkedElement parent="/899" itemState="-1496654920" x2="588819155" y2="251979391"/>
+  <tpl:TaskElement parent="/669" itemState="-587301742" initialState="/838"/>
+  <tpl:ModelElement parent="/45" itemState="-605013850"/>
+  <tpl:Parameter parent="/782" itemState="-1110816006"/>
+  <tpl:WithElement parent="/390" itemState="-1117499845"/>
+  <tpl:ModelDiagram parent="/722" itemState="996777955" script="e5jBNg0lsTa1yr990q2mXWci1yJvFhuKVd48tt23RORE9GRJw8MVPMAJhkkVuN4"/>
+  <tpl:Constant parent="/645" itemState="1415057814" type="mGk16EmIvbrCYXpYKQU8j2ZsStD0W7yejqBghGhWK0mxeXnU2Ex9Grn9XT2TgUrPIx"/>
+  <tpl:ItemElement parent="/750" itemState="256691767"/>
+  <tpl:ShapeElement parent="/768" itemState="-179938853" x2="-128937316" y2="-1400199660"/>
+  <tpl:ConnectorElement parent="/697" itemState="-1711562728" joinType="orjoin" conType="seqexer" exercise="/175"/>
+  <tpl:EnumElement parent="/791" itemState="-1815991761"/>
+  <tpl:LinkedElement parent="/227" itemState="-1964154717" x2="-1214685945" y2="-396415355"/>
+  <tpl:StateElement parent="/218" itemState="1106752846"/>
+  <tpl:ItemElement parent="/521" itemState="-633846027"/>
+  <tpl:WorkerElement parent="/237" itemState="-172834720" initialTask="/690"/>
+  <tpl:ConnectorElement parent="/117" itemState="28842687" conType="seqexer" exercise="/151"/>
+  <tpl:EnumElement parent="/591" itemState="747359454"/>
+  <tpl:Function parent="/493" itemState="1084987264" type="abbnSAJgm17mtrlPoye5nOyMluy9TTcRXlEls3z40tCd1stmj2YyQh3zOm9"/>
+  <tpl:TaskElement parent="/210" itemState="25134682" initialState="/719"/>
+  <tpl:ReferElement parent="/631" itemState="-267730351" x2="232912779" y2="-758630426" attribute="external" path="QHkbkWVzLGwhR462Yc14pvU4dgz6qLoAdJDCTF4kabBLZUc1a70iJHOWxUVwk7"/>
+  <tpl:ExpandTransElement parent="/834" itemState="-1604217901" source="/160" expand="/61" trans="/369"/>
+  <tpl:ItemElement parent="/452" itemState="-1917832848"/>
+  <tpl:ConnectorElement parent="/586" itemState="-1722108850" joinType="orjoin" conType="seqexer" exercise="/151"/>
+  <tpl:LineElement parent="/300" itemState="-1862286225"/>
+  <tpl:LinkedElement parent="/90" itemState="-1791053001" x2="-1339857650" y2="1696321025"/>
+  <tpl:StateAction parent="/293" itemState="596455301" stateActionType="exit"/>
+  <tpl:ExpandTransElement parent="/723" itemState="791930675" source="/771" expand="/633" trans="/26"/>
+  <tpl:ItemElement parent="/653" itemState="-1102238140"/>
+  <tpl:ActionElement parent="/462" itemState="-702128826"/>
+  <tpl:BlockElement/>
+  <tpl:ActionElement parent="/28" itemState="2106555460"/>
+  <tpl:StateAction parent="/533" itemState="1082953256" stateActionType="stay"/>
+  <tpl:WithElement parent="/694" itemState="-1939921568"/>
+  <tpl:ItemElement parent="/219" itemState="-1844362508"/>
+  <tpl:WithElement parent="/59" itemState="-1102111626"/>
+  <tpl:ModelElement parent="/424" itemState="1444148919"/>
+  <tpl:Function parent="/357" itemState="-505995809" type="9Cu3dS2tyjzl5g9RhCH0WeDAg1VYzqh7dQIAMwjx4TFS6IbAOqq5Vi7hKCnKtYokY8FLUR"/>
+  <tpl:EnumElement parent="/2" itemState="-1121526797"/>
+  <tpl:ExpandTransElement parent="/389" itemState="366375609" source="/583" expand="/326" trans="/411"/>
+  <tpl:Symbol parent="/759" itemState="1855212625" type="R8eAAdhVGn0XMvnV8eNicRhDf8UHbDlRCkv9PcKQjlni9qySFkUMO4sbTMUygL6po"/>
+  <tpl:ShapeElement parent="/574" itemState="-1867324976" x2="1991395305" y2="1595008803"/>
+  <tpl:Parameter parent="/601" itemState="556647742"/>
+  <tpl:WithElement parent="/808" itemState="-1113084410"/>
+  <tpl:ConnectorElement parent="/455" itemState="-762275439" conType="seqexer" exercise="/175"/>
+  <tpl:ExpandTransElement parent="/382" itemState="-1627507737" source="/356" expand="/669" trans="/58"/>
+  <tpl:Constant parent="/325" itemState="-1446415799" type="IXHCRJBQgFnh7TBUwMcAcng6BoZ1Q0oAQwZTt2PNyhDv16Q9eZFXTIlE7rLurIcZ"/>
+  <tpl:ConnectionElement parent="/48" itemState="265765096"/>
+  <tpl:StateElement parent="/324" itemState="668578188"/>
+  <tpl:WorkerElement parent="/343" itemState="-1478481467" initialTask="/36"/>
+  <tpl:ConnectorElement parent="/854" itemState="339953166" conType="seqexer" exercise="/151"/>
+  <tpl:ConnectorElement parent="/53" itemState="-1238784616" conType="seqexer" exercise="/713"/>
+  <tpl:StateAction parent="/31" itemState="-919776473" stateActionType="exit"/>
+  <tpl:StateElement parent="/62" itemState="1667258936" attribute="target"/>
+  <tpl:ReferElement parent="/624" itemState="1111263794" x2="-1039364721" y2="641070054" attribute="external" path="BMOnCA71CvjP1vYNaAkYUp8JifQxGNpQXmdR29jWCqD0fZntF5HIHnmQa1r"/>
+  <tpl:ShapeElement parent="/350" itemState="540301592" x2="1290234023" y2="-1794716147"/>
+  <tpl:LinkedElement parent="/592" itemState="-1782502166" x2="1231872586" y2="1385468002"/>
+  <tpl:StructBlockElement parent="/773" itemState="-1808424704" structType="run"/>
+  <tpl:TaskElement parent="/889" itemState="-39602745" initialState="/658"/>
+  <tpl:ExpandTransElement parent="/47" itemState="-610164437" source="/725" expand="/404" trans="/826"/>
+  <tpl:ExpandTransElement parent="/564" itemState="813044108" source="/61" expand="/321" trans="/908"/>
+  <tpl:BlockElement/>
+  <tpl:ActionElement parent="/298" itemState="-500710800"/>
+  <tpl:Function parent="/790" itemState="-91156079" type="AAlX2s5lKF17iGwhIZaTjcivo9qooY3LQ2KM5CZGAodPEr3RGx6WksXgxO9oUKB6rH9"/>
+  <tpl:Constant parent="/779" itemState="-1942051488" type="aPRRaCOlonvbgohUUu6NIUlZ4UvQ9AHvpXtupyyzcvLG3Z0cUPojXQETwQsYr"/>
+  <tpl:TaskElement parent="/196" itemState="-618267446" initialState="/878"/>
+  <tpl:ShapeElement parent="/462" itemState="-402640517" x2="62314003" y2="1557973376"/>
+  <tpl:WithElement parent="/62" itemState="-981128823"/>
+  <tpl:Symbol parent="/662" itemState="450366238" type="GcFewot0RroR1CBI5qmYWoXOijaSlmm0z0jMzqzQmerRoeWVwnCE3pMxE6vY8"/>
+  <tpl:LineElement parent="/757" itemState="-1345684724"/>
+  <tpl:WithElement parent="/836" itemState="1541764345"/>
+  <tpl:LineElement parent="/585" itemState="-1675135344"/>
+  <tpl:ModelDiagram parent="/436" itemState="-1601209107" script="JqFfSQ9tO0HPUuOs6yZLsiyzAIHz64Q1VHDd8n8eCAMYKpVberr6bKv4NEEkpra"/>
+  <tpl:LineElement parent="/116" itemState="-1173172818"/>
+  <tpl:Symbol parent="/489" itemState="-245448474" direction="out" type="cPcmjjt9cuDuAuvmx8v2USl9aHggb2HCD2F9zblf511yQRTkrp2PyF2DkQfc"/>
+  <tpl:ModelDiagram parent="/246" itemState="1262759237" script="VwJT3Prjx3baNqp3iBdMa4rvpV5JOp3gdguLLSISRBHc9bIwJwKHdm71ZSGFQ"/>
+  <tpl:ConnectionElement parent="/3" itemState="-2074592013"/>
+  <tpl:Parameter parent="/557" itemState="1606131330"/>
+  <tpl:WorkerElement parent="/441" itemState="-1344145281" initialTask="/655"/>
+  <tpl:Function parent="/550" itemState="408501668" type="AJEnlbOvuW8h3Yyap00ebcpSidEBeVUmQ3saO1KzfFpu4BIJIcUjgbAEoSClBx037Kv"/>
+  <tpl:ModelElement parent="/336" itemState="-1752066444"/>
+  <tpl:TaskElement parent="/496" itemState="-929271814" initialState="/574"/>
+  <tpl:BlockElement/>
+  <tpl:ReferElement parent="/26" itemState="378481677" x2="1888231515" y2="621359346" attribute="external" path="18n3IaL5gbqDLLU1iiCXE4Y6HCkmLM6tIlGrxVpFk5Bu4sdfH9qN1k9BQhfG7aACmooB7B"/>
+  <tpl:SubDiagram parent="/330" itemState="-1115672603"/>
+  <tpl:WorkerElement parent="/66" itemState="488113407" initialTask="/632"/>
+  <tpl:SubDiagram parent="/511" itemState="1709250745"/>
+  <tpl:SubDiagram parent="/384" itemState="698359690"/>
+</xmi:XMI>

@@ -1,0 +1,1596 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mprologTermReference="mprologTermReference">
+  <mprologTermReference:Operator symbol="p9C0sxY3bV2W0YAePYeX3fhJNDMT8l0xExTpDgQsJCbfhdWq4yQTumQLNsjd"/>
+  <mprologTermReference:QuotedAtom text="RfnRrPVp4alpmKqbLZipGsNygButXY1EyOYk92Yo0zqVcQuUCA1RvxJFah2">
+    <nextTerm xsi:type="mprologTermReference:Functor" text="XQBomk3YyNoo1F2gUEX2NbNLxpt2Bi3UZFGU6UOXCLJGhSVn32PPCQGvS07n3jCdD">
+      <nextTerm xsi:type="mprologTermReference:Variable" name="1b0JI3wPfwjGMCaZLLfNRkaoh0I1ILfcDtxkQNiCh1kOnAH6UYLW0VKqdGxPE0J0EBs6yF">
+        <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@ownedHeadTerms/@ownedTailTerms">
+          <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="UMgXhNz4ZemBPAYTW2XTLpfljxuL2lkIizFNzQ5dsEFOc3H0Zfi5egtM4O08IyttkL2lYI">
+            <nextTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:Functor" text="ZSXYxFcqJSgeOoRoJ2dBuh3akBCVhyPgyFWjueECypUVSop3x2nUw8bcNu6GvNbIK9q">
+                <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:List"/>
+                  <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="1vJ63xVFpL1kbhlY2MBuNqvrVKVSFip1lfA3lkde1yKVM7jiLx3G4xlqGr19B72"/>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm">
+                  <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="EiaBNJgjJsE47BTkkutfuGVa7TuAoBQhPeq0ZkzexHsOU1LUZFOvpkudIrxqsC2qsS"/>
+                </ownedTerm>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@ownedTerm/@ownedTailTerms/@ownedHeadTerms">
+                <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:List"/>
+                  <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@ownedTerm"/>
+                </nextTerm>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                <nextTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                  <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                    <ownedTerm xsi:type="mprologTermReference:List"/>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                    <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                      <leftTerm xsi:type="mprologTermReference:List"/>
+                      <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                      <ownedOperator symbol="96wHE97rr1iEYlMfJIConGpky7A3l8XPpgn8AL091iS0I9h6jwyV1rVOYPqYgo3G"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                      <leftTerm xsi:type="mprologTermReference:List"/>
+                      <rightTerm xsi:type="mprologTermReference:Functor" text="iKd5ovs7dZFFd0aLyNQe7D67ZfCGhkGxy3gtGjO65jZshI3E2JkyYbXJJBlJQ4X0g"/>
+                      <ownedOperator symbol="n7zW6CrfRklthH2JuLuoNGE3bTN4XYQ6bwubL93B1WXHMZQZCNwA97WL9zq"/>
+                    </rightTerm>
+                    <ownedOperator symbol="JMzCWQwLLwhlUIqBLfYzIbibEc2GrZjcLF4vnVcmPpW7EXyJZemw6YzVcuHkZeoBMTxkcg"/>
+                  </ownedTailTerms>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:List"/>
+                  <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                    <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="y262ZXLByA68Q9makW61D90IIFILxn2q7CRehKBXd5KtfDG4uYziWPDwGqR7nJL"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:Functor" text="AVM1GVgyMkwD0fr7HiVAXkwexBPKvTAPNY4V6EH8SBvC0efvlpIOs9r8NO"/>
+                    <ownedOperator symbol="C3bVs4OIrwEwFrOsoLnpWaMliyyjn3u3fDOgm360OvTivFHIFpJsjob1Ler7aiaxluYXm"/>
+                  </ownedTerm>
+                </ownedTerm>
+              </rightTerm>
+              <ownedOperator symbol="JVHVtrUDVENh8iCqwZcWzJGDl19231cxpyVJClLyIn6Mnl48aAltQxS48QR"/>
+            </nextTerm>
+          </nextTerm>
+          <ownedTerm xsi:type="mprologTermReference:Variable" name="mboxEp8BZrgBFMCSuAPBg7213YfyrHQcCzI2udXl1hHSSNY6VrIeWSFoBu9pBqA51XY8vv">
+            <nextTerm xsi:type="mprologTermReference:Variable" name="d4TEVesNuvoD859FkaXVCuxHer8jVnEuuu868K5Twqji9N3sCFGwkbE8Qre">
+              <nextTerm xsi:type="mprologTermReference:Functor" text="QuRbSGHDiMH8gOBz2GKFpHktyQScIgP74GCCWrKTL9xqLTjAbQCEBidePsQ7">
+                <nextTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="gtL470AJTY7EQ99M98GS9vqSzX2xaiagJZ8n56YTfU36SMkbmzyAmrqOEotuJdPyfv"/>
+                  <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="qQyP7lIlEE2RfumCYdpgk1YlMVy09873WuKUOqhRjfpVmbZciu9MA2Pis7tr"/>
+                  <ownedTailTerms xsi:type="mprologTermReference:List"/>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@nextTerm/@rightTerm"/>
+                  <ownedHeadTerms xsi:type="mprologTermReference:List"/>
+                  <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="C3nnmHzAZySbKIMyfSJlDssNNwWc4gFV274UVOcdujzCGYjCl52TUpdOctWIW4"/>
+                </ownedTerm>
+              </nextTerm>
+            </nextTerm>
+          </ownedTerm>
+        </nextTerm>
+      </nextTerm>
+      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm">
+        <nextTerm xsi:type="mprologTermReference:Parenthesis">
+          <nextTerm xsi:type="mprologTermReference:Variable" name="rscQoa823OBztdmUD2hfEnJFBvI8v5QATXZLhIu1wAZRGjmMvIhf3b54E0nhroNgCcoaT">
+            <nextTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:List">
+                <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="BBneugkoAmePMWbUJjHCRM22AwW9U5eZ4EDE6MB7Lp5bmVJwkkAJEilXCM87"/>
+                  <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                </nextTerm>
+                <ownedHeadTerms xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:List"/>
+                  <ownedHeadTerms xsi:type="mprologTermReference:Functor" text="Twtjqk7GZAQCVSRHA9yZw4zThANM4Zq6BWecUwrBKT7JjUrLDR9gALcEmWruAzPBtDm3c"/>
+                  <ownedTailTerms xsi:type="mprologTermReference:List"/>
+                </ownedHeadTerms>
+                <ownedTailTerms xsi:type="mprologTermReference:Variable" name="Qsp9f0OIt5gRzxqPmnKw5zyjhqVeqXXK52haX0KNNR4FcFQkirSN1Hh3NhiQGPox2IuF">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="Vj5GfA9eT7stZDwdjs20ldqvSVVHAyGc2G9XHYKSekEQ5j2vSHEU5ihUsnR"/>
+                </ownedTailTerms>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="Oep6FSQBS08mqjmqz800tmEclBFrKLpq8TKCOdG4RuxbdJHH9cHFpuItDeqJaOb38mvw">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="4yDVMSUs2am1Xlgbzal5NC4XkQoLhh3dEbI5UsIa16HQKb5AqeLy8vKXcwi">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm"/>
+                </nextTerm>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:List">
+                <nextTerm xsi:type="mprologTermReference:Functor" text="s5Z0T7AyjSoGsV2WdWlm4ocUKKkCWiPFWXIW7OwBskZ7ztC3JdZgE9AXGR">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                      <leftTerm xsi:type="mprologTermReference:Functor" text="ncdFZlIeH0FUK2X3tvS8TTQ4UEYrbHREdI6TadS54cEUEzfsh72QspT16h"/>
+                      <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@rightTerm/@ownedTerm/@nextTerm"/>
+                      <ownedOperator symbol="ZLzCDYRBneRlRVt1ASJlI4DUyjGREU59xplyq59iGBbu6CYsEVVveH52VGV4rNurcLA5b"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:List"/>
+                </nextTerm>
+                <ownedHeadTerms xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                  <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                    <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                      <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:List"/>
+                        </ownedTerm>
+                      </ownedTerm>
+                    </ownedTerm>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:Parenthesis">
+                    <ownedTerm xsi:type="mprologTermReference:List"/>
+                  </ownedTailTerms>
+                </ownedHeadTerms>
+                <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="3V5pDWy8qKLbrvBhNEfFAmNOeRizy1HDDTuMEQVwAd8ghZNovlGlswwsnG"/>
+                  <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                  <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                    <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@leftTerm/@nextTerm/@ownedTerm"/>
+                    <rightTerm xsi:type="mprologTermReference:Functor" text="TWnTWokblPtPewPVmG9ec7d8NXxZZYDOqnNEmvO0aK4GGx8p0cFKf51TMh0B30a"/>
+                    <ownedOperator symbol="5HcP4aXg4oU0jr7QsuPNpYdtkqIyfrYlBWaJZBdkbKq5s467Xm5MjKi4fy17fKTBMv"/>
+                  </rightTerm>
+                  <ownedOperator symbol="53bfuiW3f5FP9f6vgza1Qy38zBhRbP3DmhdLknvM2MZnjZvNhPnBHzDFeM3F"/>
+                </ownedTailTerms>
+              </rightTerm>
+              <ownedOperator symbol="sdAW5zavjbwo5z3a7ntqeMRhiFnOtqemYscTbKx7ZAfwDGnVg6JksAfBewZ9"/>
+            </nextTerm>
+          </nextTerm>
+          <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@leftTerm/@ownedHeadTerms/@nextTerm/@ownedTailTerms">
+            <nextTerm xsi:type="mprologTermReference:Functor" text="BhPsAQoLIWEz4mDoFDLUHGbRqEGXKEy5Olr2fazBRayXJbIRyVdGOodwY7vvCcBgG2d">
+              <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="kogwmzdDdq7EENVwvaHy2233PuEz8juTiZAQcoyFXX2UpzLEThFOh1BfXJ6n">
+                <nextTerm xsi:type="mprologTermReference:Functor" text="j8qQU1LSddDvfpkGyZS43BcKHKlpifjcUV4r1KHNNA6Uwsp1vDTiy309EzWZd8Wx2MQza">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@rightTerm/@ownedHeadTerms/@nextTerm/@nextTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:Variable" name="bQVmB3fI8KQ6w3hFzhSBqC4wgKRVTSfQJnrXaNKCLNu2nw2nksqgdre6Ls"/>
+                          <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@ownedTerm"/>
+                          <ownedOperator symbol="cktN9K0eHg4Hdwlj3TM5HhCqwRzAPBODGDj5LoWT8vtBFr4zCtY2wV3xgA0wiLnZu0w"/>
+                        </rightTerm>
+                        <ownedOperator symbol="7BdeGCSOLIZfsgVPjnjmTFFpn6vAGZREBqpZ8Pt4fVRU7cAm7m2v36mNUPIefPR2iHqh"/>
+                      </ownedTerm>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@nextTerm"/>
+                </nextTerm>
+              </nextTerm>
+              <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="jAW0LvsypVWEdUZzo8qvZc833E0PMHvcZx2Eh5HYQngabE8o8CzAjOpoSMJOUSM">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="D06XmQkwdnSX9r7gYbLVx2VW4vMbpuxeMkD1mSn99eAwPQXfY0Wao3BkmLucjwnoiCPUO">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="mvpcoHDPeH7qk7es2UUwDGrtvQWfhGKwfkTsCWWBgw4pTQCbZx03vLZQdbyuMZE"/>
+                </nextTerm>
+              </ownedTerm>
+            </nextTerm>
+            <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="3rzrkh9BiknQRMzjDnYh3r5RJ4gCdUxrQmzQdkG7Sjfkuc0EqOHbzoMcHPStTn4OAdeaq">
+                <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="fPw8lqtfuc2MMZOGMEosbw6y7bwWDCcpVH99fHLa0cDo7AtNU3CoeIv7tFKrzZ">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedHeadTerms/@nextTerm"/>
+                </nextTerm>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@leftTerm/@ownedHeadTerms"/>
+                  <leftTerm xsi:type="mprologTermReference:Functor" text="EwbhgplAbV3Z1XiwsciidmlsGawbsiVdiKTmlS0yNz9gv6Z9LIzXTBS8GF"/>
+                  <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                  <ownedOperator symbol="Vhhwt1BSi3ktdGV4WApwjVK8irfEYchKp0LqeqvM8sfbvQvAcq1FiuvNOCKg2d0V99CqA"/>
+                </nextTerm>
+                <leftTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="nUmlifBOcEFlcwLCieYuITeT4e07eVKcfIF2V3vAm0NrKqFKihlIX2hywNPzJRdMY6y"/>
+                  <ownedHeadTerms xsi:type="mprologTermReference:InfixExpression">
+                    <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="JXh4cvtKtU3lR7aOS4Co6Vq9lLBhcQdo9sYQtvYUtlicslfXiGbZM6xNJc"/>
+                    <rightTerm xsi:type="mprologTermReference:List"/>
+                    <ownedOperator symbol="oEAFlaLQuoTOBbvGqLBbLjNk5PupIvJAoMGIf33WNQ7ChmOAkh7I3nDZizL"/>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:List"/>
+                </leftTerm>
+                <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@rightTerm/@ownedTerm/@nextTerm/@nextTerm/@ownedTerm">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@leftTerm/@ownedHeadTerms"/>
+                  <ownedTerm xsi:type="mprologTermReference:Functor" text="9yXMIpoLUNdd9oGNJVH5pwKITRVnghKYx5RiURPHAEldxRSHx30hZU1nV3teMn"/>
+                </rightTerm>
+                <ownedOperator symbol="fiz8SZr2LknAm1epkcfVVmj9JUmMxGuxugKkK7CAXJXfJc0bp6xFVYkAQ6E"/>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                <nextTerm xsi:type="mprologTermReference:Functor" text="2Ihc5GsO4Nxm5SjvXn9zPXl0mhOBQFay8oPL0onDp6UCqRYejr1keWGLg0Hiun3F2Wvi">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@nextTerm/@ownedTerm"/>
+                  <ownedTerm xsi:type="mprologTermReference:Variable" name="9OBMvGOcUvm87SZTopXDGepit6jlsnPaaIpw6oFfj898AKrNDmkr5bKJQC"/>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:Functor" text="w7a8gq4vdqMv3l4UgNfm50niyRES4LehutSHxizTvrEiprftFLsF9FDzOcRVpj42o13N">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="cOfmHwwhFhpNGRJsPueOhMToSbjDVZ88ns3bT9aNmolCnok2DMuCkGwZc8UrwSJzlp"/>
+                  <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="ci207kgIuc75U5hg25RG3aPVVzcVB4hBb7Lj6IMRShixChM5P9ctOKeS989kckYqlWGURU"/>
+                </ownedTerm>
+              </rightTerm>
+              <ownedOperator symbol="H3ec5WM0TAch10Ef4GaeimMLqhwCREfM4eALhyG1gBWAAPlaeV0xev8wOy6qxAky"/>
+            </ownedTerm>
+          </ownedTerm>
+        </nextTerm>
+      </ownedTerm>
+    </nextTerm>
+  </mprologTermReference:QuotedAtom>
+  <mprologTermReference:Head>
+    <ownedFunctor text="CWXmPTWt2Xrp4ZNS4JZnbGQFsc6ru5MpsddoYZKL9Hp65cSM5lwUpuyDId3s3">
+      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@rightTerm">
+        <nextTerm xsi:type="mprologTermReference:Variable" name="O9ycycijJJQ0vaT9sseThyMeKARemwXCypWJiguoc2Kiz0K2nat7v5908uUiY7pJO9Wa1b">
+          <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@nextTerm/@ownedTailTerms">
+            <nextTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedHeadTerms">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="8HzxTwHj57SN11XLZ588HYPUApOM4rmDjJkx1r5Yj6Kbz8kToeTxrfelQmp">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@leftTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTailTerms"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTailTerms/@rightTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="vxfMdNguvUb1UKqM1z8PdC5mH1a1CHTDdbNP4Xnq3tWdjS4ZFyK8srPTQfHJIaml6fGlZZ"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@leftTerm/@ownedHeadTerms">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="YHB2rJOZj8ga3pSqteHUTe3VR0cdnA1eLZTtaAbPDVU4quA2xD0PCkBESaohWguE"/>
+                      <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:List"/>
+                      </ownedTerm>
+                    </ownedTerm>
+                  </ownedTerm>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@leftTerm/@ownedTailTerms/@leftTerm/@nextTerm/@leftTerm">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="LlkmsDVNVNhystduCEUZ1xGE9zBSvWXJqYuyLqs1XMzyRZODobril2RF8HcHoQEBznGk"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="1ccw82MFE2iUyrfoKXFNXSkIdfaRA15xRzAU0wP6aoOxboK3YiAAjm2XWL9Jvmi"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@leftTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTailTerms">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="ke0mljSjES0G6dL1f7SNLsn9l06WDJg3FMh9IukhTYDoNwzbFqFDQ34SvPMh4sDlKLT2"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="cmz2rmuFzm57xJRqlq8eDyf4Ra5gYFEL5X6uboRaOtGyk7KZUPCOOBmbVB"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="4I2exgZf64CnxXjb9cYJsi5Y2JY9s00kTKsA4dFqT0GOjOUnI95a8JLd2tIQps"/>
+                        <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm"/>
+                          </leftTerm>
+                          <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:Functor" text="SR8JYCd2wnC0SYuWeHMStFtknf6lhK5li5gcxa9QW23hO0N43D7RdGehrcy353"/>
+                          </rightTerm>
+                          <ownedOperator symbol="albABq7qSXkTguexCI3FZdSOUeKt4xf2aOewARC8MmzvG993o0AegZgrBEit"/>
+                        </rightTerm>
+                        <ownedOperator symbol="KIsmVdL2EGlVFSCDsV56opW8wMrTd2y5VuqMVunhA3vZnhgvRVdNcZnzmb4he59HX2T6"/>
+                      </nextTerm>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="s1GCkjH7Ex2RrrxvsHcBJiMiz1OLspdRSyL9PrcQmVWVln0CxFurWaXRYBj5p4"/>
+                      <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTailTerms/@rightTerm/@rightTerm"/>
+                    </ownedTerm>
+                  </leftTerm>
+                  <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@nextTerm"/>
+                      <leftTerm xsi:type="mprologTermReference:Functor" text="AeDoVf2X9lDIVbJHUVZjO4TPN6ymzVuULVzQByxfBUtggHJNV0R8wCVh5NjFxtDbW9"/>
+                      <rightTerm xsi:type="mprologTermReference:Functor" text="Plq0IJXbbxp98uwnd9LI5VeoHEBIJKhrzJgwPR4jMZfakpOR0DZbmHPJ3mfx"/>
+                      <ownedOperator symbol="pjxawkrxxBxPPXLP6WjH66h1Pahp9HuRGgccrLENV0QUKctkegs8ebrKXAw8JyayQ"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Functor" text="XDuLBY7tb4dkgwvNRc6JOCNnp8yHHY1sUCLjvF98hcwOBsZxzgxQaqxdZPKPgWhVlJm"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="3v0H2ry0ICdtBqWn2bHxxSCkG9igLL5ixZgVnrJtmns1BkFrvlyOeEfEalQhERSL"/>
+                    </ownedTerm>
+                  </rightTerm>
+                  <ownedOperator symbol="op8bVWhmadXJQh40nN2IRQHbXgd90tRYdnKxb3tsTdhreiho7zg1vvgsElZMnC"/>
+                </ownedTerm>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:List">
+                <nextTerm xsi:type="mprologTermReference:Functor" text="bPMmET65c7i83c95WsSqmrA6V1UZfiQPB22ZcPjnMPlEfLqTgPMpOb8vUi2cvU3NSJTZ">
+                  <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="YhHWHJ3UQrp3kDpqUkwraSEQpGBdZi8TTzrCmSSBdqx4H1PVtiaY107v5OtrPr8MmCSSCI">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="h2YuBaxGzuPHbpt03JDFuxFFX0FWxSJUKcODBHP8baofP6SWVczm5NTING">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:List"/>
+                          <rightTerm xsi:type="mprologTermReference:List"/>
+                          <ownedOperator symbol="oVgkaenHEXco6DtX36AVPfPDNWS3gfxznE3TdzEv7RaJe1Ar6hOEefvrEi90"/>
+                        </ownedTerm>
+                      </nextTerm>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="0vHyvdw41xlnOZ8lVAnZeD1lnEWWpH1XIlrUk8t2L789JtqyBbB5gQTaLM4VUzQz28">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="t1vtRReGorTixu4g5aP9QP9UVgirkpQFX63EO8UwRNSsFEDTmID6amnBRb9xqm">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@ownedTailTerms"/>
+                    </nextTerm>
+                  </ownedTerm>
+                </nextTerm>
+                <ownedHeadTerms xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="SQePsMEABTnt0nJpsRufAMM0Br4JVCg2GIIkSTeCLg5JIuZ972AGcFxCkIThxs7cZbFPvs">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="ZYfgJBkqyPVkNfApvQUmEOk5z2isr8qISihOUi5O8ZoxmD5GqQqipS1VGlcjmNu">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="dRNTNBnab9ntn1ovkCafPN3TYCICB9QH604RaTmxE211HRBOapIFz1vUc03pCzEit"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:Functor" text="PAnaDOfo81OZz1OsO3eIIY9n2Vjc2sQvXXSh80cSYfBHuTbR2jRPZYHFfkxB7DVx">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="46Xz8l7hFp5uZEzD8f3Wsxq8OKibyhGj0iD1eLjMdeo6aNG6PthdVA7AvX8KTMh"/>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="jZNKwjwUHsBBjosdxwqqJjObNAPoqU50CpCcmMqrZ6oiVQik9LHUk3T7fLdY9QhSS"/>
+                      <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@leftTerm/@ownedTerm/@ownedHeadTerms/@ownedHeadTerms"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Functor" text="qJOTkCZ4d7lb3L2iYwhZiAQ0mPItqFU927ZCSqSD7BoSeB8dvtKQZf6QW7nFPBMKOXhUy"/>
+                        <rightTerm xsi:type="mprologTermReference:List"/>
+                        <ownedOperator symbol="GfvfKj6mbUI0Udpe9M9YpVLDVoHZkGZHBptbgi4Kg0N05akEHoxiaLl7hFrfEq3"/>
+                      </ownedTerm>
+                    </rightTerm>
+                    <ownedOperator symbol="1f67WnEKOwY7O8JkT4guMMZlecwvVPMD3n9dsLAqKEb5wtz0cFy6yLmPQCsPKnR1FYk"/>
+                  </leftTerm>
+                  <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="KcvzlO0gRMvku2zL4OtDIxQWs5g54n19qJkptydH1JqQPUDnh78pApBUROIDG">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@nextTerm/@ownedTailTerms">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@leftTerm/@ownedHeadTerms/@nextTerm/@ownedTailTerms"/>
+                      <ownedTerm xsi:type="mprologTermReference:Functor" text="DCymlCTbchPuvORs6PRwSA5K1SBi9bJh9z0WwqzP5Ez7DHFw7qNNmH8TJ3LEI6bJjLW5"/>
+                    </nextTerm>
+                  </rightTerm>
+                  <ownedOperator symbol="i94Z7S0itrWNWqjTe5CDOHInlZKJYiR7tXnhQCKHzx3m7Wlov8NiXgtxy7hUFcliC"/>
+                </ownedHeadTerms>
+                <ownedTailTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@nextTerm/@nextTerm/@rightTerm">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@leftTerm/@ownedTailTerms/@leftTerm/@nextTerm/@leftTerm">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@nextTerm/@ownedTailTerms">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                              <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="ZdiIQA0ASbf4lMkxnn6Xp8r2aEaRiNeP7xwjcQrywZw01ROxmf4RrWHBf8"/>
+                            </ownedTerm>
+                          </leftTerm>
+                          <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="vK989ZfTQlnivUuSNnLJkmgBBFGbhD8PVq2S9QJ6y2twpUF32wE3hi1a5QT"/>
+                          <ownedOperator symbol="8xK5jrI647oTXt9qCnBm1ofLPz3iubPHkr9qSMgKweGIhBa8EIJkWU7fHg6o9pLxjWd"/>
+                        </leftTerm>
+                        <rightTerm xsi:type="mprologTermReference:Functor" text="mQidCQlXXfP9RsngqnoPSGfIXlOg0PDCsLBBtFq6Vhjvf3aHV3AQ9qFhaov5t"/>
+                        <ownedOperator symbol="27ug8hnda51PLAt7dW8szNtpI32YqMrtGubEwf7lEkzkthHtW0tRwWv6hRpaw2KbzW"/>
+                      </nextTerm>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="5Pg9qJVJiWAtZF4VPqlT7CqnlFTgF4wnGCJfM7BIU3dQzVDvqhREnII3OLqO2SXyYfBXj"/>
+                        <rightTerm xsi:type="mprologTermReference:Functor" text="oJcr8VAwS79CXb4HeNHTiOYEkPdGY2TtY1wkg9j6pFtnrFehdlWytYHAi0GPuFtVmn"/>
+                        <ownedOperator symbol="iGnlNiZdVEkc5K23tohgarntrNNiE9hXCOcRsMDJootwzh67HDCIv81NZ3"/>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:List"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="oZl35AYc5bMgacFqJQ2RgtrJisyPlXd1UbOTTVWYbSDyH3pwjXJGEfOeb7iGpGR6fQs"/>
+                      <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTerm/@ownedTerm/@rightTerm"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@nextTerm/@ownedTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@nextTerm/@ownedTailTerms"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:List"/>
+                      </nextTerm>
+                    </rightTerm>
+                    <ownedOperator symbol="1jdUuPbMorql2GiydP7GyR0VuSQRQJHkEdvWowIe7X7YSMpt25dNhQlghCK7hVm"/>
+                  </ownedTerm>
+                </ownedTailTerms>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="s19UIiWyW3Pq2zXoRcSA5pHDBBiiJrTE83qiWnRDO7w1sqfD4Asgj2sPilNsK">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTailTerms/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="oiRKRHJgOuuC3flhzQN29nj31kcfXzIgrqTNM3jWUfbrvHh5dEmCeWIZplCkNbJb">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="25JRGJrtZJPwlAZAcY0OnNBQSqKmW88ppgk6nSr4f3fr56MUu2Zf3DgoOrY"/>
+                    </nextTerm>
+                  </nextTerm>
+                </nextTerm>
+                <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@ownedHeadTerms/@nextTerm/@ownedTerm">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@nextTerm/@rightTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="3Xh7qgWxxIjBKY7tAH0tEJRwt01YLELfSoFBLERrS45z8gOpDjBf75Ofk6cRHtFk"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@rightTerm/@ownedTerm/@nextTerm/@leftTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="Sj35hMEBTtlrc2e7e3Pu2P85r9xkz5F4MbzKsKChL65DH9XIn77IlDyVas"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:Variable" name="sHMp9pNq737IDJWRuGTUnpoIZbqvtmp8oQsoa1xxzEKWosmI2Tk31yLvMhTTib1M">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm/@nextTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="so1IHDcUv97YiCpiqLos2jqDamCJ50f84jJCwx3sawq0mqBNhC3msWcamRUk"/>
+                    </nextTerm>
+                  </ownedTerm>
+                </leftTerm>
+                <rightTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="bAUieFZTf8UXeViA8dnh61j1JqBW18iETd9AngT7HFHjpZpMGjF4aT7iKp"/>
+                        <rightTerm xsi:type="mprologTermReference:Functor" text="VzbVXpHE9A6ft3cYC7NzedEj5KnlkEvyAVTherK5oBMSMgG5TVNUjD5KJWr84mqBgtwEv"/>
+                        <ownedOperator symbol="8pQ1zNmfKZbQ84QfK0yRrGGmlVfUw4ibUtTL645kwtgMdYRUC85iXAYkiHgA"/>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@rightTerm/@ownedHeadTerms/@nextTerm/@nextTerm"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="wyJRfHwwyvSscAUXjE2itWEuv0BmuG0S9p2bJ12f1AE6iogpncAas4UnAN"/>
+                      </ownedTailTerms>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:Functor" text="41diGdZc7IEhDdHPceTxZIYkQsDaGjfRQqGCbuNpwnD2Odoc9QdHSfhTFRDUnscU8Fw">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="2FYso84Xh3wspuSZfz075YAf7wsH7HUr6cyU8G5e4tobs6HkSq9bR0apxiEDQyYWJQeJ"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:Variable" name="7b1bcCONcxdAlG2yN17IVcfaH66v3JtuIqIxXHunikpSRdtlAaNtD9rSmoBs6G5HW">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                    </ownedTailTerms>
+                  </nextTerm>
+                  <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="S1bzV2WrnM2uXNEPINQp40BnRH5vkqmwcCzcKcR3Yu2aEDzoTJittSetSqtE"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="f4Let3TNNc0MRoe8XITEbkiLHKQBGtf1ofcxQJ3ImJYVDm0PHoqCq1hHzV7"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="942ZYXGk16BoSSsBX9nHWJWRsGGtMNqc0uSwrGK8n2STLZa149QKWSzY4hWD5qb4Qh5J"/>
+                    </ownedTerm>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@leftTerm/@nextTerm/@ownedTailTerms"/>
+                        <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm"/>
+                        <ownedOperator symbol="ZbaBXwlR81x5P8NBJrswiRYtsCcrvVabhUi48PGH3Gwt63p5bVIfiwBOa7R9"/>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:List"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="XQOrUFzVYooLoA1lbXFtTQl7sEtGDKZm7BfEQEMUTjaCIKiN9yAg9g2epi16lWvePj"/>
+                        <rightTerm xsi:type="mprologTermReference:Variable" name="o9K6U7NVYf3frvmCIa8mJ8wNZevPZ2GqqWLpeJBujG10B4gAFF7VxpqUyZD6SvcH"/>
+                        <ownedOperator symbol="GSwaFH05SFyUKnwWKMy0Y31izok6nuVDEqJjbH9p40OkYnLkLweinznNtqNai5sHRE0NV4"/>
+                      </ownedTailTerms>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTerm/@ownedTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@leftTerm/@nextTerm"/>
+                      <leftTerm xsi:type="mprologTermReference:Variable" name="8KPWvO1Noo5M1nzQj6IyTgo3pJDCS8h3W5pYNbNT7UgHyBVL1vXIt5AXhZPNl2H9"/>
+                      <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@ownedTerm"/>
+                      <ownedOperator symbol="74qzItwI0rzFUh286qqEySYnlN2lWbqDJRgpnf7uEtf9gvhvMBwofupfDE7rqTNxk"/>
+                    </rightTerm>
+                    <ownedOperator symbol="KmjcJEnuIbsOgDaU6B9t2hNGPFlSFtdRKV4whssZjYQtB2txOViRruD4sUw"/>
+                  </ownedTailTerms>
+                </rightTerm>
+                <ownedOperator symbol="zfHrJQ6MZgi4wg1eB7qwn1bEnpr2JUPtAfcvVtQyOdOs6YpFUQH5BKqkajF"/>
+              </rightTerm>
+              <ownedOperator symbol="fbJeeXpsb16slIlpw5iOKHhr9vHGSRa050flo640ByHYkiF0SOx8Bo3HWmxYi8rAQejl"/>
+            </nextTerm>
+            <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:Variable" name="kvoJB4CNDPKNfsHqtz9XOSZOLlzHGVsnRlSq08OIXOwZf688N4Yrr5ODw9rf2x2NU">
+                <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@nextTerm/@ownedTerm/@ownedTerm"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:Functor" text="ODOuEROfqR5JcmFCSjTtl4ktW7Nlfm4QkXqDNBFgoaAqtn8UWaIPZpJ9fa0kxDZLpE"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Variable" name="lkzmM6yk0i1hQ9LTH7pEKUkxMcJKQSrhg9t20nzEJBnh9dZAT9jQOmcReu6Zth">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="ZexfEE7mQYBWGwMXoG6oHv3WGBQtHPTPHke6BZxsjpihPnm2IcQomqx7naAo4lrPC"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@ownedTailTerms/@ownedTailTerms">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@ownedHeadTerms/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTailTerms/@nextTerm"/>
+                    </nextTerm>
+                  </leftTerm>
+                  <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTailTerms/@rightTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Variable" name="4kJFnq7EblcIqsClJuEELEbnilTW7Uv2JXdO2rCIB2J5OShpCTExO5nrqz2X2LfKP6NB73"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                        <ownedOperator symbol="z9mrZF5caK5t2vdfjh0Y07uEGoYRkElk3QoF4pZ3fOfdeMP6uXq03qQivGr7tB1ldqhY29"/>
+                      </ownedTerm>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@nextTerm/@nextTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@leftTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTailTerms"/>
+                          </ownedTerm>
+                        </ownedTerm>
+                      </nextTerm>
+                    </ownedTerm>
+                  </rightTerm>
+                  <ownedOperator symbol="Daplof5CU5Do6hR7xvxpSdgaW2EtrNA0IAGlVXg4Y03lWSewVAsnKx8ICsHPerNVqn"/>
+                </nextTerm>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="Fmy6Uc7CJIAQ2NI07gqwct9NMHQaJVRW5D8b7ObtbS1OazgrqRDMBj8t5PcI5RFUl34">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="LYBpr7ruvuUsu7rbAigYzfCcTjBItNb6svzb9NXcteh4NnNgzYd9pef8aHl4javUa">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                      </nextTerm>
+                      <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="CwbtqPd7xx0htnlsJ5LmdzAD4x3lB6pOQjDYi0OD76bDmzD9J9mJ2XWFnyKhl"/>
+                      <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="tMa8zlUl47vPwGHyl4pJv1bZev36sJZUMrt2cD5KCznczcPdfQ6pwUdK1OwqfUR1YMRU"/>
+                      <ownedOperator symbol="vJiQjkiXlSX9PrbIZWihLlQ3sVBHTqyWlw3CmZAGPA0jRIVfLn58cPAOuKIDLvd8Z8"/>
+                    </nextTerm>
+                  </nextTerm>
+                </nextTerm>
+                <leftTerm xsi:type="mprologTermReference:Functor" text="SGNT2LKzq4cLTvBfkhqcV1e8DWPjEZtjYZB6ouH10Kr5UlIb7bx7fJyBfWfVnERZHFFC">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@rightTerm/@ownedTerm/@ownedTailTerms">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="rk7zWhKHjNA2zIBPz6nP0niJrQXumOWLqEdFbpmsZ0IVmZRm3NEs9HyRaCQzSI"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="mmpeoidgm1nHCnnBtHSnWvvJZO8rw6vnotlZAZvYmhKAZq4up68JD1Z4MinSzcbD">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="IQggOdR4ip0488VwARvTVSUUlXiwl6O0EqJgz7y7eny7libDdyQh7Mi7S7h"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="ofbe4d90yX836xlyvrKlyxGFB9A3tblFYRMOrTYz7Tu2HFQJuWOW6BmYFvF9"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Functor" text="VgSkJXZQ1v344d9CsepMDjGvLZFVlBrM9pk2Ljili1QHvCuG6y1k28UKZyMncp"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="Ra4dYI72wU1O7o17KJINVkDg2trQTKYLBohQBPvJ1Q6WeUh6rmXTvYNFQxIvfSW8yYdVWz"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Functor" text="mHkLFSiN04qxQhI5r85DAum1TDiMh1cg2Ha8lGR8sdE31jVI7WQjK5WDOc9IOA"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </ownedTailTerms>
+                  </ownedTerm>
+                </leftTerm>
+                <rightTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@rightTerm/@ownedTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Variable" name="g9hJ7shVM3TfgZ4rdYhxHHzNfMslj4StqD8AwLPJHDzORZmDF1xhepmVri1mK4Bd6tv"/>
+                      </nextTerm>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:Variable" name="POrg1fEvlAxntHouZM3YZTxek6LJSEjhWxUqJEpDLGnAhHtzo26dYfE9TluRiuX"/>
+                        </ownedTerm>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm/@nextTerm"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedHeadTerms xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@ownedHeadTerms/@leftTerm/@rightTerm/@ownedTerm/@leftTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:Functor" text="vMa2iwZ3TE8NR2RQ4inFznuaYYPmUmGtt8BvIZiwperbdI1fVRMmwihvgW"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@rightTerm/@ownedTerm/@ownedHeadTerms/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@leftTerm"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:Functor" text="H6veloJj8X2pKjE2VBzJ7ND6vPNXquRbdcJGukqskFz1VyQ3ILgOqZ5JMNnLu8">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                          <rightTerm xsi:type="mprologTermReference:Variable" name="b6BNkz6BJ3b7ftck5ViMbRyGBOW1bf653KoC96AMgIPmPNte7oG2AIRx6WN8yw"/>
+                          <ownedOperator symbol="Qgf81yL6BNtLV5jMqhWQqtjV9Oae1m3wLjiWtZUbMEi0OaR8GRJesbTaOjPfa6yKtGA2JB"/>
+                        </ownedTerm>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:Variable" name="uOC7Mwm9R7tO3JOQ0LXKBwDjjJOOHlzSMMcqFJeWoPPQf5VJgufFssldDyfGIz9a"/>
+                        <ownedOperator symbol="QN7rXvBSx30lN5SJBvOQLbXRjjEabGqMrUZUTocDoxiCiZFhanIH8mKfZb"/>
+                      </ownedTerm>
+                    </ownedTailTerms>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="Z2Crywsr8YmAlAjYf05k45qkDg9OjbKjgO0OUmkkeMdAnNvEKwY4T9m3Bv2bVuhqbos">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="V6WYYKhkGn0jcqBnPRZy8j5wGKtmoGYZxDyGm1pbOg2Aa9FQOERb6o39mgywt"/>
+                        <ownedOperator symbol="Rf88yrDr7lPaG8CpNNLLJpWOXB6hScXiDmxKRyUnZs3zgPme1T3hs6TAUE1qNGD"/>
+                      </ownedTerm>
+                    </nextTerm>
+                  </ownedTailTerms>
+                </rightTerm>
+                <ownedOperator symbol="huGn9Oee804zURRhj5IXuGDtxQLfOMKdjyfqnujsdWNFiF72RW73AGwu4206"/>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                <nextTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@ownedTailTerms/@ownedTerm/@nextTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="gdsiYRO7l23J0q4S6UyKmSc0C1obvXvu2ZhYzFgtuDVAeX8hTXoMuzF4Lw9jXmJsjGRX"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="g3gCgjwOGkkH4kjQjGJn3hpTjlXJwlrKOVnXDYKXTuIiOdAcgIxZajN7SOXQYySqW"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Functor" text="MGytKlvinwTJ0PVuW3Kid0IzErkhEdnPOSXF53zlrPtPHrMNWsM5Q2HKOV7myO26WPGW">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                            <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                            <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@rightTerm/@ownedTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                            <ownedOperator symbol="JI3VhFpzCrHPno63TPIGT6AKw7jrS4Mvxf590osnR9cVvbNJtoTSic3KFAu5eUra22dAI"/>
+                          </ownedTerm>
+                        </leftTerm>
+                        <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                        <ownedOperator symbol="h9K2gNGsQm5W93cTVlA2QefJwbmx2toX3BfenDWFn3XQj3h0L8rn2w1Vwh5pkUEKk"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="axa6kYk6WF3D8w0KtjT2yLux4vz7ppdEZoLvLA74DrjRUj5bp5PJkFprRBd5tQ4sKgl"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedHeadTerms/@nextTerm/@nextTerm/@nextTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="7VjhEnixptUnPfR9Gw4n4hyzAIf1TkoImCT0HgUZhfPCl4uL7RBdSMgiYGcYckBcuFStU"/>
+                      </ownedHeadTerms>
+                      <ownedTailTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@ownedTerm"/>
+                    </ownedTerm>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@ownedTerm/@rightTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:Functor" text="EUFXDexMo9DWEYQ4q0tutuFs6Xr0c3XyUYYirXBYJFDiJK6wIhnI7nMX1vrTqc"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="hh8AO5zLLtiRYWQ3tVFXfaSzCbkxGLJ7c0bp7IzCiWGmQwJUNjRMqMlbAe58jnqCabv">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="1pnsLxqgAUTKT45WLTBbLrsEmQRay47DdBICkOrPUnU7LOGo97CD71DnBVK"/>
+                      </nextTerm>
+                    </ownedTerm>
+                  </ownedTailTerms>
+                </nextTerm>
+                <leftTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="KwxH1gz5ezEYjWhNx4xvprIhAF8zsOvIusUurfqdJH4CUhgN6mc6yHNFiFg">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@rightTerm/@nextTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@ownedTerm/@ownedTailTerms/@ownedHeadTerms"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedHeadTerms xsi:type="mprologTermReference:Functor" text="h1uwcJ3642ktd5NZC4Mqp865OUUBTsYubP7a81VujVO1BSdxxVYWSu4ice">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="CTt1E6fFZDAvWtGdqEgQfSbjY0fBJLmrdakyiPKA0jEOjsQa0D4JzfvvhT8JJ"/>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="ThuI920AJycQy6HVHUFvXzUtPJeBdfP7jQb2fYVZMQIXFsSBzt8Xgldc8NBNrttdpCePN"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="e8odbVftjPJhrIrn3u4HzoHoxR8oasNaHhMWf3BXNUaTvxX1xKLe0ZSECKove1e"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="9cjuGWqon4qWgJYp0bIl2lvWNQxZvVK5Lx4anDmDiOgisCHoFD6KajqbsiC0Sb"/>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="Rq8OQJeI8ziNDoqL7VMl7yzs6nTQrh6t4w3cQhx6a5AZsrsv4cYfnka70x6nlBwEI"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@nextTerm/@ownedTailTerms"/>
+                    </ownedTerm>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="DJWfIZSChpWtcLqufZMEFWam3302AunUTPBLzulRT83OiyUSxcNk1dfCpq0q87vi2"/>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="l8cEWl5f6wQ3IedGUKFxrAJVoG5y3WhnmBNOhCknPs08XbEJgIJ2BWINI2FABGgpgt">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Functor" text="d5j98UKBXRjEJW410toRh9krf0At2wMot093XXFZfOV78XZUiW4QiIAEu7w"/>
+                        <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:List"/>
+                        </rightTerm>
+                        <ownedOperator symbol="txkc0EWmzavUpX5Uuq8P6WouDlTFVmA3l22v25kRBQ4f0Fc0KxGF5rbCWtu86aUyRov"/>
+                      </nextTerm>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="P81nGul9IixGQGx7lLnW8qQZz54qvcERgEiGfcPQV25zjRrWuHgZf4IM1EojZ"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:List"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:List"/>
+                    </rightTerm>
+                    <ownedOperator symbol="t2KrgMqYJSQzQyyJUEP8FMfRQIYavUmqsbWa6YvNvkeT1SoT8tK7tfRHGCBmV7BUR"/>
+                  </ownedTailTerms>
+                </leftTerm>
+                <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@leftTerm/@nextTerm/@nextTerm">
+                  <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="bhzl96nMNpCtJaWkR2PJnrvBgqHzZipbUpU1gjjVo9RJAYmj8GoL1sHTxm1Vcedwc1LveL">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="lpiIafQ72mHOqLRvehxTSciinlcKO7Inc4cWTpHm88NYRB0lD2yBxW8wuuHSr4J">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="OF3HqZt2SuIGqEo8bKbaImRmmOvXbNiZIU8zuSBUeTXgvZq9iq2KPJb12Li0"/>
+                    </nextTerm>
+                  </nextTerm>
+                </rightTerm>
+                <ownedOperator symbol="I4axhsMKNnjBEhunzGqhUrk62EdmbsOZPflLYQ6qXsnlEqwg6jwXGg4l9pyh85cQ"/>
+              </rightTerm>
+              <ownedOperator symbol="5gZsfmSys26o8uZJOvIPwsRZNrqzv5QhxM4VeaZJVbVojHvhR0PueBABiaYrt0HnP72M"/>
+            </ownedTerm>
+          </nextTerm>
+        </nextTerm>
+      </nextTerm>
+      <ownedTerm xsi:type="mprologTermReference:List">
+        <nextTerm xsi:type="mprologTermReference:InfixExpression">
+          <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="QxvcnKJmclEh2cnGkxDoZXdkqWeRzSBhiCLb72hjhrdRGzjZYEaMfJyWW1ZbvZ9qaRyk">
+            <nextTerm xsi:type="mprologTermReference:List">
+              <nextTerm xsi:type="mprologTermReference:Variable" name="mBSqV5mGmctIgBvKwDQxayodwLke2rFJsv0L3pdIIpDIMa1ksVXIW9nikWnzjojIvjV">
+                <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="6BAetFUwLtr4QCE3PrR4jCu2ViwDGFJ8B2a7yNTyw8iGq4a1hbftj6bWW85X3SvTSYG83">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@ownedHeadTerms/@ownedHeadTerms">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@leftTerm/@ownedHeadTerms/@nextTerm/@ownedHeadTerms"/>
+                      <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Variable" name="ruR71g2ExF9UNUu9V5TPWb03uE0tJnoVV4uO2SHOh5YVRrjP38Ty9f3ox1Hl9"/>
+                      </ownedTerm>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="3e8zOsuBAmbbZOkrijVKvLurJ3iKs8bvvOBqZFFM9NSLGjZO9bJG2SyTlX">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@nextTerm/@rightTerm/@ownedHeadTerms"/>
+                      </nextTerm>
+                      <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@leftTerm/@ownedHeadTerms/@nextTerm/@ownedTailTerms"/>
+                      <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="C1mVXmAz63kTp2KJwDB5In4uWEalsOT2Xym6kfwgdFeMfwc8Xc8ELsrm8aL"/>
+                      <ownedOperator symbol="pDvpIk2jkOgcqhjeYOPS90Kp63CoZ9w0xzqu0REdQiHT9dmQ3JxVbAOUW0F8"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@nextTerm/@leftTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="Hl1FyairsWNYeU5Ol7tmKRqhsQazutjmLi2Q8ZCCj1xzr1ApLbdd6f9sH8LxJxrpB1"/>
+                      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm"/>
+                    </ownedTerm>
+                  </leftTerm>
+                  <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm/@ownedTerm">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="dhuPkGWVLKCYKmLFIIyqiVglrd7p2wWqray09ci1cWVUwdXdfLLf15ek5G5lZtn6DiyA"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="Mf728YXQnbDn1LxCLX3T8XXiOIIHwn0AchhOLYq2v8n07RgqRb4fR741YAIUgH2Qlv97OT"/>
+                    </nextTerm>
+                  </rightTerm>
+                  <ownedOperator symbol="cFwfXYMjgboKYZrhWMZVp8RZlSA1BY7usjFDPST50cMRMFXEooHLQKruGTA"/>
+                </nextTerm>
+              </nextTerm>
+              <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="08h3By3lTxUPeVnf9BA1tiyp3WmEyXApbUHDod1RO4pkXM9o8Pe2rjvA9oyV">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="xOfamZp8UQZWbvp5NBWzlKMLDdVK39YcxRaau6f5lgJaNdFUyR4LqoBNOHlB8">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="eiAMZ2ujBa2YfF6qQf24wcs8JgzRhMrjVaxvVNUEQa9hTSixgpP4YSfRNR">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="3dNJBeCLo9RQy6r548k5XtQiUoqQTrtRU0qbvWxIDXsNOaWkTrJmc7Px15iFld0"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@leftTerm/@ownedTailTerms/@leftTerm/@nextTerm/@ownedTerm/@ownedTerm/@ownedTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </ownedTerm>
+                  </nextTerm>
+                </nextTerm>
+              </ownedHeadTerms>
+              <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@ownedHeadTerms/@nextTerm/@ownedTerm">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="M14KXFmJJDnWUKs2UzeyqiMgxwcq33ybFpGSXz8EEAvS1ZLJ0z7bhbKiHp6D3dTTT3CAYY">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="7JBH6yf44s5pHWsIaa0dnM0OTRSDzNsqc1yZ6Km9zZmFeVumd4jjSMdQsEP1Pimp9m2U"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Variable" name="LOAo8V54Tq02w1DnCfs7nhwi68AaeBEEdeZC0tCsfX8wB2rrctem91waB2s">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                              <leftTerm xsi:type="mprologTermReference:List"/>
+                              <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                                <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="7QmqRP421btjIj7h1UIghBrwGQEChOxlwAHQpuvfnB7CvPhEh9tlw8X9l3gaI8I0goJbOV"/>
+                                <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                                  <ownedTerm xsi:type="mprologTermReference:Functor" text="BNhUcPf4nxbO0wZFrf7mTANV483t8Fg1v8HkknXpyUCXRslh39SsXMqo7WrO9kUdpRwkY"/>
+                                </rightTerm>
+                                <ownedOperator symbol="CCrsgxyDdYETV9B5A29PB6ikzEvCPeVaxGP3P36rc6eG4JUjefmS2LVA72tvCy6VfW"/>
+                              </rightTerm>
+                              <ownedOperator symbol="8VgNQSjFagKlrdz37icKju7VuZFxKOGYhKozTKORvCDiwLs0730SN7Z2M92lvMjE"/>
+                            </ownedTerm>
+                          </ownedTerm>
+                        </leftTerm>
+                        <rightTerm xsi:type="mprologTermReference:List"/>
+                        <ownedOperator symbol="vPYoZ0FV2EnMPnMBDCmenV5Zzm2pkjKUK4GapPxmfkKTFhlGE9uzV4gXJeHp3rMtciN"/>
+                      </nextTerm>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="ZJxssvjB4L8xJIbiQ3KvdBjnpexaAc9aRqMNigZFULbCwlSaoJD2lKCtVCSSNk0"/>
+                      <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm"/>
+                      <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@leftTerm/@ownedTerm/@ownedTailTerms/@nextTerm/@ownedTerm"/>
+                      <ownedOperator symbol="iRjUeQuJxMadGkpH3CZiYT4B3efiLJRrxBJjHzqUbEgTax2cVdkkb4WNhox5e"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                      <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="XpZKyEDWNAG4ghbWY7sCjiIykkWbXFQCOyJ1ztMGqgfiOQpQ3cScxloCV8906fj"/>
+                      <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@ownedTailTerms/@ownedTailTerms"/>
+                      </rightTerm>
+                      <ownedOperator symbol="PKdAC0vB6qPItr49q7dlK90gKCBl4zSmibmOJFaVaeUMgJMwytJkPA35xY5wOnQ"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="vcPZByU1wIIkj8X60m8wzCQIqkDFPgmccZua9r78uNU4Xae5aiCgQDsfngdM"/>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </rightTerm>
+                    <ownedOperator symbol="EgEuFEtJZz51bgXBQc3I1F5pI5ALdrQq375KzdUIcaTJZJdr2HHqUIxAMf"/>
+                  </ownedTerm>
+                </nextTerm>
+                <leftTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="3HpnMO9j40YGBloDJCL04SvsReBUsH2dgPhqtNhNW3CcBuToiqt6pBQ4Pdurrz4zEarRLa">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:List"/>
+                        <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="hsY1Iuq7BrNVUN26lCgZyNVOqIXzODZtzQsz3FdH88iESB64DVbsFjMcYrp"/>
+                        <ownedOperator symbol="7wYZOrjasb0MpTbmkckcDtojx8bxfZw1kLSGhZu8msMxFeRajwzskiBlbGhYgXVus"/>
+                      </nextTerm>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="7NLEYOapu2nNfFqQ9N6c9w7VYGpmHCI5rr6VU61CA7A5BVRFWPV7XzteqnoetQt">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@nextTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="TJ2twtn8I0FviY7EmtCPRIkHqmVJUlJTzlN7yKy0YDrSeT27rQ4baTJm35sB"/>
+                        <ownedOperator symbol="W8n9SNYhdbeiDc1bKzTcqvVVvW1LUu0QgRKO1LvzhZNqHx29imZL0pqdcG"/>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:List"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Functor" text="Lofny3ocApUnKFCsxEfCxGQFUffermJTQhmIb40xKMOuixRH7d3fThQQphZCnIX"/>
+                    </nextTerm>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="je8UZalf8cqH3ak5GexBZ7SzVUt6JtEsdn9849kzXe2JQ9QqD37hjnZliO1E4o"/>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@rightTerm/@ownedTerm/@ownedHeadTerms/@nextTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:Variable" name="WtKlZTdeCwDrqu3cXRlZPOtdychODc9i3aKIZGE7K9vj8iwclNoIpEmyIwVBXFT1V"/>
+                          </ownedTerm>
+                        </ownedTerm>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="QPobv3q8NxLCExd93qAzXi2lYnaZEQydAf5kaeLgcBMk5XsqzpiJvhXONpkxOvqM"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:Variable" name="JAKD58Gm9UrX7kG0CbeBJSr9owyNdHRSTdRzxgim2snh1d0qeKaftujVqCkRIBMaLiY6E">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@ownedTerm/@rightTerm/@ownedTailTerms/@rightTerm"/>
+                    </rightTerm>
+                    <ownedOperator symbol="bjGLfkkQO7eJfMCkKmsTVantJeHJQjawLaY5bJtwNhpe5AcDYjgMpGpfiW6re3l"/>
+                  </ownedTailTerms>
+                </leftTerm>
+                <rightTerm xsi:type="mprologTermReference:Functor" text="GCCPN2ujDHtvHhPBsegnuTRByOVMTfPXBjvvZ4HFz88Wi8ZF5FDVQ0NvVLrbfICB">
+                  <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                      <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@nextTerm/@ownedTerm/@ownedTerm"/>
+                      <rightTerm xsi:type="mprologTermReference:Functor" text="Eqc46vHQnkkKPcT6DFotbMFXDSMYxdZoDmWIFCHCzpQCXsWDoG9ZbhULIu5kWEeDlTqWwn"/>
+                      <ownedOperator symbol="pegI0KZrYLRkcBqCBITNA5lCUEkjpkLFIw5ds3syB8edEjGxyO917JDaMc1hKj6I7"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@ownedTailTerms/@nextTerm"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="Sc408hFe8UiQInaahZ95JaoPwcOz8yGhrmWSnaYRHhE3FbStb3NacAOsYSCHzaLgYFT"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="PTtEcCri4ENao8dhnidKr2Swi5y0erUaUvxxIIHw2SbaeAp4ZXx3HoYSK7MthXgKx3WN"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Functor" text="TvwdUN1DTZJ66frV9anXKklW3SgU8hINASItB6Fblhz3W6JPFzkjmvxsVEP"/>
+                    </rightTerm>
+                    <ownedOperator symbol="x8OgCDdOb3hLua3vjzWZO4yogq2xAZo48nE9v8s3O78KBmKSLuTiRzl1oRaR"/>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@nextTerm/@ownedTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="aaiclO7oXq4yrOLGAAEz38aXPKw337LoPIlVPantg3HTgqne9nyHBYVMvArSBUT"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <leftTerm xsi:type="mprologTermReference:List"/>
+                      <rightTerm xsi:type="mprologTermReference:List"/>
+                      <ownedOperator symbol="17pUWzSoo4576OYFiQfqy7vtHrZBAIGVkBBsXNWOS31z8Tfe7SIj70RqSGVSCs"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@ownedTailTerms/@ownedTailTerms"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="l9Ur4hPHeBxPJAdfGuzsYLpstDyhv8PsMYJZcWZA0RFcwvduh380hziQ68bRdoxW"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Variable" name="lCO8mm9Wxy1qpRuTyvqo0Nf0jbrjlSdNyYYBunTjNbWxZafQblRWXnLiZUYRAqZKx"/>
+                      </ownedTailTerms>
+                    </ownedTailTerms>
+                  </ownedTerm>
+                </rightTerm>
+                <ownedOperator symbol="s6szv38fuG2hlvD84nyVDoxbz7Q8D7eze6anAkFmDgxTFagJSZhKMeKhPZIGXzoEcK8gD"/>
+              </ownedTailTerms>
+            </nextTerm>
+          </nextTerm>
+          <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="QwKBu1M1c1FZ1hLpyTHOLtKUe2m24uJwR1TnYWIIr02BCSQV3VvexlRzsApFbyQe1wsRl1">
+            <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="5MvIDAZCYZclT77Hn6UBmrghh0X8YHoFM4rvZ3LoVeMgmlwi52BoJdh0IlsuRZI">
+              <nextTerm xsi:type="mprologTermReference:List">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="WUxNTuxiQOeqx0TwJJGgWIDRWKqMR9k93uuy1MBUH9EDw0KursL8l8hOzM">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="ry3E2DyhHoqRf8LSkE7WA5kZmNK1u6A6jmutQrhHKKpPnkanbwmOSKopf8">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="PPIaC7XSBNrwX4CdDPTzDnG2NS6zgiGCqwFlqrhrPWgvHJK5YzlLXaW3suZBXdj4HvtA6u"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="S3D4dZCrNiIT8acrCSARtqFYmx0Uyp1TAD2zTDAWLT6b3l98gGzmKT7t1LeigWw8l3PSIg"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                  </nextTerm>
+                </nextTerm>
+                <ownedHeadTerms xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@leftTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedHeadTerms/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedHeadTerms/@nextTerm/@nextTerm/@nextTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                  </nextTerm>
+                </ownedHeadTerms>
+                <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="3sWdNcVxmXYhZsOjeRxn88xbz1DUDkfs2HG00zGwT1MyuxhJvLSB4rogwpcNIgXnc">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:Functor" text="j3Wch2rhKqOHPb5jTKChIn6ON00Ac8O0XGEIHrmOQ4JL779VgTMsuKdBRr1yWQYkoL"/>
+                          </ownedTerm>
+                        </leftTerm>
+                        <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm"/>
+                          <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@nextTerm"/>
+                          <ownedOperator symbol="77BML6W09v3O6bMDPKxsN9uz08CfDql2xzqCyZRctGqH9JnIL0qRtlzr3XH7"/>
+                        </rightTerm>
+                        <ownedOperator symbol="iY1RECGOt3FNwhkWeCv4WgKMuGQUF5F56Ph79pQP2eYHKPlbvxOA388ja2OxnmGa"/>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:List"/>
+                      </ownedHeadTerms>
+                      <ownedTailTerms xsi:type="mprologTermReference:Functor" text="eb1O0DArAJhti7uNerUQ5hkxerdswvQeDxxC3IeKWYk8Ieu99ueiEbJC7aSlHN5N9DKR54"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm"/>
+                    </ownedTerm>
+                  </nextTerm>
+                </ownedTailTerms>
+              </nextTerm>
+            </nextTerm>
+          </leftTerm>
+          <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedHeadTerms/@nextTerm/@nextTerm">
+            <nextTerm xsi:type="mprologTermReference:Functor" text="ue5jBNg0lsTa1yr990q2mXWci1yJvFhuKVd48tt23RORE9GRJw8MVPMAJhkkVuN4">
+              <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm/@ownedTerm">
+                <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="16EmIvbrCYXpYKQU8j2ZsStD0W7yejqBghGhWK0mxeXnU2Ex9Grn9XT2TgU"/>
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="m17mtrlPoye5nOyMluy9TTcRXlEls3z40tCd1stmj2YyQh3zOm9LY9gtNViOIjVXCmG"/>
+                        <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="zLGwhR462Yc14pvU4dgz6qLoAdJDCTF4kabBLZUc1a70iJHOWxUVwk7AQOabbnSAJ"/>
+                        <ownedOperator symbol="DAg1VYzqh7dQIAMwjx4TFS6IbAOqq5Vi7hKCnKtYokY8FLURKIXRaqHit11mN3oQHkbkWV"/>
+                      </ownedTerm>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="8UHbDlRCkv9PcKQjlni9qySFkUMO4sbTMUygL6poswh79Cu3dS2tyjzl5g9RhCH0We"/>
+                      <leftTerm xsi:type="mprologTermReference:List"/>
+                      <rightTerm xsi:type="mprologTermReference:Functor" text="Tt2PNyhDv16Q9eZFXTIlE7rLurIcZm2cjYHR8eAAdhVGn0XMvnV8eNicRhDf"/>
+                      <ownedOperator symbol="HIHnmQa1rLu5JCSOsEPpQn3PgIXHCRJBQgFnh7TBUwMcAcng6BoZ1Q0oAQw"/>
+                    </ownedTerm>
+                  </nextTerm>
+                </nextTerm>
+              </nextTerm>
+              <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                <nextTerm xsi:type="mprologTermReference:Functor" text="gxO9oUKB6rH9kRrtuRJtBMOnCA71CvjP1vYNaAkYUp8JifQxGNpQXmdR29jWCqD0fZntF">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="ETwQsYrlAAlX2s5lKF17iGwhIZaTjcivo9qooY3LQ2KM5CZGAodPEr3RGx6W"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="xE6vY8if9YoPaPRRaCOlonvbgohUUu6NIUlZ4UvQ9AHvpXtupyyzcvLG3Z0cUPojX"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Variable" name="Kv4NEEkpraGcFewot0RroR1CBI5qmYWoXOijaSlmm0z0jMzqzQmerRoeWVwnCE3p"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@ownedTailTerms/@ownedHeadTerms"/>
+                      <leftTerm xsi:type="mprologTermReference:Variable" name="DkQfckFsJqFfSQ9tO0HPUuOs6yZLsiyzAIHz64Q1VHDd8n8eCAMYKpVberr"/>
+                      <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@nextTerm/@nextTerm/@rightTerm"/>
+                      <ownedOperator symbol="wJwKHdm71ZSGFQScPcmjjt9cuDuAuvmx8v2USl9aHggb2HCD2F9zblf511yQRTkrp2Py"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@nextTerm/@ownedTailTerms/@nextTerm/@ownedTerm">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="bAEoSClBx037KvfF1VwJT3Prjx3baNqp3iBdMa4rvpV5JOp3gdguLLSISRBH"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="oB7BNGAJEnlbOvuW8h3Yyap00ebcpSidEBeVUmQ3saO1KzfFpu4BIJIcUj"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="Wh18n3IaL5gbqDLLU1iiCXE4Y6HCkmLM6tIlGrxVpFk5Bu4sdfH9qN1k9BQhfG7aA"/>
+                        <rightTerm xsi:type="mprologTermReference:Functor" text="nIZUSmIt9o9Rx7lprURbAZmunfiwOzQiFNUQT1FSv36UEXdYI3vT68H0IsLlX"/>
+                        <ownedOperator symbol="j1Pi5sYRWma23DL1J7cw2NDpAFfWPhMn5LWqZ86wDqMYwFLM0YluRNm2BZ"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="AFD0Ru0KLNE6uER7PF7QkobtUWag5Us9S6vgTvFIdQcBsnQHLpGqwx2sjzF8vHdcDpem"/>
+                          <rightTerm xsi:type="mprologTermReference:Functor" text="btG3mudWxeNcLW8rBtAqUNNtcL8Zf7F2f8iHE36ZmQTvtcMWIkLWWvndgiLiE96X"/>
+                          <ownedOperator symbol="dhikfpDCRvo8uhChQEQkIZxtu8jVYwZbPAdpG7b0zRwBZ5OO5MSW7pqRU9OT"/>
+                        </leftTerm>
+                        <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="Rd6e6IKZBk3Jm9cDfEFne8pjM74wwgzh0fUxlpYwN5523vwpqJONFaziAzQy4lDt3RoRJz"/>
+                        <ownedOperator symbol="Mdp1DKhk0nWC0HonQApIF05IMUgY9WR8YpUNF81sfXez2PfG2gNLkw4IAKv3eN9b2"/>
+                      </ownedTerm>
+                    </ownedTerm>
+                  </ownedTerm>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="BSf19n7pkfjJ0T13CaUK5tJQxe3mwug9eOoOF79uSFuHcgaNCiO3ulYay2yOlVEK8Bl">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                      <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@rightTerm/@ownedHeadTerms/@nextTerm/@nextTerm"/>
+                      <rightTerm xsi:type="mprologTermReference:Variable" name="aQZoHRri5V6crSHegLVITVqjTN1skPBgTh41igobTrzeD8YaMe2Cs4uQRCh"/>
+                      <ownedOperator symbol="98mc2fpl3CqjZeY1uvhrEZhqhdahrNeCYGwflaXrvbliD66dRgZK8g6quX"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@leftTerm/@nextTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@ownedTerm/@rightTerm">
+                    <nextTerm xsi:type="mprologTermReference:Functor" text="n560X4TStzMCMCXpJXAkNcdgqyLIYYnhq1fxEgO3SEW5uWJtz1XcrHbgkvS">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="Q89I88YZ3bUEn7i3P0wLvWJon4pFUTXClu1IMWVjvGjuzeiPq6uYOi7TTDDRAhNFkY"/>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                  </leftTerm>
+                  <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@rightTerm/@ownedTerm/@nextTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:List"/>
+                        <ownedOperator symbol="4a5vkRFJftCD5TcW5piFxl3IKQpjEsAw8BFjPGzK6st7Vy2Mme5Y2Iky5dfveE"/>
+                      </ownedTerm>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@rightTerm/@nextTerm/@ownedHeadTerms">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="ssxSBzT50Go0lt27XBDAGKgcM5nODftQtCmckq0efXr7FcwiHuueuCP3Dw"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="Dki2SW2jB7ZgTbWm3NIlHKvWL3TvyNiqpi1psHJHhYaQRagPPrZIHCUzLCBTU"/>
+                    </ownedTerm>
+                  </rightTerm>
+                  <ownedOperator symbol="hB6VNndeKDtJALHIzAHKunk8BgTEJITw99V1PW7UhRyews1mgp3uTWYmR3IPDFUeDU"/>
+                </ownedTerm>
+              </ownedTerm>
+            </nextTerm>
+            <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="1PV6TUnhuRVgjknZnailgccaafA4XdSAJV04F0QnQ3BOLPWyxHLQEnT4dDirRgPkG">
+                  <nextTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="6cjVQ0oON3mHmcPqbPj4PyqTHyHBqTmCGLukAotv4Hx3IL304LIfqWMsPmc5F1SGCK9">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="UngPqRBOoxi3dIgD74hPhvUrqbfADZNs7bUDPohgWqYAnDl5hktsoETyqDzX9y1B3"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@nextTerm/@rightTerm/@ownedHeadTerms"/>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="3E6TSh9ncUYPxAKkPfUFFUj8jEVP0YrM0HkW1A5IbMCYDLFnNXZOZB176R"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@ownedHeadTerms/@ownedTailTerms/@ownedTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="7BbUCT21tpoWbUqy5kgszsaoWlCt6t1lHbPeQLPztYM1BePwLAaZfHYn3Qseqz7J"/>
+                      </nextTerm>
+                    </ownedTailTerms>
+                  </nextTerm>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@ownedTailTerms/@ownedTerm/@nextTerm/@nextTerm">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@ownedTerm/@nextTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="U3cqC0N9XmLMUuFtuAFGzN7scnTMPxO82ZFheraaxkaYbYYDFsH0RZDITAROvoQZN">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm"/>
+                      </nextTerm>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@ownedTerm/@rightTerm/@ownedTailTerms/@rightTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="z1yp8lSPye272QFJXVWhtySsymG1ti245hGzoDkhX5y2NLTrnSMtI9nz35vj2WiBVK"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Functor" text="HWGvfG4DP0ZDDwkDssvGs1KMaBovBlTZsk4P1sG0idtX8bqrZNPu7aZPtAQv"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Functor" text="5pATA0Q4kWwf1BmVEWtQuMfGFVvXYQ7dhWkvWpIgyn9Pn0EeZqELycLDMSG"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@nextTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="4T5JCjw2d1mciT0RwIsjIkwpSCJK7wGUe8QYv1FuteyMo9VJwv3fsEiZZB5I0k8C9BcqD"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Variable" name="la8JozVvTUl5yjX81nwCC4VGFsSQ9xpu8hRNG8N3ZorQnWild3kv5qAgYBMV4"/>
+                    </ownedTailTerms>
+                  </ownedTerm>
+                </ownedTerm>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="xyDjMVhyv5vCSilQHCTFwQnF5o2y6QNKqxGZUSJoNHm9uDUb9yBEBKeIbtlbj6B4">
+                <nextTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="oQ9MZzQCvjd5f90ZnCC0leeNK28uulE1kPoorh0xk5nHARUw0MwfwCBk0rebTcV02v">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="bYFpTRB75Hrng7gegBMXepDHXnnjP8ieCVXbkxC1jsyvOTsefVnyR1r0d1FdtXKNse"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="fAwfg6XjfbZnQJsnIEQEZdLIUW8TrEcWMxXCiraaUyghAzWrOrvbkdSNyJox">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="a1Yu1vVw1QziCblXM5HFjxZTMWSM9NLdbn51cgiBsuB2HYvKZUKISpAQN22thGpmUq"/>
+                        <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:List"/>
+                        </rightTerm>
+                        <ownedOperator symbol="EY1bQsFikVz3s6W7XspexEEHU8kL3mCCgoUOgwQqPuXO2sG9KhPxNzzWUPQlpq"/>
+                      </nextTerm>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="oZJb0mwq3Ylyj10AIU0XN64NH0g8XDIklzU131EqYVxWTPZNgkoILFqGkz"/>
+                      </nextTerm>
+                    </rightTerm>
+                    <ownedOperator symbol="jsfzmPOMtuNRH7Q4tS2OJgblwEnSRmqKMOhggLQ1UtIjWWMkKwNf4H7oDlRWHT"/>
+                  </nextTerm>
+                  <ownedHeadTerms xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="05Vld6nYcsgcpcrhGEEadzvsSN0rNGGMUgr11a0MkJNTBF4pYrLTD88heprx2sFIvwuy1"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:Functor" text="VMFOktw33xKNGPt3FbpGvHmtExmATGMePO5k7pNa9U3NpDKnpq1VX6EjxlNgbcl"/>
+                        </leftTerm>
+                        <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm"/>
+                          </leftTerm>
+                          <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm"/>
+                          <ownedOperator symbol="qqOOzHnAphGj08atBaSgUBLiFFeMDeF8cXdyd1PDByeSoltwyBegpz60hlGHkZmLWDvDnb"/>
+                        </rightTerm>
+                        <ownedOperator symbol="NQYyYsUsZcTm6MhWPkcdkkZE1qvmm3DjsOZEEVJNoqFlepVynX9mqOQVtlYdWwmqJn"/>
+                      </ownedTailTerms>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@ownedTerm/@rightTerm/@nextTerm"/>
+                          <rightTerm xsi:type="mprologTermReference:Variable" name="21jfAr65wcDHRRhqR0sQUAoCHKgEZcAMSmkCdscUgSeG3YWIauHh7OaX643D"/>
+                          <ownedOperator symbol="EeMyG3XmI9QUdIyYDstdEDcoiNlMsludn8jvnc3md5W1LBMUh1Z9EEJ2qvlnsA"/>
+                        </ownedTerm>
+                      </nextTerm>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Functor" text="Dw2Ea4R20Zrb2aKOwujTLmTA9qfqjHKlHetY8ax3XQgYqOGhu0oXH32Pcyr"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@nextTerm/@leftTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="BD0d8eZonEoscmzT0g0txFepx9MExZ1XRozS0N4zSUu587e3DEInWPUk8yhb621gx2s"/>
+                    </rightTerm>
+                    <ownedOperator symbol="VCYdjcyuIjmsUfDa8VQg5CZ0V92b1GIGq9rPbnyM5iq3kqMk82TP1DuZeAWN4HvUl"/>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:Variable" name="FFOoXSCLuaLogsE2FDdinqGTaGuCLYXyeP8C6GisrPsMcgSYAYGrdqv8gto">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@rightTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Variable" name="HCTWZajkHmhCFJmraabdLuOfMyYLZculWOmWbmHudhFHpg9qdjfwyuFnWsONs6Cn"/>
+                      </ownedHeadTerms>
+                      <ownedTailTerms xsi:type="mprologTermReference:Functor" text="5cZwq2FX3sDqq0q5EKePcOBUnLGdfpGhNmp0tF3OcdesN3ypWld31Ma10sVYK6YdMA1KOB"/>
+                    </nextTerm>
+                  </ownedTailTerms>
+                </nextTerm>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:Functor" text="gM8rk6SoLwOve28kl4G7at2DfwUn2AfqpfHTiJC0fOWeoZPeOExiNsXjIaG1jcrYB">
+                <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="46nSDLt5KwPag4ZqVmwk42Oat6So3PMYv6Vk7Cl1QY8JOJdpObG2VRH1ic9e">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="xP6nudT8DQOmqHZtYCM7FF8aGtcT623ifIHa3UiIAcYebqkggZTZd7FJk5TmzIDg4"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@nextTerm/@leftTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="SSJ0CdHGpExaGHD478ncPqhMo0frenXrygNog3JfZn8vcPhGXkeu8iJgE3PUAbJYsdR"/>
+                        <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm/@rightTerm"/>
+                          <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm"/>
+                          <ownedOperator symbol="yVoLYPNTPzqjkESAouju9rTS7vJFj5a07XxcDmW5Gj65lcgy4N1iwdt1Aj6iVjKAB"/>
+                        </rightTerm>
+                        <ownedOperator symbol="n8WCmSqnvFEITNV1YB3LdiPSZ8JTKlKIO5aLN5pSG3pv0woHi0Yf4kXEj1nhUQBkWNCsd"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:Functor" text="oeIQ1ZlEtCdPocwfY8Swe72ZNfLbE4uCqaBkM73UuAb6f3erb02LoETfCVCWCQZ"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <leftTerm xsi:type="mprologTermReference:Variable" name="oUYm2hAp0YzxvHk4CFNnYdRYSkcLl7tYWsRBGkk4dmOci5tPTCzwg8uqOsh87oihPAe">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@nextTerm/@nextTerm/@leftTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="4ZPBUTOlNvG3mNisQhSuv65OyeMEaZGaUcmZBR1fs6Uh4arR5J0G4GHRac"/>
+                    </nextTerm>
+                  </leftTerm>
+                  <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedHeadTerms">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="BnlBvoHcOTJHksecoBWfTeBnvHyQga80xBqhKHbrQTtlpUAMgIC7qaRLXiZdjO"/>
+                      <rightTerm xsi:type="mprologTermReference:Variable" name="EMX9S4LNDNjiHRmWkPaZRhnmOelNua8joM77x4qF3XDtGEIhfk8zD71LLghzTJN5wu"/>
+                      <ownedOperator symbol="M8yR5vI83BLIqX9iVSjhoXVj0iQL9PViPrqpVF4zfYk0RZFCDY2lIOA9C3WHBKT1GEccmz"/>
+                    </nextTerm>
+                  </rightTerm>
+                  <ownedOperator symbol="oNU6qiYGQ2QXm3gcMRdHNSHhLEeVSGGOc6DAqkOxlVJe3iz92WtnLnDgTzT6qHmQY"/>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:Variable" name="jZp9jnLjZmQY32iiDvruxvpO0BoCf9vEdFbN3fJHUODZnmNnu9uEUE9pCTeQWFaadnGlz">
+                  <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@nextTerm/@nextTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:Functor" text="EBPp0jQTl1RMtSqc64bYkKh1vh1E06Erng4hlC7ncMyUZR5iXWga7ppckPF2x6nC8J"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:Variable" name="TiVF9cvlIVMvkzNSbtFToQNMbFaPnVJmlieXMyXwzeiC2M0ox3nZqcbKF0OrqnJT">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@rightTerm/@ownedHeadTerms/@ownedTerm/@ownedTerm"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="hLGI4XLDPux1JOKH6AtFbYer3bn3yNM0iNs0bHVHajnIl2xZAPZo6kAU7dkXwvolyJP">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:List"/>
+                        <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm"/>
+                        </rightTerm>
+                        <ownedOperator symbol="D4i1QFZgHJSGzLxWaEll8LsxxaVlgRncBW6sKDzNiFimX9cvyxBKYxzenZKSHMbL2fJqU"/>
+                      </nextTerm>
+                    </rightTerm>
+                    <ownedOperator symbol="HXJ1W9f3L7cCVDGIrx15N6jh2DhgPIL9Lqp22EW9hk7CnHtnZdZxivbFYj"/>
+                  </nextTerm>
+                </ownedTerm>
+              </rightTerm>
+              <ownedOperator symbol="lPi7qWb4JzqNNdqSerfinBzpstbK56mXs76TOObGARRqw4Q5JvMnI5UmwF"/>
+            </ownedTerm>
+          </rightTerm>
+          <ownedOperator symbol="zV6C4B2PG8od0c2Cg0cRDbFx0U1ACidRyI0DfquTjJFBcOLOMueHwMzHNbAhX5"/>
+        </nextTerm>
+        <ownedHeadTerms xsi:type="mprologTermReference:InfixExpression">
+          <nextTerm xsi:type="mprologTermReference:Functor" text="ARjMMcTgq3SMacHXGsTfrjHxgn7oIRpb9FmVoGZlW9ym6wh0LdW6nEDqta3jFd30mjk">
+            <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@rightTerm">
+              <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@ownedHeadTerms/@nextTerm/@nextTerm">
+                <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="GJmbcVZtnrvG8nlcYF6qxZ2tdrVLVlkyZ5vW0DPtsLEkavsYBOQetRttXrMF">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@ownedTerm/@ownedHeadTerms">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Parenthesis">
+                          <ownedTerm xsi:type="mprologTermReference:Functor" text="Y01Vw196xaSpQzsVqgFTN9YxamKS4URNdiaxCEgbBpF6SSMpE9fQ5oNAy5uVPCF"/>
+                        </leftTerm>
+                        <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@ownedTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                        <ownedOperator symbol="pzNLt5hZxxrZpL7aNLHM1nEChQd6SVfMKd3AQdirX2u3FzmMmRSIhr2FjKgEVUUEX"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:Variable" name="2A7HMgRuKA6Kl70jw7PW31gQWA7Jz8OaKQrwUFNVHtQsI2EnxsQPo5rs7weaNTILW4">
+                    <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="p4CJdq6XFsTtLatAEtPc3Y6wPEztmlORAg7Ev8t3W01iFqTqJZqUTasjidZny3H">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="71mhcJft54IKOfNRlOYtJT4G6vHRpQBDuj3MDf1Jqo5vRJZBBIjclI7m8cICPy"/>
+                    </nextTerm>
+                  </ownedTerm>
+                </nextTerm>
+              </nextTerm>
+            </nextTerm>
+            <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:Functor" text="RZPxyknjUCRN3NBwE5LPvKqP5KiQNFxcTLAet3msJSUi7IWkFegSYiztdB06iQ2lXBd">
+                <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                  <nextTerm xsi:type="mprologTermReference:Variable" name="TAYHoq0wMv0F6KN0xEhTn2xmyi2FYo6dWgNgZh0J83qNhdtnFgaTMFA9jzx9nrYxgve3">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@nextTerm/@rightTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="DoFGLEsBZaurQZkcGrwOF7mtVNqOsfUzYrWxqF9vsiR8gXeW1Qo37lHbX8EYTHRbF3NL"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm">
+                    <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="OON0NLsV1AeMO4qut8EnIXQBMlOjH0wIYkNxMOLbbgeod0zemRvLoEB2UcGHao0Hc">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                          <leftTerm xsi:type="mprologTermReference:Variable" name="QqsZvLWhKqmp6SRwat8mnZQWUi0T5EDBISqeotekadaI9PSmH7wR3BzusLZKNwjvPJ"/>
+                          <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                            <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="AjE8CeISejE3ibi8SbPXejXPaURe3WbYe840FUkzpfDFh4jLVGAG09BCyBg24UqdywJk3"/>
+                          </rightTerm>
+                          <ownedOperator symbol="lYz9g5MoDE7g40BlI5rOo0uB1nesOpYrpKOMb7tmE79L6jo4F32Tyj0GiqmLpl"/>
+                        </rightTerm>
+                        <ownedOperator symbol="YpCt9oRx7Vu8WCB7dn8hlBvzRQAZ4HFyrc3VNOpIspKYQUdNzAe1z2ISiG2gU"/>
+                      </nextTerm>
+                    </nextTerm>
+                  </leftTerm>
+                  <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="JSVSZZ9rH5u04bJUdzlDtkZH0zwH0x0kW024MrtnyMmx3h9g3IgaRHkQ94lcu">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@ownedTerm"/>
+                      <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="jv5qCqyDhQa5cTNM4Mb8PnOOWSk86jokbTzZsczRAOGE8dlJAAphS4fOvZ"/>
+                      <rightTerm xsi:type="mprologTermReference:List"/>
+                      <ownedOperator symbol="g3RLVqG1Nh8FMiqx6OVgBJ1wsUgs6Tept79MeBX2ompsdsYhws9ArVjHeTmyQCrL9UuKt9"/>
+                    </nextTerm>
+                  </rightTerm>
+                  <ownedOperator symbol="1RYW8W1LE9H1efhdhZxfzpewllf5ethWPASnfp6cpKNmRmxSUf5OcGh1EB7b2YrJx3kD"/>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:Variable" name="w4yMAcG2twUOUeessgjxmiflgh7ovVt6DIdy8r1hFtiL6xaSIxxlnxeTmIMnRpIbaY5Xf">
+                  <nextTerm xsi:type="mprologTermReference:Functor" text="sg27DtUbYcxJSlKC5YF4PuaI7RQnDvqr0KqHnoKH9gFTOMsokYssPsOSJtVoVzJP">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@ownedTailTerms/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@ownedTerm/@ownedTerm"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Variable" name="FBHAZuvhBlCizL9tYWafA8fdB7889hYiksCQDhHKgn3v1TYgufdua1aWTIiQowce"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Variable" name="SsE0USiwbTZsjjGKXL5TluVWSQxtszFnqUoY9eA3yXhfCcgRRrMcnD1aMpU79">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm"/>
+                    </ownedTerm>
+                  </nextTerm>
+                </ownedTerm>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm">
+                <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="WcBOnfICbohqAWL1jjAo8oKuYNV4mF9OR6yCPNUN4O7wNzdMtYYjiYgIKE">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@ownedTerm/@rightTerm/@ownedHeadTerms">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTailTerms/@rightTerm/@rightTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@ownedTailTerms/@ownedHeadTerms"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:Variable" name="UNe9uPW2XuH2C1ShgIQrr4Q0LTJ5LVxsnoo9u0zmTpdQKflqH8L06ZukJQd"/>
+                    </nextTerm>
+                  </nextTerm>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="DFAEiYyXHgDmgSfczYFkQAezvzY8S4obyAkfI8gHSYhM9BSFsJSf7cvGDkv3hIgm2P"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="2jQKj6aRpETyNDOUU3GHJgNSvjZuGnRykNHOsGTFf5BOToW9LB4NabwQEcOWTdM4"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@rightTerm/@ownedTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:Variable" name="ssnXUwQqzC4xFCkSUzSASaMDCP5cyVDjkeviFo7K448NZMWoKiTrm9OTPCT">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                    </ownedTailTerms>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@leftTerm/@nextTerm/@nextTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="lTCQriMBlCC6wPpGNhOm5gvVFsQz3scdSbz01zJrLD5OvQy9en8x7sOmWJsoR2"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="1O23nt6ifCGknlezHsqp91PI9DLYlITbq98TQ8UiafJ5rqdZt90QFr2CULXTSQlBI6pJV"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="baFUN99CnPbG1Pja93BdfDMmx9YSjmwshRdWFoGArwRsdpSgpvk7Y1QX1OwZk"/>
+                      <leftTerm xsi:type="mprologTermReference:List"/>
+                      <rightTerm xsi:type="mprologTermReference:List"/>
+                      <ownedOperator symbol="FZRCiTOGKGi6jxIDPRPiBoNu8ZC1CDN0shkInZN1TaAYwzHaw2TKYudbsur9d8iw75"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="kOEmBcV7ymsxhOl2ICkWICc2MtjQzUwz9JkFFp0BlXoO6xW22Ac2MDXPtpCk5AMOLcIv"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="86ma97G6egqlvvICT9iIjp55nNk022RG5ffk58Vs20uvRfVMgGa6fI18pQJTGLo0UU"/>
+                        <rightTerm xsi:type="mprologTermReference:Variable" name="TJIw7khUM3cTHcwYp2tyrytM0kpVbsYZkCY2CnU1p3w0sxT1jOlO7P7oEhdq1xnu0gZA"/>
+                        <ownedOperator symbol="SDw9bgnadcOe0nIvkPb4zauUe1n8sq2UkWowNjDKJAV3kBnPU9A1FDpkf4Bh3TkKGN5"/>
+                      </ownedTailTerms>
+                    </rightTerm>
+                    <ownedOperator symbol="gjFpVt1IaiuxmpI4MXu9WqoH8bZ9JcTfdUuyMMC3pNekhFmsuSyk5sjmlwuDwd9cu"/>
+                  </ownedTerm>
+                </ownedTerm>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="j4h5dTEb1aKq9gshIaBBKM9DFC6gf9FFRJcUFKY4FQwvQ5KmMtdnnvpajIlN">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="pHM5vR3Hk08V6t9z6lNndaAzvNzPtLtROFQG7mUxeY37hfVCXx6Mi0AqfL27OwtsTXVjld">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@nextTerm/@rightTerm">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@leftTerm/@ownedHeadTerms">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Functor" text="wU3ZXHqo2KaMhcYfoKzvjL4fijXtxzorLOVcKJ29kgf5BIsbnbXQqj28vIW23NR2GrVzf">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@ownedTailTerms"/>
+                      <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:Variable" name="m7gRq2ifLLveKl09rWF0p3hXmWl5zMIDrvo4ul9tWjUVpQNui81gmKPG0zkifcLqdvK"/>
+                      </ownedTerm>
+                    </ownedTerm>
+                  </nextTerm>
+                </nextTerm>
+              </rightTerm>
+              <ownedOperator symbol="HL28tXvXdntBh6McbosfcMMdNHlr7J03HrWGOMgD2TFE2O8i9K9MRRZsx3"/>
+            </ownedTerm>
+          </nextTerm>
+          <leftTerm xsi:type="mprologTermReference:InfixExpression">
+            <nextTerm xsi:type="mprologTermReference:InfixExpression">
+              <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="jEwwrIJWnFkXPN7Yyn5tvamse8Y33jq64v9qaS5gbHVRKPy600xTN1DALrgzAngO">
+                <nextTerm xsi:type="mprologTermReference:Functor" text="YNc0Kj7C8iXqWDCwS3DuivB90Z8H1jwgM6RrgdbPmJXB8d2aiA1JIlwOcvTN">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="ygcuL1CBSDQdtYvUpqvwC7dMEX5ooqji3Zwi2zyhBw8WKhdS46YvkAJ2B6ALPhuBOTCD"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="zaObszwCjTGdWnTZXSYtAuPogXiUROalaghlZtNbkeg9rza8IM8ta8fmNGenA7t"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:QuotedAtom" text="CyQ0a5d749qBXUXEkoCZeUHYsEQADl1jojKt4LApk0wUepAgulmq4jndD6O3QHU4ryzk7"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="YRxyfY2mqfKGrPCT3Ea7ijdGAFLJ4FoIca7O5yh9w7Yp1TAZ39gLwQaKOeO"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="heBeOOcVkai45VwfjXE15OtARYUNYiabMwjMRmToYnnZXeYrXxMiN2KGIYjXM98hj"/>
+                      <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                      <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@nextTerm/@leftTerm"/>
+                      <ownedOperator symbol="q8VkLlP5d8zwltHn6E9Sn9KWoo9GkzFiHIdVwZnvgH4XJqALu40usDVYe6BYopJs1mC"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="aiXfJAdzxY6s93e9TRgpo3ClHJWbX8AJi3pt7kmkXanlGESNOcoaM6PADaHShUlk"/>
+                    </ownedTailTerms>
+                  </ownedTerm>
+                </nextTerm>
+              </nextTerm>
+              <leftTerm xsi:type="mprologTermReference:Functor" text="VywCHlpVrYM93gdAt4XBuPMnyvoVdogWGhMQN6kbPS4DifzB0bofEEU0K5dNhe">
+                <nextTerm xsi:type="mprologTermReference:Functor" text="WhyvdGGu8pWvY00tBwLXWn98sL1yGnudDVTPDr4BqXJ00yiHlwDdD7UNV8bYmr2">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="SELP0VhNSxEtvfc7sx2AHZuMj9eUNswek4GyTsPLktsX1ax0dBxsn2bHECFS"/>
+                      <leftTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Functor" text="PsZCi2mgVNc3SS9HGsGHO4mZ63cbfFTVldujeu20ahtF5XAyQmUjdKnfiEoS2K1DPXJ7b"/>
+                        <rightTerm xsi:type="mprologTermReference:Variable" name="SiyN0wN1MkMyBPMqaebOueUzXDa4bDKC3Jt2pvTvo213NZbXfSl7wA0YmZgsNOF8VieKPo"/>
+                        <ownedOperator symbol="tvKanpqSyVKls68hUQHAn4ujJ7l4ha4bdooiS727vRNRVCt1ySFpNqM6oRo95gx"/>
+                      </leftTerm>
+                      <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:List"/>
+                      </rightTerm>
+                      <ownedOperator symbol="wcFyUhWgh6JeUitPh1WlEOKDLXYNtnu2Uofg6kcrmBgm7HKlTANPZJX9VR"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm/@leftTerm">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="XQlMOpV49j95y3KLIdqAhR5d3aA7QYSjglL7bbjzGwkiol7tRcK5doCR0ONrepyKA"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="y1oFKLGTgL0niPJn7hWUFKU7KEz0BSJJU73VEO7oPTDdX8WA17KVTDwWhsc8x8">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="rjxST4A9Qkh3dcXakVuzzgiWzxLRAIez9ZXISiQNEaE2ovvrgJp160VpVNwOE">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:List"/>
+                        <rightTerm xsi:type="mprologTermReference:Variable" name="SwEHwmEaubvgJk2s9BK002Ece1tT58ht2ouvXlLRCzTLa9UlcLdJredAN0q7EMl9lozvzW"/>
+                        <ownedOperator symbol="2UfQMO5N5ZnBXuYHRjQDMdpNj6bGMdPi81GQXWdsGxeO5f3TZhmO1S27iOITK5hG"/>
+                      </nextTerm>
+                    </nextTerm>
+                  </ownedTerm>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="TKinSRkvmiN0LvExImomyxYxzUzssQPJEFep12WOrayHxpbhgFpEGGctnSDxqlIvmDRNH4"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="toVZKIwc9jRdKKdEeYbZCnzBddjQBmFtvKDWMt58nz9c3EL1wQh44ubz96kQIfGxTM9yMy"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="RvUhfXih0Rtz93CZX9LuKyiu7p0bGo437I9jWKswafeSaScrDISxUseuHV">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="GW7op4l99t7JYmcV8H6qjDUkllraz8WyeeeqG6j2eh9vadEZQJABnZViku5"/>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm/@nextTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="DOlKVXOODZRmS1FJo7KhgJyvLtMfLlgKRWbQYV7eDKHVcp9fJ9WAzJf44urHjvAtosHS"/>
+                      </nextTerm>
+                    </rightTerm>
+                    <ownedOperator symbol="hlu2MYhSNcZPuHVhjikRfBHA2k9BHx8DbvU7c4BLbc14QfJgTcEWGDN2MDjuO"/>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:Functor" text="8krvfSf93uUaqI6Tfx10s9EB7GnNFNLlMh7gpQN9Xr0CyPs86pmxyVZ98RCno">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@rightTerm/@nextTerm/@leftTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="lc6qOZ40nIMi2e5nbRALSEu7gmKG7CUGY2ZtI453F6gMRzxVHYZWjNR19vnO09AXQWg"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@nextTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="GAsbtni35pv6YcafaqFMlKESojWPRFSJZ9L5IlIfPlXIiCex6lvAwRoP9Sk0eYSD"/>
+                      </nextTerm>
+                      <ownedTerm xsi:type="mprologTermReference:List"/>
+                    </ownedTerm>
+                  </ownedTerm>
+                </ownedTerm>
+              </leftTerm>
+              <rightTerm xsi:type="mprologTermReference:Parenthesis">
+                <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@rightTerm/@nextTerm/@nextTerm/@ownedTerm/@ownedTerm">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm">
+                    <nextTerm xsi:type="mprologTermReference:Variable" name="VDP6oGCAfGfoG2lJqlwarGcvziLV03p07tSqPSwF1Lf68FCDASufFRCVR6uOu5VA1">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@leftTerm/@nextTerm"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@ownedTailTerms">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:Variable" name="fdK1Msgy1qMFTu1ikQKXGkDsDf2w4FDIMFhhxA32Cbk6KU7OO9DBhSAr90N8N">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="RLdP4A2mCUmfbwWTQqSHDl5k3dZ4tDaV7sWwD8Wh1hxZEKLw4IsfDRac3n40geKY3T4dZ"/>
+                        <rightTerm xsi:type="mprologTermReference:List"/>
+                        <ownedOperator symbol="OZJGnKOezULbQXjWtRSxq0f4IOKaJDHKtLR3kSFqGtFfcWpDKIATB5g79PS0vhXxhZmri"/>
+                      </nextTerm>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="Y8c3OqhncijTkTyxUoFQh8DioWuXF542e1xxh3PeTAibHZFfqfmRbBmeGvkFjZ"/>
+                    </ownedTailTerms>
+                  </ownedTerm>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:List">
+                  <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@leftTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="s0n25fuUQQNelGKmpUorj2L8UhhaKxKSGg1pHswf8ytPI6zjwUNe0H3q8F277wM"/>
+                      <ownedTerm xsi:type="mprologTermReference:QuotedAtom" text="2cEcS3v5FgXob4bqKuxpVZJjfXWVV36QvLe8eAjvYg1E5bmx08630luATxb"/>
+                    </nextTerm>
+                  </nextTerm>
+                  <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="YZ850biKgcac2Ik7MDVVk55Yr6R5Mes1hLXITbYYxNahYlUwOmyix46pfOuPxZV0">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="SkGhDZBU70kRvB6EKdJFhhPPDqGrOQ2mL33c5z2Ak7fBn7dhk0NkYdtfLZi3ZvRmpI2ik"/>
+                      <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@ownedHeadTerms/@ownedTailTerms/@ownedTerm/@rightTerm"/>
+                      <rightTerm xsi:type="mprologTermReference:Functor" text="2L4ps58UB0ZkBcWXiSgAeCBGFVoTKAD4pbSWF5xeARBlsBLS8G40uagfh1tT0bxOeoO7U"/>
+                      <ownedOperator symbol="YezHRfJUPs8tgON07TJ7pNGR5Hu8XpEeB38EHUn9xYzDIYy07tLLlVaXRERGwBSkFm"/>
+                    </nextTerm>
+                  </ownedHeadTerms>
+                  <ownedTailTerms xsi:type="mprologTermReference:Variable" name="ioyhF1APw6vnUJzLA8Sets7Tyw2aC4iIayjTMkcuuYAkFgTGG624YZTJotgM0KCvVd">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@ownedTerm/@rightTerm/@leftTerm">
+                      <nextTerm xsi:type="mprologTermReference:List"/>
+                    </nextTerm>
+                  </ownedTailTerms>
+                </ownedTerm>
+              </rightTerm>
+              <ownedOperator symbol="QVzW0OYa0BQ0nzw629Xx5bJRN84pPxaQnJEQA0gHyHuDE0J3GFxY3RjSfaro"/>
+            </nextTerm>
+            <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="dqsQkVXquuWHXP2ntWvDX6V3JJsL7oCpyqINsNSNDxZdPRfAL8Ql9mTSWjgRJSWJb2f94">
+              <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                <nextTerm xsi:type="mprologTermReference:Variable" name="14eisjjUnh5xXLbz6ARYEGRVE15tioKQrFiFdMtTKcShZICsetxnTzRN0i30UDWtGbonei">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@ownedTerm/@rightTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:Parenthesis">
+                        <ownedTerm xsi:type="mprologTermReference:List"/>
+                      </ownedHeadTerms>
+                      <ownedTailTerms xsi:type="mprologTermReference:Functor" text="zXdpuyqqdC2kxW51IUDb3bO6RoQ0p8m9n4nltwNIiVv8gmQsWYd7bFkUwa"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@ownedTerm/@ownedTerm/@rightTerm"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="AUXAABwmYtrtZqCQ4pOo7usmGM9YrKbSwXJULRXSg7IAAjSDh8poAqPy3kg"/>
+                      <ownedTailTerms xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@rightTerm/@nextTerm/@nextTerm/@ownedTerm"/>
+                        <rightTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@rightTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm"/>
+                        <ownedOperator symbol="iW8Fbyy6XqzwUJnlGGuto73avREnWMachVu7HznlzpmiGf3giQGMXYcPXy9988rx2B40mZ"/>
+                      </ownedTailTerms>
+                    </ownedTerm>
+                  </nextTerm>
+                </nextTerm>
+                <ownedTerm xsi:type="mprologTermReference:Variable" name="EY0ggFFz6GusJVGP0SifbhJbOJAs1odxHlTsRyWm8zh3SCxFDoYuIcLr3tIeT3">
+                  <nextTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                      <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@rightTerm/@nextTerm/@ownedTailTerms/@nextTerm/@ownedTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@ownedTerm"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:QuotedAtom" text="h4sg8bmGF1kItUUSI20vqw8aOE2VYkQelYpdvkBwRBaivKXaRQQpl40DG4YiwjNK1Z6">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="2jwoDdu8CbTJCyGjRotkxvTgD23MCYGTcoHSe90qSXsuFOkBSgDpzmBd72w8qWPTDU"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:Functor" text="40e3XtNGcvIRd57oyE7y7VBJOkqxEnTbKW6qjpBUAvNmnK5e122anQp2cUImSXzz">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@nextTerm/@ownedTerm/@leftTerm/@ownedTerm/@ownedTerm/@leftTerm/@nextTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                    </ownedTailTerms>
+                  </nextTerm>
+                </ownedTerm>
+              </nextTerm>
+            </leftTerm>
+            <rightTerm xsi:type="mprologTermReference:Variable" name="1Z47eqEamTa83RTrfjUs8p2WIyhfoj51j2FsT6vTqppM8Tj5qRNGehnhwPnLi1siQtIm">
+              <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@ownedTerm/@rightTerm/@leftTerm">
+                <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="pyHqlG6tJ4A0xmBr6kA293QCRRfdHqfvvnfDqVs4pWpi4eDv8wEGz9QQv35kGUG">
+                  <nextTerm xsi:type="mprologTermReference:List">
+                    <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm"/>
+                      <leftTerm xsi:type="mprologTermReference:Variable" name="Jpb7nsrIgBAZnAsqz8H2KId5r6nminqSgJ1Kx1mq8tDsamjrFdOknkUlYIPd0"/>
+                      <rightTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:Variable" name="WOkBNjPrjM9F5l5LzOeyFMjtEbyZ4GLb3ypS3ZahmkKFekJOoxmBTTFoJnfNuN7"/>
+                        <rightTerm xsi:type="mprologTermReference:Variable" name="Ibkx26qlec6kZ2x5rNI28aG7wZDJ7Q01qB83ZZ1UeOGVOmtID1p1E9kMGOFI"/>
+                        <ownedOperator symbol="Fsj8Ix5VwHuOVa4hUnGEkX1HlfqVkvP0SzgKSQp1jm3v4CxoIQ3XSLlCCSnV"/>
+                      </rightTerm>
+                      <ownedOperator symbol="hBtDAoP07VBCOnr1uIG4hQUP1Pi0tTYcgjOYxZLHqH4oVIVLiyZKe6Rq9s90"/>
+                    </nextTerm>
+                    <ownedHeadTerms xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@rightTerm/@ownedTerm/@leftTerm/@nextTerm/@ownedTailTerms/@nextTerm/@ownedTailTerms">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="7omjzKiuaoHcqU1HnhsKECuN3krcCFa5PaXX3hHlUhy9YI04VQn71F8rgxwgGZzN"/>
+                      <ownedTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@leftTerm/@nextTerm/@nextTerm/@nextTerm"/>
+                    </ownedHeadTerms>
+                    <ownedTailTerms xsi:type="mprologTermReference:List">
+                      <nextTerm xsi:type="mprologTermReference:Variable" name="m12ScRkmefR1a3GLNAJgRsCYAjRpu7gn8PogtMxHa4FkTHyMrRR9K3iwNWvcp5"/>
+                      <ownedHeadTerms xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:QuotedAtom" text="osOwVxf1KJGysLO8eDRTqOWPzlxPtSt4HC76kDJo1VkeoCB3f7vUBRoluptsmYBEU5DRK"/>
+                        <rightTerm xsi:type="mprologTermReference:List"/>
+                        <ownedOperator symbol="DmdydLZw87M0vpDiJixfgkFKKnvISzhAsHiRQ2tmGQMsWLUYhKWCXs0EATkfadXdZAcy"/>
+                      </ownedHeadTerms>
+                      <ownedTailTerms xsi:type="mprologTermReference:Variable" name="KTFJSfKD4CIjE3utXShN1KMIHK1r1CnacTVqkvaHOCLdzM0MhuhTiUHj5Kv09e8ytaL8F9"/>
+                    </ownedTailTerms>
+                  </nextTerm>
+                </nextTerm>
+              </nextTerm>
+            </rightTerm>
+            <ownedOperator symbol="qCfmwQOgCNPtYodjuuglTzRiruVqBPY18l4HLv5zf7ozSrWnyy39DBELy5RraO6uoI3kh"/>
+          </leftTerm>
+          <rightTerm xsi:type="mprologTermReference:Functor" text="3dKOfYPUrkCMyPbMg6OubepLJBA6sBSJWxzbasagZecyxpWczCi8FMFt431oDzA0x7">
+            <nextTerm xsi:type="mprologTermReference:Parenthesis">
+              <nextTerm xsi:type="mprologTermReference:Variable" name="X8ww8zjoeLyWPA9Cn3ztyQfAiHUsrGHKdusyEeUztWdtsRG3OiVAI297umRR1r0vs01">
+                <nextTerm xsi:type="mprologTermReference:Parenthesis">
+                  <nextTerm xsi:type="mprologTermReference:FunctorReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@ownedTailTerms/@rightTerm/@ownedTerm/@nextTerm/@nextTerm">
+                    <nextTerm xsi:type="mprologTermReference:Functor" text="oBrGOQlJpY1cUPnKoWRARrjxqEKv58Xp4Y52yiMHiDFCS61xkXoAXTMieuwi">
+                      <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@nextTerm/@ownedTerm"/>
+                      <ownedTerm xsi:type="mprologTermReference:Variable" name="vG3Izj9QucFKdkuMpmgUsPuZBpkyCxZnnZvbfgYIILaYLaGe8xPDUjNA9LuSJo"/>
+                    </nextTerm>
+                    <ownedTerm xsi:type="mprologTermReference:Variable" name="e4QiLdISPwokEJNsREev2DXYvk57tBhLTxsvMGq1zbnOMkiDL4Fwsxv1Xc4vz">
+                      <nextTerm xsi:type="mprologTermReference:QuotedAtom" text="CdArfML4IA5MMVJzzeh725ryntey5mDSYvmWYAFAoQNrpqSnJanILVdq6EmJFNkWzXdtM"/>
+                    </ownedTerm>
+                  </nextTerm>
+                  <ownedTerm xsi:type="mprologTermReference:InfixExpression">
+                    <nextTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@nextTerm/@nextTerm/@nextTerm/@ownedTerm/@leftTerm/@rightTerm/@ownedHeadTerms/@ownedTailTerms/@nextTerm/@ownedTerm/@rightTerm">
+                      <nextTerm xsi:type="mprologTermReference:Functor" text="3zpf3aTpUDxxy1Ic26q2DVKMwmbz3fPW7UloUHlaaw6JPh1nyiCpHZXYC3d3"/>
+                    </nextTerm>
+                    <leftTerm xsi:type="mprologTermReference:FunctorReference" idReference="/1/@nextTerm/@ownedTerm/@nextTerm/@nextTerm/@nextTerm/@rightTerm/@nextTerm">
+                      <nextTerm xsi:type="mprologTermReference:InfixExpression">
+                        <leftTerm xsi:type="mprologTermReference:List"/>
+                        <rightTerm xsi:type="mprologTermReference:List"/>
+                        <ownedOperator symbol="A7qOiAHwTqJd5RrzE1EgPoBB4z3nkQaYXY8m4e8WjJS319xWNDozuAhGNwwfhVgKEC"/>
+                      </nextTerm>
+                    </leftTerm>
+                    <rightTerm xsi:type="mprologTermReference:QuotedAtom" text="7X8CgzwAYBC03J1m4nCoRU6HqU90xTtc3sUqgb9IBcJJXVm2MNO2HonYTfG3"/>
+                    <ownedOperator symbol="xNfK5ug0M0wYMQXfprdBwIDMC7coEVxR9VpAzkezyqxAuzToVo8HXJGg8sgzD"/>
+                  </ownedTerm>
+                </nextTerm>
+              </nextTerm>
+              <ownedTerm xsi:type="mprologTermReference:VariableReference" idReference="/2/@ownedFunctor/@ownedTerm/@ownedHeadTerms/@leftTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@nextTerm/@ownedHeadTerms"/>
+            </nextTerm>
+          </rightTerm>
+          <ownedOperator symbol="h5kq3BYr9gbdA0wShIiwucbF4cUHwX8CgOyeHxOaY0WOD0GiaAHBJ33ipo"/>
+        </ownedHeadTerms>
+      </ownedTerm>
+    </ownedFunctor>
+  </mprologTermReference:Head>
+</xmi:XMI>

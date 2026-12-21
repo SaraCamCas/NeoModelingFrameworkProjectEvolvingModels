@@ -1,10 +1,15 @@
 import geodes.sms.neo4j.io.GraphManager
+import geodes.sms.neo4j.io.type.ChangeLog
 import org.junit.jupiter.api.Test
 
 class InitTest {
 
  @Test
  fun initTest() {
+
+        ChangeLog.enabled = true
+        ChangeLog.reset("log/change-log.txt")
+
         val graphManager = GraphManager(DBCredentials.dbUri, DBCredentials.username, DBCredentials.password)  // init a connection with the database
 
         val n1 = graphManager.createNode("Node1") // n1 is a node controller
@@ -23,6 +28,8 @@ class InitTest {
         graphManager.saveChanges()
         graphManager.close()
         graphManager.clearCache()
+
+        ChangeLog.enabled = false
     }
 
 }

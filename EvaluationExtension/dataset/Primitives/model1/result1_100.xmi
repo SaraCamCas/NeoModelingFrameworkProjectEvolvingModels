@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ch.postfinance.zvis.model.primitives="http:///ch/postfinance/zvis/model/primitives.ecore">
+  <ch.postfinance.zvis.model.primitives:AdaEnumerate value="ftyw9lFSwbdD3JdR7AI2mb5xUKSE0pIlmYUdhdJf22ASoXfucqrVtz8ZVrD5Zyy" pos="-1556016928"/>
+  <ch.postfinance.zvis.model.primitives:AdaEnumerate value="LdvChwNDmvwmMQuR0N7xKmr8wxCOw6WCgUprWKSzy4cdEFUuCzHL3ahQTcOt9TXQw4HJQo" pos="1237923156"/>
+  <ch.postfinance.zvis.model.primitives:PrimPackage name="CZ0NnAV3jR8r7Dqy6nArVrXJOwSdg2mijejje6nN9BQvE6Enomoso7cu712D">
+    <types name="tUyRNzjmJGnZoEebmszQrHrv6m7jihJ7L9gXTxqaA3lwpLpihqI0l5hBXwQbo4jc6X2">
+      <enumeration>
+        <enumerates value="etgUjVcVlV7DnEm6lEFlcMLI1daZt4GMSpUDrwAqriLvyhhD1uoEEGxhj6uRsiuX9FuVvd" pos="1324345960"/>
+        <enumerates value="GzArXaKMT8lVpUFkK89yoFHug7rQJR5cTN25b8fi7HcdXrsPr30gE36ezCFf5Ahv5X" pos="547487164"/>
+        <enumerates value="k9LivpSe8uOop1RZMiSCJVNRMuVlGQwAEJ6aty813RQdpYjbpyZ5J4BxQ3GI" pos="-1565124126"/>
+        <enumerates value="12GClyDTVAC4ltVcFlBMoWlKzxQ0UoAPGqLpzBvxjx9dBB4JuVul9Ka4YH9qnxr" pos="-1136834628"/>
+        <enumerates value="lRs6lxCSRVcFSuQy4WFl2C4ezAL32Oy2o4TVMUOsuLlYjSatXYrdFuAwoNBYoyqAzOt" pos="881167218"/>
+        <enumerates value="pp1iFn90MevVwCmnsUkHRnyIKonXvCdxkzqaXUaDu8CrfBBqpfruqrQo7AQq3heB" pos="-1351279735"/>
+        <enumerates value="hWSYPcJIZ3nlvpuNoSIEhQ8YwxEowx8nJZ3byi2mxAYPrpRcUOmB6sxx8NEdHa" pos="1372940665"/>
+        <enumerates value="pyQmshVRL1HZ1qJOYEebzo10Yf89x1ZquQlSmQiAplQTuq5T8R6Hogdu8sR0d" pos="-1100708298"/>
+      </enumeration>
+      <excludedOpNames>XxLHYqHSuvhZdUJPATw2YJS7JkEaEnsztonKjFXTXn9UGsd92zDrDt6DM4tZ6U</excludedOpNames>
+    </types>
+    <types name="SZnfRF5bGEflAFc4frROSLNsJBTg1590OvXGK0f6mbeo3bMbGCZISzvj1El">
+      <enumeration>
+        <enumerates value="bXShgJ51WfGIRglCBKqiDwi1HRSdwjgcM8mAgLirPMflwiYj2I80sQ5Nbf" pos="1531225460"/>
+        <enumerates value="fakf8QywymWjMCAXrzEPzESEoOvQX0GiSry6JkTb306VNKyNpiYIRmbEbi" pos="-314906650"/>
+        <enumerates value="gpVF0lDrWUzfSnGaDMJl5miMX5lm5ucPP2Nr3o804RDFkr4ClZWy4gCBAs1cmurP3" pos="-1779269034"/>
+        <enumerates value="pO4UERwWBj7O4iccdWPnU2e4Xn2B9oL5gzLEJ3YtR7hNs8eolquRRWWInBMrd" pos="-1606611635"/>
+        <enumerates value="6WXt59Pm0X5JkEbv5Fe5ko0qTZ1qs27J0XyoOaui9mvO6P9jmrzWU7JACLgLls0CZmSKN" pos="-1083253782"/>
+        <enumerates value="3MNnIYMuNPQKKk3xviW429BNnsC4LpamomAH08nUpCRj5sY0EpGyPIJbF0yWr1" pos="-821892330"/>
+        <enumerates value="DZesC2nHSQ2TdLxZ82pHWhkIabxLcEkDgcDGI6sxseAyI5AOEykv6kxzKZz3UdGB4djLly" pos="-1046998297"/>
+      </enumeration>
+      <excludedOpNames>aT5oG037NSHFwTIfDYK4pD0x8147H296AY0GDdskEehMwx1UQmsEBFa9d5bOD</excludedOpNames>
+      <excludedOpNames>yqYH7HJcY1cJJTy3ZVe0ne9c9jC70aIiQErd7LMQjnZypboAiO6zuFeL0sPjdyl</excludedOpNames>
+    </types>
+    <types name="PtxVGFGlIRSerCqkT9MfCkioop5cOPbyA57Ei9MXEUD8bVlM950hggt8Dz">
+      <enumeration>
+        <enumerates value="ebPLXBLZJNvZWrwGaGyvrZieXqG691ug3cCfeXyMexSdxtJwOlavLDO36rFTMVR" pos="1117881693"/>
+        <enumerates value="25tZe5oHGYWoI4xVIh7FFhJXghpV11lBgJ19goG3LfeTH9NWJrY230iZz0F5AW" pos="-421496406"/>
+        <enumerates value="OuzlTkf47dHOILq25wmCnlHe9VE9uTHO2V36YMZcoLXbsnm5CAuz8L7xu87SMhXG4" pos="-1751951807"/>
+        <enumerates value="LHsXmYyns4oAWGaFniFFfYEvWzY2LS33DxGPnEXbqevtsDjEbzGAhcK8OG20n" pos="2023856167"/>
+        <enumerates value="EGgdJKREdgWBQLQGprFKDZvzURdxuF4f693sqMPkQRIMiOdbBkvYVDkBOprbx3" pos="-1563476590"/>
+        <enumerates value="wpPiJqA9I8u6kDVLwKV5lBCSlhPkO9kt0tloPYS317FbF6UjWevl00eVEJmDt" pos="-1568440733"/>
+        <enumerates value="XX4w4IoJLIgIFTiWP7o8K2gBiu6FtpXQfasiyvCEiKHlzq3m6ALYg8hTt5zYEoRrUG" pos="985953272"/>
+      </enumeration>
+    </types>
+    <types name="1RVwdCCGQm8YGVQHTQSTShG3tRTTo3nBCvs2T7NMWpkrnPL1KXR83haIT3HimlfxO8">
+      <enumeration>
+        <enumerates value="UUqb8E1u9UVlPJpTtPhSLjHXNTLuK59dkffF63oVzo4zuwcCeSXzAKJdDHNH" pos="-770436017"/>
+        <enumerates value="YDgvU74GYc7GSTbUAr8NbgVEr3ti5mhnSP46sQYo1Q7fPorFGqKRA1CgM3H" pos="-758680557"/>
+        <enumerates value="WoN4UDcDCX55o88qAIHUIFQ2z7PKHFe1RQmf9DDq4xzI2TrV3cwuExhyGYHrrO" pos="1438826561"/>
+        <enumerates value="9XRsGjpFZcJqD18AO4n1eFJiLzjWYwMypHbehJYsa6l86fEcTBOsG55Px9z5" pos="740430052"/>
+        <enumerates value="uAqVysC2YBat6NowABWkM1ZtrctwwhCQoGpKRTxKIX4sz2jOyBzJo4TtH6tEgK5" pos="773464827"/>
+        <enumerates value="aNvngLQgRJhTzaZLuFYdUqPcK6CnGzSYb6Jx2g8R0sGbjyaEx8X1USbf4BaJVp7Fm7M1" pos="-786702342"/>
+        <enumerates value="P0nNsdQQ0fFjjIhQH8Qf5tZEM6Arjjy5LFeBCgSUeBXBHXeOzvg2ELo0Luwm" pos="296122559"/>
+      </enumeration>
+    </types>
+    <types name="i0DWXE3rflJ0aJdAwmSRyBwWcJRzTZjCoYOywmGM7O1GwsovFQj52nlm2ydP">
+      <enumeration>
+        <enumerates value="oIeusl5ZaZL7AeujBqbj7HGxgSnOcDj1HVvq3Lb5t8rfy3nJwufwqZx7vlTgSNDlOmrnV" pos="525655130"/>
+        <enumerates value="gOURwo3Wx2Nu8ot39TkbkvxLnp2HnlBzhfANE1JaHlMkY30RwNTxX2K9yRwAoenl" pos="1651285506"/>
+        <enumerates value="lAQKzSKNxejxDLIyGGHy9azGG0YeB63ymSkYuuXNFoI1diqLOo5PinkQrwSvC1hq" pos="-689932276"/>
+        <enumerates value="FIm5MwACZ1Xh6RRWPoSKD3lSP7DtgK6nSb0cPN3tvP052kd8AVMlcs778HaLyI" pos="1206764316"/>
+        <enumerates value="GU5waf8gy3om5C7haEjCRmOyUI2dlpNnkwzeH9xMGOQ6pMMyNqP5JRsdYX44Va" pos="210661406"/>
+        <enumerates value="dBC7V1ll1DamwUXYkHKMqGFk3NmddQmmBQTdRMdNW3yoKDrqzNJYyHVeqb" pos="2079840296"/>
+        <enumerates value="MJXIwyYsThe0RkkqiZvlLHTnjbXMFxDroTwDjM8lEMmxLrgYacS5Ie1jPDaNzokF91a2" pos="-2084442035"/>
+        <enumerates value="lxupXHKetC2XTDiZU86GNJfeAv0HUfH2XDRciZw4pE8dHX4rF99JESRrm3TP" pos="624754885"/>
+      </enumeration>
+      <excludedOpNames>M2GSGW06LMbYKAisPDX6ag1pfUJ52PR6rbtjPFYUCAGBilMBq0ZzAEdjB4igt</excludedOpNames>
+    </types>
+    <types name="MZ8LE5wI9wLnoJ4UrQqA7CyY9AdN67XHO9jbFMY5OU7UbHrm48DIGMptmFJdJ9NDE">
+      <enumeration>
+        <enumerates value="5gDF3vRPLwtKnQwr9dQKSR1v9iMCj6KZFitmTy82jQeQk6zgFolnoclz5zPeoNNLMPDQ" pos="788153733"/>
+        <enumerates value="1Qrczfv4lbgBctWXByLe3BGyEz0GqEmHyxv3rz4sorlxxqOLp1wYvmZ85lr7C" pos="1469756093"/>
+        <enumerates value="oirKERLDYtgCnPQkdjJBoFHy9sNWUBgWUl99Qqi21uat8W6Pjdty7Ap3ZItshViM" pos="1077685214"/>
+        <enumerates value="uK32ECw7RQYxvH3mJBXKD4oPPkwHvgpOZDkhT8EQzLlfzz2J0O1o685y5pIgku" pos="-1761446064"/>
+        <enumerates value="NWwueVlNXGCtTa9BhfeZCwpSwMp0BbG2sZ7SG36P7Pd95z7qEqMTzDE3debz4" pos="-1762067456"/>
+        <enumerates value="Lrq0dsMhC6R9hdDRykeTJ1Hf7VViPKupJssx4J7hE4ZzcBMzMcZRTuqqQ5gP" pos="520625831"/>
+        <enumerates value="Uq35ki8APfQEUSmHhtjFj8g4fN93fvcbC13WRwRyV9g7RgxFIgI2WgF2s3Vsrz" pos="824442770"/>
+      </enumeration>
+      <excludedOpNames>vhn1iA2yS9evGGCBL6yPs2j9jCfBCe8UPyXfSspIlu8YDwoT9f76OLjLDH6tk0QlZWIsT</excludedOpNames>
+      <excludedOpNames>sRcuWjErmIQaXrLowF5V8Y6RzSh3rfaUq1ZC2tr3NBBKI3DMzLAIsuGx5hfps</excludedOpNames>
+    </types>
+    <types name="X2l4fV1uzKe1GBies65s6qNL2rUdwV8nYOFAHWTFGmKLeQs4j2cahHRocZhw65i">
+      <enumeration>
+        <enumerates value="YCEqBzGBK3V57dvdDfKMYjrbnxjkWbctYDjUU6iLnUkJwqIibhH94fKgGIzVWmDMSxuw" pos="760128482"/>
+        <enumerates value="f8wX6MwQu6GkWoOz6y7QwG16EqzvKIqUuf9zJ0VtBAPhM1Rg9CzCDz329kSxfa5e7w" pos="-14192534"/>
+        <enumerates value="8Fc77dqYizRMsyTsIuHA46Lv9USUEmhUgOOHL90Aee788cfi0ouOVlllaYymrVW" pos="1984158839"/>
+        <enumerates value="wFztvQli1aGCqY9o0nZHCV3PI8m9ajssudqYpaMRzuzDe8ui8EE3V3P0ZRd" pos="-1536829709"/>
+        <enumerates value="6USXu5bAqg0V4GDrLuZFCIlpaFTJ8nZraeOW6tMvoC5xwUByLob4rG5uEcOPtGybKGeg" pos="-1003997883"/>
+        <enumerates value="NxKn1ktxNz4D6bBavpCKWmpiXLKd9dyKoN5Rl83WJabrY71t9Gw5mTrvW4efMAX" pos="2081128956"/>
+        <enumerates value="a4TuQtbGu3FPtuyLERl4t03rYPeVGwZtARGkrlVJoIWy4sWXPnZcW1sNxro" pos="1051012955"/>
+        <enumerates value="6K7WPFYZzpftPpSwPCrLlYd6Ng7j4JDr8Sw3QaHgFNhI6fdDHxAWdEWmgQqUHVbMLXx" pos="-161986993"/>
+      </enumeration>
+      <excludedOpNames>niF969MfY8Yy0lAYdVrLlcxzckJDsrga8jliFQnJNvKUZSnDCs14DiCGdkDOA9FG8Zz53</excludedOpNames>
+      <excludedOpNames>CLfHxEiBDX2CnFS8nmLYGrxICqcasbAic3zoqRWf5EXCnIYTtTyViwyYsGfLHzLARRzC</excludedOpNames>
+    </types>
+    <types name="UHMpRE2Ka4TN53eb0PJSPCWegWO8rNLPFmDGI85xC616ufFjq7dDbEuRluxpRk">
+      <enumeration>
+        <enumerates value="Z6gTACqxlIWr0zVjHdUPDOdiiWxwv5ShEGORMynbQY0YzufhLsxneKp5GCIaUh6w7FPk" pos="-193593600"/>
+        <enumerates value="g0f00rzW2GXQ8mCtDMYyg9vn8zgown0WlFhcvxN1FiWYx3Q9IJR3FfOwxKUO8Z1smcoept" pos="-1843635257"/>
+        <enumerates value="5CbTrXthOM2YapFB4LHt13BEFABAgzBVyJ6vbM5dJLrnuDpLPX73LUI7Xg5Hud" pos="-370905389"/>
+        <enumerates value="MSzVADgHCjCZFIwkjAWf0LDCVV0qplhAi5HB5JBbnJwBt9dLu5UzXZTr5d7cIf8Qs6HV" pos="350422224"/>
+        <enumerates value="SZZqlDEjA2B0WvWZ7V6WGbOpjm2tOnc0ZmqvMibRIv1RKYE4tMO3Ab0exWAdMSY" pos="975883305"/>
+        <enumerates value="jO2GUOGETa0VZC2NwkjPT94tu5XRRuP8eUdhfPxUCajQUQLhKRtpoErlQEnj0qZ" pos="1032589448"/>
+        <enumerates value="M9Ri94XyqWlt4aqvY9yoggpgH4UyK96lSEYEa4g33mNWF2otoEjjrRe6TdlwF" pos="-1529537306"/>
+      </enumeration>
+    </types>
+    <types name="9iontoFG94dOlKmD7QqCezNa6U7h99azVbVP1fTEBNxUX00OvUvkTggayE8">
+      <enumeration>
+        <enumerates value="NgdM8SjEdHf2aoDPGm1rF5x53U4g6PWTi56yJB3p4isWUXJ5C2bbchiVdMwNWhOGQXHawq" pos="209648334"/>
+        <enumerates value="1yPUAAVigpdNDrhuThhsBt83Aj1WR2gAqn78cmwy4Y0Q9YOL61gtxhLaGz" pos="-187481976"/>
+        <enumerates value="WVgdYai1vc8iOOp4e1c83xNjQJjvq3CbK8Co7q2bPuVCfDK80a3zhUDxj6" pos="184973307"/>
+        <enumerates value="2gwAYL0n891bKbuHyem1VKMUWxgOhV5wOAQb9W7YFw6Og80FyJC57ONLt8T" pos="1896946172"/>
+        <enumerates value="eJlDnWEx4rfwcz3UjgiLuIdPMCDecM11kq1VvrF6xRDtYj3rLyWoWj3zEtT2vMP2pAn8" pos="1696908561"/>
+        <enumerates value="VrkadyI9ApObHmu3A7u9B5pY3CvcHb0ZbrO6Ga5UIM0WE3dJOwYSBiiorWSgIp" pos="-725154574"/>
+        <enumerates value="eejMWYW3SEA30YufIvoQleG8ssOMwhHrEMdJXEntqfSM39E8iptPemPWhEGMEr3UqCtnLv" pos="1632439662"/>
+      </enumeration>
+    </types>
+  </ch.postfinance.zvis.model.primitives:PrimPackage>
+  <ch.postfinance.zvis.model.primitives:PrimPackage name="mLdTQSzcq6XsPZKTyXhCd2Mh90Qfwkv8JqU8e74zddVieC43Gp8D3OaHPd9YRRvPllLO8">
+    <types name="cDN0MYYGrrhimBmmpKpcvcmcE5IGdsPdBNXZtW3GiJhaKdEhizVZp2Obb2SYhP5jtem9Xd">
+      <enumeration>
+        <enumerates value="pRmDUiSVsdHpO9gmHm6iU056AgpXIufy2wWP946o7hJid2naVXUuoIZq6ss3QQ" pos="-1272993543"/>
+        <enumerates value="Pa7eqIManLgPSK5hyt3bny1Fg8MbJ7fkhKbNl5wnlW7w4VISRygb6cYyDTzTlhRu5l" pos="-1832900179"/>
+        <enumerates value="rMgLWuUDtT8huivmYBiqnt3TimINsJJVeqvoXPNGzsBTRwY4nq7IZW6gkwn" pos="-2000718318"/>
+        <enumerates value="lawr27ugQguJy7A1PDOWyyZxXxJIFvht4ZbRaZO6JLAOk6xm9Ti9kaGeMFWNlPIellb" pos="-969906873"/>
+        <enumerates value="c1yzB3JaQrzSpL3SNZO2tp25iEk27z3nt60dg8OvEnQISc5RyKmDOQbot9BD0ypZ7" pos="-817664674"/>
+        <enumerates value="2g2VqEbVFxGFYtKxViDHuRX5UotKKlZXl6bxdD2sOziwjWRfn7oISxE0yKzh" pos="-844205096"/>
+        <enumerates value="0FlUnB3NMvyYd8mjepYotENFPxz1QKXXM6FmX4O5cN6EZdTrJQdQSKCHL5MAk7fH" pos="-1874698881"/>
+        <enumerates value="oF3NUl04cMBssoKyXwAC69GBo1U7aOVKytmYyfDGr9rXZHfGx2NJeIUztVAIZWlLc3" pos="-139810000"/>
+      </enumeration>
+    </types>
+    <types name="uPy5a9YTlgpwbAnPV8bP5YFgxHaN1Wwii57bKiUKCA3uU4w1a7xR4WRKP0mOBNaK">
+      <enumeration>
+        <enumerates value="QCXCMVsoZF5RDVFY0IYCkm7xzMgQ2YIQJmiHuqBN42T36IynI3JflG5RVvOohDE8ls" pos="-1294586936"/>
+        <enumerates value="yS7bFnT8sXqRvTpgCoojd1dDPbKiMbw2FJYahXBGXC8GEgQuWos57Lxq55OKqhmBjw1" pos="-1278534690"/>
+        <enumerates value="mvA7ng4wryPfhgiTnjSrbhgyjzhL3XtAPyCSveK4a71KUp8PHhO5g4il4Q9cgcG1" pos="-2062984159"/>
+        <enumerates value="FX4gFFE6BTfMrQ4VXfhQF6DniA6h0vQFsm24ZtsMCr2xyWo5oKhPnwjHvzHmlMV" pos="249348050"/>
+        <enumerates value="Y2Kb7mTZydbxoEO5vgLJb0qu7oFTAO3r6N8GBM2l9hinegdv9VzAhLg8ZAD04L" pos="23470343"/>
+        <enumerates value="5WbtyY0RyTneZrfHLqJSuvEvVbwyFshwWcJbtfae4IKNWB0MVcjTT6Z0tNani11" pos="413598971"/>
+        <enumerates value="ZehoDtcHxDece4VpdJ5ELRqxacoiMK92P94ZmQz0G31EHsSiJPmIsnOd9Vc9W" pos="-1313647134"/>
+        <enumerates value="JzRyu2SvbAtdeI0fYT0VyIynfIcKIfovSfOEA8Cvx3R9RzPfCoDmtTB58N5lIp" pos="1211324028"/>
+      </enumeration>
+      <excludedOpNames>TL0nAdKecnUwSdmFmpGahlT3lFeJkdA7PzGIMQ0fsrlFik2KVevwGuzBvxuzS</excludedOpNames>
+    </types>
+    <types name="igd47szXDG6uUi5vp0wIFjvTxG9U5w9uVMuKQrFGyYE3afSvvXm7FtoIHMUalX6Su">
+      <enumeration/>
+      <excludedOpNames>glbUqxvxXgyWuAosXH5IC34EKLETm0C2cWEnomI6yrMHUjAK8X2fenpW8xzxronI</excludedOpNames>
+    </types>
+    <types name="PTNqC3Ftn5ypr5NIZ2CpaM4IuBYukPRkGmMPO6DqRoKeNXb1GZOiagpO23dcOmOBONr8V"/>
+    <types name="d6TLHEoUw1ocJoQ1TrY6XExHdilTRmlIhlDwIGlsOpnhRS4Iv9wpfmAOj6kZjX6q">
+      <excludedOpNames>ZPCKtblY0GSqPHckamC9QpA0n31Bm1LWtfPllujifKW4zjhzj832l6M1Du</excludedOpNames>
+    </types>
+    <types name="rBFqr1emGsJB5oRe0pxOsSElfiR8mAQ8oetziuuildvMggsRhlAMVigbHUs">
+      <excludedOpNames>LQ1515xYm6AxJ9s0ZatT2qjQnVgLYiEs153M3NnrKJUlYsuAWTHnteKxQD6uYyIt0amafy</excludedOpNames>
+    </types>
+    <types name="cgut2CMQbTyuQIojoAdI9Zy36rJ5SeYu02fX3WaGab95HmgQb7kI3d4xLvMJ">
+      <excludedOpNames>L7xOhKilH0FktfCZT8pAbB6kNsE6E1zEnUrGASIEhjCcoEJv7AeOk54NFXmEOKrJbw</excludedOpNames>
+    </types>
+  </ch.postfinance.zvis.model.primitives:PrimPackage>
+</xmi:XMI>

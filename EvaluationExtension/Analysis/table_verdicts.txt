@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{Verdict of the pipeline for each type of change}
+\label{tab:verdicts}
+\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Change} & \textbf{Total} & \textbf{Safe} & \textbf{Needs decision} & \textbf{Rejected} \\
+\midrule
+containment of reference & 90 & 100.0 & 0.0 & 0.0 \\
+create attribute & 180 & 61.1 & 38.9 & 0.0 \\
+create class & 90 & 100.0 & 0.0 & 0.0 \\
+create reference & 90 & 100.0 & 0.0 & 0.0 \\
+delete attribute & 90 & 17.8 & 82.2 & 0.0 \\
+type of attribute & 90 & 45.6 & 54.4 & 0.0 \\
+rename attribute & 90 & 100.0 & 0.0 & 0.0 \\
+rename class & 90 & 100.0 & 0.0 & 0.0 \\
+rename reference & 90 & 100.0 & 0.0 & 0.0 \\
+delete reference & 90 & 25.6 & 64.4 & 10.0 \\
+lowerBound of reference & 90 & 68.9 & 17.8 & 13.3 \\
+upperBound of reference & 90 & 70.0 & 0.0 & 30.0 \\
+target of reference & 90 & 31.1 & 20.0 & 48.9 \\
+delete class & 162 & 16.0 & 32.7 & 51.2 \\
+abstract of class & 90 & 25.6 & 0.0 & 74.4 \\
+lowerBound of attribute & 90 & 0.0 & 0.0 & 100.0 \\
+superclasses of class & 90 & 0.0 & 0.0 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

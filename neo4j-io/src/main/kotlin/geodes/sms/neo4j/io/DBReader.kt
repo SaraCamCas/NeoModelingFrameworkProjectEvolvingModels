@@ -10,8 +10,11 @@ import java.util.*
 import kotlin.collections.HashMap
 
 class DBReader(val driver: Driver) {
+    /** Ouvre la session de chaque lecture ; GraphManager la redirige vers la transaction en cours. */
+    var sessionFactory: () -> Session = { driver.session() }
+
     fun findNode(id: Long, label: String): Node {
-        val session = driver.session()
+        val session = sessionFactory()
         val node = session.readTransaction { tx ->
             val res = tx.run(
                 Query(
@@ -28,7 +31,7 @@ class DBReader(val driver: Driver) {
     }
 
     fun findNodeWithOutputsCount(id: Long, label: String): NodeResult {
-        val session = driver.session()
+        val session = sessionFactory()
         val nodeRes = session.readTransaction { tx ->
             val res = tx.run(
                 Query(
@@ -56,7 +59,7 @@ class DBReader(val driver: Driver) {
         crossinline mapFunction: (NodeResult) -> R
     ): List<R> {
         val params = MapValue(mapOf("limit" to IntegerValue(limit.toLong())))
-        val session = driver.session()
+        val session = sessionFactory()
         val data = session.readTransaction { tx ->
             val res = tx.run(
                 Query(
@@ -90,7 +93,7 @@ class DBReader(val driver: Driver) {
         crossinline mapFunction: (NodeResult) -> R
     ): List<R> {
         val params = MapValue(mapOf("limit" to IntegerValue(limit.toLong())))
-        val session = driver.session()
+        val session = sessionFactory()
 
         val data = session.readTransaction { tx ->
             val res = tx.run(
@@ -139,7 +142,7 @@ class DBReader(val driver: Driver) {
                 "limit" to IntegerValue(limit.toLong())
             )
         )
-        val session = driver.session()
+        val session = sessionFactory()
         val data = session.readTransaction { tx ->
             val res = tx.run(
                 Query(
@@ -185,7 +188,7 @@ class DBReader(val driver: Driver) {
     }
 
     fun getNodeCountWithProperty(label: String, propName: String, propValue: Value): Int {
-        val session = driver.session()
+        val session = sessionFactory()
         val count = session.readTransaction { tx ->
             val res = tx.run(
                 Query(
@@ -200,7 +203,7 @@ class DBReader(val driver: Driver) {
     }
 
     fun readNodeProperty(id: Long, propName: String): Value {
-        val session = driver.session()
+        val session = sessionFactory()
         val propValue = session.readTransaction { tx ->
             val res = tx.run(
                 Query(
